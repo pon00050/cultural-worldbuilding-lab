@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "reversal",
+      "detail": "The claim says the 명부 and 여관 이하 responded 'in a prostrate position' (엎드린 자리에서). The source says 皆於立位齊聲應之, 'all responded in unison from their standing positions' (선 자리에서). The posture is reversed."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim says the king himself called out the 산호 (직접 산호를 하여). In the source the 여집사 calls out '山呼' and '再山呼' as cues, and the king answers with 千歲, 千歲, 千千歲 while raising his hands to his forehead. The king's shout is supported, but not that he himself 'performed the 산호' as an initiating act."
+    }
+  ],
+  "reasoning": "The source (wva_11902113_001) reads: 唱山呼, 上拱手加額曰千歲, 唱山呼, 曰千歲, 唱再山呼, 曰千千歲。凡呼千歲, 命婦及女官以下, 皆於立位齊聲應之. The king's calls of 千歲, 千歲, 千千歲, and the 命婦 and 女官 이하 responding together, are confirmed. The main error is posture: the source has them standing (立位), not prostrate. The claim's wording that the king 'did the 산호' also blurs the fact that a 女執事 cued each call. Because of the reversed posture, the claim is only partly supported. The 진찬 setting and the date (윤2월 13일) are consistent with the source.",
+  "usage": {
+    "input": 28819,
+    "output": 516
+  }
+}

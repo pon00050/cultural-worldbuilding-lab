@@ -1,0 +1,29 @@
+{
+  "item": "x001",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 15721,
+    "candidatesTokenCount": 314,
+    "totalTokenCount": 21844,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 15721
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 314
+      }
+    ],
+    "thoughtsTokenCount": 5809,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.13901,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "All parts of the claim are directly supported by the three cited Sillok articles. First, the 1766 record (영조 42년 8월 27일) details the royal banquet (진연) ceremony for King Yeongjo at Sungjeongjeon (崇政殿), where upon the call for sanho (山呼), the Crown Grandson and participating officials (王世孫以下參宴諸臣) cried out '千歲', '千歲', and '千千歲'. Second, the record from the first lunar month of 1794 (정조 18년 1월 1일) states that King Jeongjo received the ceremonial bows of those promoted in rank by royal grace (推恩加資人), and all 321 promoted officials (三百二十一人) shouted '千歲'. Third, the 1795 record (정조 19년 윤2월 13일) describes the Bongsu-dang banquet (奉壽堂 進饌) held for Lady Hyegyeong (惠慶宮), in which King Jeongjo himself performed the exact same sanho ('千歲', '千歲', '千千歲') toward her. Together, these court ceremonial records from Yeongjo and Jeongjo's reigns substantiate the stated 18th-century court practice."
+}

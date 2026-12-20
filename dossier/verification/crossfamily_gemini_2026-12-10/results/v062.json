@@ -1,0 +1,29 @@
+{
+  "item": "v062",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 5904,
+    "candidatesTokenCount": 217,
+    "totalTokenCount": 7351,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5904
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 217
+      }
+    ],
+    "thoughtsTokenCount": 1230,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.03942,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "정조실록 37권 정조 17년(1793) 1월 25일 기사에 장용영이 내외영 신정절목(壯勇營進內外營新定節目)을 올렸으며, 그중 외영 절목에서 외영 군제를 이정하면서 참조 군병(參操軍兵)을 별효사 2초(別驍士二哨), 마병 4초(馬兵四哨), 속오 26초(束伍二十六哨), 각색 표하 547명(各色標下五百四十七名), 치중군 200명(輜重軍二百名)으로 전과 같이 그대로 두어 규정(依前仍置)한 내용이 원문과 정확히 일치한다."
+}

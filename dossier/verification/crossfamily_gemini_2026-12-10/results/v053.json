@@ -1,0 +1,34 @@
+{
+  "item": "v053",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 3617,
+    "candidatesTokenCount": 249,
+    "totalTokenCount": 5922,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3617
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 249
+      }
+    ],
+    "thoughtsTokenCount": 2056,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.04543,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The qualifier 'when: 1907/1910' is not stated anywhere in the cited source. The source does not give a date for Sunjong's photograph or mention his reign years (1907–1910), and the first sentence ('현재 남아 있는 면류관 유물은 없다') refers to the present rather than 1907–1910."
+    }
+  ],
+  "reasoning": "Both sentences of the claim closely match the cited passage from the Sillok Wiki entry on 면류관 ('현재 면류관 유물은 남아 있지 않으나, 순종의 황제용 면복을 입은 사진에서 12류면을 사용하고 있는 모습을 확인할 수 있으며'). However, the date qualifier '1907/1910' goes beyond the source text, which provides no date for Sunjong's photograph (nor his reign dates), and this date range also does not match the present-tense statement that no artifacts survive today. Therefore, the claim is partly supported."
+}

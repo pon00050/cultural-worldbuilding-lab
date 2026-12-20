@@ -1,0 +1,34 @@
+{
+  "item": "v031",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 9410,
+    "candidatesTokenCount": 489,
+    "totalTokenCount": 16546,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 9410
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 489
+      }
+    ],
+    "thoughtsTokenCount": 6647,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.13527,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The 'when' qualifier dates the claim to 정조 19년 윤2월 13일 (1795-04-02), which is the date of the Sillok article and the banquet itself ('御奉壽堂, 進饌于惠慶宮'). However, the source explicitly states that the seat installation took place '前一日' (one day earlier, i.e., 정조 19년 윤2월 12일 / 1795-04-01), contrasting it with preparations made '至是日' (on the day of the banquet). Retaining '전날' in the claim without stating the banquet makes the 윤2월 13일 date qualifier off by one day for the action described."
+    }
+  ],
+  "reasoning": "The classical Chinese original in 정조실록 권42, 정조 19년 윤2월 13일 乙未 (wva_11902113_001) reads: '御奉壽堂, 進饌于惠慶宮。前一日, 尙寢帥其屬, 設慈宮座於行宮內殿北壁南向'. The substance of the claim—that on the previous day Sangchim (尙寢, leading her subordinates) set up the seat of Hyegyeonggung (慈宮, unambiguously 혜경궁 given the Jeongjo date header and the preceding clause '進饌于惠慶宮') facing south against the north wall of the inner hall of the temporary palace (行宮內殿北壁南向)—is directly supported by the text. However, the claim's 'when' qualifier gives 정조 19년 윤2월 13일 (1795-04-02), which is the date of the banquet and the Sillok entry rather than the actual date of the seat installation ('前一日', 정조 19년 윤2월 12일 / 1795-04-01). Because the date qualifier does not match the actual date of the event described in the claim, the verdict is partly_supported."
+}

@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-evt-hwaseong-seongyeok#c014",
+  "statement": "1796년 9월 10일(양력 1796-10-10) 화성 성역의 상전(賞典)을 베풀어 총리대신 채제공 등에게 상을 주었다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The article is dated 정조 20년 9월 10일 壬子. It reads '施華城城役賞典', the bestowal of rewards for the 화성 construction work. It then lists 摠理大臣右議政蔡濟恭 receiving 大虎皮一令, followed by others including 조심태 and 이유경, and craftsmen rewarded 有差. The claim says rewards were given to 총리대신 채제공 and others, which matches the source. The lunar date matches the header, and the stated Gregorian conversion (1796-10-10) is not inconsistent.",
+  "usage": {
+    "input": 1929,
+    "output": 360
+  },
+  "served_by": "claude-opus-5-5"
+}

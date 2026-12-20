@@ -1,0 +1,19 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim says 우리역사넷 describes a 1801 \"재정 삭감\" (fiscal cut). The source says that when public slaves were abolished in 1801 (순조 1), the resulting fiscal shortfall was made up by 장용영. That is a financial burden on 장용영, not a cut to its finances. The claim reverses the direction."
+    },
+    {
+      "type": "other",
+      "detail": "The claim says 정순왕후 ordered the abolition. The source says she ordered it after the 의정들 agreed with 심환지's proposal, which the claim leaves out. This is minor and does not contradict the source."
+    }
+  ],
+  "reasoning": "Both sources support the main point: 장용영 was abolished in 1802 (순조 2) after 정조's death. 우리역사넷 also says 영의정 심환지 raised the abolition and 대왕대비 정순왕후 ordered it, so those actors are correct. The weak part is the \"1801년 재정 삭감 뒤\" phrasing. The source says that after the 1801 abolition of public slaves, 장용영 was made to cover the resulting fiscal shortfall. It does not describe a cut to 장용영's finances. The claim's wording therefore misstates that background detail. The source's own text is slightly inconsistent, saying 1800 for 정조's death and 1802 for the abolition, but the claim's 1802 date is stated in both sources.",
+  "usage": {
+    "input": 11635,
+    "output": 490
+  },
+  "served_by": "claude-sonnet-5-5"
+}

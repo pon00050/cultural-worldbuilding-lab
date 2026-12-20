@@ -1,0 +1,29 @@
+{
+  "item": "v034",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 30473,
+    "candidatesTokenCount": 160,
+    "totalTokenCount": 31477,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 30473
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 160
+      }
+    ],
+    "thoughtsTokenCount": 844,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.10648,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "정조 22년(1798년) 10월 19일 기사에 비변사가 장용외영 5읍 군병 절목(備邊司以壯勇外營五邑軍兵節目)을 아뢰면서 첫머리에 '화성에 외영을 설치한 것은 선침을 받들어 호위하기 위함이다(華城之設外營, 爲拱護仙寢也)'라고 명시하였다. 정조대 화성의 선침은 현륭원을 가리키므로, 연도, 주체, 문서명, 목적이 모두 원문과 일치한다."
+}

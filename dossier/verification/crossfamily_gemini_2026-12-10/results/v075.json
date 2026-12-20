@@ -1,0 +1,34 @@
+{
+  "item": "v075",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 4412,
+    "candidatesTokenCount": 352,
+    "totalTokenCount": 8039,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4412
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 352
+      }
+    ],
+    "thoughtsTokenCount": 3275,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.06764,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "mistranslation",
+      "detail": "원문은 '設座榻於幄次之前'(장막을 친 임시 처소인 악차 앞에 좌탑을 설치함)이며 이어 '上興立於榻上, 還陞座'(상이 탑 위에 일어섰다가 다시 어좌로 올라감)라고 기록하고 있으나, 주장에서는 '幄次(악차·장막)'를 '자리'로, 그 위에 올라설 수 있는 평상 형태의 '座榻(좌탑)'을 '의자'로 부정확하게 번역하였다."
+    }
+  ],
+  "reasoning": "정조 19년 윤2월 14일(丙申, 1795-04-03) 낙남헌 양로연에서 정조가 '予當爲群老興(내가 마땅히 여러 노인들을 위해 일어나겠다)'라고 말하고 실제로 노인들을 위해 일어선 사실('上興立於榻上')은 실록 원문에 근거한다. 그러나 원문의 '設座榻於幄次之前'은 장막(악차) 앞에 좌탑을 설치하게 한 것을 뜻하며, 뒤이어 임금이 그 탑 위에 일어섰다가 도로 어좌에 올랐다고 기록되어 있다. 이를 '자리 앞에 의자를 놓고'라고 옮긴 것은 '幄次'와 '座榻'의 의미를 잘못 옮긴 것이므로 부분 지지(partly_supported)로 판정한다."
+}

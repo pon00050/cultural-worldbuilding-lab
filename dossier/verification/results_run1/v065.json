@@ -1,0 +1,22 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The claim dates the 예부 자문 to 1403. The cited article's text gives only the sexagenary day 辛未 and no year in the passage. The year 1403 appears nowhere in the source text, so it cannot be confirmed from this source."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim says the 9류 면복 'came from the Ming bestowal system' as a general institutional origin. The source records one bestowal, the 예부 자문 listing the items. It does not describe a bestowal system or say that the 9-류 format originated there."
+    },
+    {
+      "type": "other",
+      "detail": "The claim says only a 九旒平天冠 was sent as the king's 관복. The source lists a full set (冠服一副) that includes the 九章 袞服, 圭, 舃 and other items. The crown is only one part, though the quoted detail is accurate."
+    }
+  ],
+  "reasoning": "The core quote is accurate. The 예부 자문 lists '國王冠服一副、香皂皺紗九旒平天冠一頂', so a 九旒平天冠 of one 頂 was sent with the king's 冠服. The claim goes beyond the source in two ways. It states the year 1403 without support from the passage. It also generalizes to an institutional origin ('came from the Ming bestowal system') that the source does not state. The source shows only that this specific bestowal included a 九旒 crown.",
+  "usage": {
+    "input": 5693,
+    "output": 475
+  }
+}

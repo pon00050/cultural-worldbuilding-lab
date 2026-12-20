@@ -1,0 +1,38 @@
+{
+  "item": "v077",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 866,
+    "candidatesTokenCount": 435,
+    "totalTokenCount": 2523,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 866
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 435
+      }
+    ],
+    "thoughtsTokenCount": 1222,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.02745,
+  "verdict": "cannot_verify",
+  "problems": [
+    {
+      "type": "other",
+      "detail": "The cited source (src-kim-2009-hwaseong-materials) is an unparsed PDF with no source text provided, so neither the quoted span nor the rest of the claim (including the 1796 qualifier, actual expenditure figures, Appendix 3 cost, and attribution to 김균태 2009) can be verified."
+    },
+    {
+      "type": "number",
+      "detail": "The claim states actual expenditure of about 804,963 nyang plus Appendix 3 cost of about 55,734 nyang totals about 860,679 nyang, but 804,963 + 55,734 equals 860,697 (a possible digit transposition of 697 to 679), which cannot be checked against the unparsed PDF."
+    }
+  ],
+  "reasoning": "The only cited source text is missing because the PDF was not parsed by the tool. Because the underlying source text is unavailable, none of the claim's statements—neither the budget figures in the quoted span (831,705 + 41,812 = 873,517 nyang) nor the unquoted figures for actual expenditure (804,963 nyang), Appendix 3 costs (55,734 nyang), total (860,679 nyang), the 1796 qualifier, or the interpretive conclusion—can be verified. In addition, the stated sum of 860,679 nyang does not match the sum of 804,963 and 55,734 (860,697)."
+}

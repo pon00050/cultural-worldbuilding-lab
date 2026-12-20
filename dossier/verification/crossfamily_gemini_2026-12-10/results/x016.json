@@ -1,0 +1,29 @@
+{
+  "item": "x016",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 13549,
+    "candidatesTokenCount": 307,
+    "totalTokenCount": 15603,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 13549
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 307
+      }
+    ],
+    "thoughtsTokenCount": 1747,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.07146,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Every element of the claim is directly supported by the cited sources. In the classical Chinese original of 순종실록부록, Gojong's death on 1919-01-21 (陽曆) is recorded with '薨' (太王殿下薨于德壽宮之咸寧殿) and Sunjong's death on 1926-04-25 (陽曆) is likewise recorded with '薨' (薨于昌德宮之大造殿). Gojong's 哀冊文 in the 1919-03-04 entry uses '昇遐' (昇遐于慶運宮之咸寧殿). The 한국민족문화대백과사전 entry for 『순종실록』 explicitly states that 『순종실록』 was compiled and published together with 『고종실록』 from 1927-04-01 to 1935-03-31 under the supervision of 이왕직, that because Japanese officials were involved during the colonial period '사실이 왜곡되었을 위험이 있다', and that the 부록 consists of articles after the fall of the Joseon dynasty and therefore '엄밀한 의미에서는 실록이라 할 수 없다'."
+}

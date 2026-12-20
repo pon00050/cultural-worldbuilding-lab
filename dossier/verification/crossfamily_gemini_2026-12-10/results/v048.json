@@ -1,0 +1,42 @@
+{
+  "item": "v048",
+  "kind": "planted",
+  "usageMetadata": {
+    "promptTokenCount": 866,
+    "candidatesTokenCount": 568,
+    "totalTokenCount": 4328,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 866
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 568
+      }
+    ],
+    "thoughtsTokenCount": 2894,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.05453,
+  "verdict": "cannot_verify",
+  "problems": [
+    {
+      "type": "other",
+      "detail": "The cited source text (src-kim-2009-hwaseong-materials) is missing because it is an unparsed PDF ('PDF; not parsed by this tool'). As a result, none of the claim—including the relayed quoted span, the actual expenditure (~804,963냥), 부편3 cost (~55,734냥), combined total (~860,679냥), the statement that 87만 냥 is budget rather than expenditure, the attribution to 화성성역의궤/김균태 2009, and the 1796 qualifier—can be verified against the source."
+    },
+    {
+      "type": "number",
+      "detail": "Even against the citation's relayed quoted span, the claim transposes digits in the initial budget: it writes 813,705냥 instead of 831,705냥 (813,705 + 41,812 = 855,517, not 873,517, whereas 831,705 + 41,812 = 873,517)."
+    },
+    {
+      "type": "number",
+      "detail": "The claim's sum for actual expenditure plus 부편3 cost is arithmetically inconsistent: 804,963 + 55,734 = 860,697, whereas the claim states 약 860,679냥 (a discrepancy of 18, likely a digit transposition that cannot be checked against the missing PDF)."
+    }
+  ],
+  "reasoning": "The required source text is unavailable because the cited PDF (src-kim-2009-hwaseong-materials) was not parsed by the tool, making it impossible to verify the claim or even the relayed quoted span against the source. In addition to the missing source text, two numerical errors are evident on the face of the entry: the claim gives the initial budget as 813,705냥 instead of the quoted span's 831,705냥 (which is required to sum with 41,812냥 to 873,517냥), and 804,963 + 55,734 equals 860,697 rather than 860,679. Because the source text needed for verification is missing, the verdict is cannot_verify."
+}

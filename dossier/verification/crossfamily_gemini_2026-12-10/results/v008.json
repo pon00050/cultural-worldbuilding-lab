@@ -1,0 +1,29 @@
+{
+  "item": "v008",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 4712,
+    "candidatesTokenCount": 131,
+    "totalTokenCount": 5099,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4712
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 131
+      }
+    ],
+    "thoughtsTokenCount": 256,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.01994,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "인용된 한국민족문화대백과사전 '장용영' 항목 본문에 '외영의 편제는 다시 1798년에 크게 개혁되어 오위법(五衛法)으로 변했다'고 명시되어 있어, 1798년 외영이 오위법에 따라 개편되었다는 주장과 한정자(when: 1798)가 모두 출처와 정확히 일치한다."
+}

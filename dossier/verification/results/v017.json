@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "reversal",
+      "detail": "The claim says the 부사 was raised to 관찰사 (governor), but the source says 陞府使爲留守, so the 부사 was raised to 유수 (Defender/Magistrate), not 관찰사."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim says 'the town name changed 1 year before the fortress was built.' The cited article does not mention any wall construction or its start date, so the 1-year interval cannot be derived from it."
+    }
+  ],
+  "reasoning": "The date 정조 17년 1월 12일 (丙午) matches the header, and the Gregorian conversion is accepted. The renaming of 수원부 to 華城 is supported. The claim also says 장용외사 and 행궁정리사 were held concurrently, and the source confirms that. However, the post is 留守, not 관찰사, so that part is a factual error. The added statement that the name changed a year before the fortress was built is not in the source text.",
+  "usage": {
+    "input": 5287,
+    "output": 332
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "item": "v055",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 4461,
+    "candidatesTokenCount": 191,
+    "totalTokenCount": 5438,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4461
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 191
+      }
+    ],
+    "thoughtsTokenCount": 786,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.02804,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source article (정조실록 42권, 정조 19년 윤2월 14일 丙申, 1795) records the 양로연(養老宴) held at 洛南軒 and explicitly states: '隨駕老人領議政洪樂性等十五人、士庶老人三百七十四人以次入庭.' This directly supports the claim that the attending elders consisted of 15 elders accompanying the king led by Chief State Councillor Hong Nakseong (영의정 홍낙성 등 15명) and 374 literati/commoner elders (사서 노인 374명), totaling 389 persons. The date qualifier and quoted span match the source accurately."
+}

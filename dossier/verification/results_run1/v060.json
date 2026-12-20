@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source text (정조 19년 윤2월 14일, 낙남헌 양로연) says: 分頒黃紬巾, 使群老繫杖頭, 各賜帛一段. This matches the claim: yellow silk cloths were distributed to the elders to tie on the heads of their staffs, and each was given one length (段) of silk. The Korean translation renders 一段 as 1필, but the claim's 한 단 is a literal reading of the original and is correct. The date 윤2월 14일 and its conversion to 1795-04-03 are consistent with the article ID and the 丙申 day ganji. The claim adds nothing beyond the source.",
+  "usage": {
+    "input": 6538,
+    "output": 237
+  }
+}

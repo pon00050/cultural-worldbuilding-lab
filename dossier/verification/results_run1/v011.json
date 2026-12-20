@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "person_or_actor",
+      "detail": "The claim says a 판서 (minister) was sent to ask after their toil, but the source says 遣承旨勞問, i.e. a 승지 (royal secretary) was sent. The official's rank/title is wrong."
+    },
+    {
+      "type": "other",
+      "detail": "The claim says '장인과 일꾼들'. The source says 匠手 (skilled craftsmen), with no separate 일꾼들. This is a minor embellishment."
+    }
+  ],
+  "reasoning": "The source (庚寅 = 정조 20년 8월 18일) says 犒饋華城役匠手 and 遣承旨勞問. The feast for the Hwaseong workers and the date match. The envoy was a 승지, not a 판서, so a key actor is wrong. The claim also adds '일꾼들' to 匠手.",
+  "usage": {
+    "input": 1258,
+    "output": 291
+  }
+}

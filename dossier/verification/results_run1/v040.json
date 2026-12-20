@@ -1,0 +1,22 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The source text gives no year. It has only the article ID and the heading 禮曹啓上王封崇儀. The 1418 date cannot be confirmed from the passage itself."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The passage is a ritual procedure (儀注) that the Ministry of Rites submitted for approval. It says what officials are to do (通贊唱…衆官…山呼千歲). It does not record that they actually shouted this at a performed ceremony. The claim's past-tense '외쳤다' goes beyond that."
+    },
+    {
+      "type": "misquote",
+      "detail": "The claim shortens the formula to '千歲, 千歲, 千千歲'. The source reads 山呼千歲, 山呼千歲, 再山呼千千歲, so it includes 山呼 ('mountain-shout') and a repeated (再) final call. The meaning is preserved, but the wording is not exact."
+    }
+  ],
+  "reasoning": "The source does prescribe that the assembled officials, after four bows, kneel and call out 山呼千歲 twice and then 千千歲 once more. This takes place in the ceremony honoring the 上王 (the retired king) at Sugang Palace, and it matches the core of the claim. The ceremony is a Joseon court rite, and the cry is 千歲 rather than 萬歲. However, the source does not state the year 1418. It is also a proposed ritual text rather than an account of an event, and the quoted wording is slightly abridged. The claim is therefore only partly supported.",
+  "usage": {
+    "input": 13923,
+    "output": 1164
+  }
+}

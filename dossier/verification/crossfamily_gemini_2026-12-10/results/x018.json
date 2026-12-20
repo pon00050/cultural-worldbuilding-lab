@@ -1,0 +1,34 @@
+{
+  "item": "x018",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 717,
+    "candidatesTokenCount": 191,
+    "totalTokenCount": 1744,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 717
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 191
+      }
+    ],
+    "thoughtsTokenCount": 836,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.01756,
+  "verdict": "cannot_verify",
+  "problems": [
+    {
+      "type": "other",
+      "detail": "주장을 검증할 수 있는 인용 사료 원문(고종실록·순종실록의 '旒' 관련 58건 기사 및 코퍼스 검색 근거, 『대한예전』 등)이 전혀 제시되지 않았다."
+    }
+  ],
+  "reasoning": "판단에 필요한 인용 사료 텍스트가 전혀 제공되지 않았다. 고종실록 및 순종실록(부록 포함) 전체에 '十二旒'가 등장하지 않는지, '旒'가 나오는 58건에서 황제 면류관의 류 수를 적지 않는지, 그리고 12류 면류관의 근거를 『대한예전』 등 실록 밖에서 찾아야 하는지는 원문 사료 없이는 검증할 수 없다."
+}

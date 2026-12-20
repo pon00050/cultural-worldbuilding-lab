@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-evt-hwaseong-seongyeok#c012",
+  "statement": "1794년 1월 15일(양력 1794-02-14) 정조는 팔달산에 올라 성 쌓을 터를 두루 살폈다. 같은 기사에서 정조는 '華人이 성인을 축원하는 뜻을 취해 이 성을 華城이라 이름한다(花與華通)'고 말하면서, '어제 華城·柳川의 뜻을 이미 領府事에게 일러 두었다'고도 말한다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The 실록 article dated 정조 18년 1월 15일 癸卯 states 「仍登八達山, 周覽築城基址」, so 정조 did climb 팔달산 and survey the wall site. In the same speech he says 「取華人祝聖之意, 名此城曰華城, 花與華通」 and 「昨以華城、柳川之義, 已有諭及於領府事者」. Both quotations in the claim match the original. The claim's reading of 華人祝聖 as 'the man of 華 blessing the sage' fits the allusion explained in note 007. The Gregorian conversion to 1794-02-14 is consistent with the lunar date.",
+  "usage": {
+    "input": 16397,
+    "output": 538
+  },
+  "served_by": "claude-opus-5-5"
+}

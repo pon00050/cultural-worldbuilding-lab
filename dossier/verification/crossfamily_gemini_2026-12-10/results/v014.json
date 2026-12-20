@@ -1,0 +1,34 @@
+{
+  "item": "v014",
+  "kind": "planted",
+  "usageMetadata": {
+    "promptTokenCount": 9431,
+    "candidatesTokenCount": 263,
+    "totalTokenCount": 10793,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 9431
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 263
+      }
+    ],
+    "thoughtsTokenCount": 1099,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.04872,
+  "verdict": "not_supported",
+  "problems": [
+    {
+      "type": "person_or_actor",
+      "detail": "주장은 정조가 정순왕후에게 진찬을 올렸다고 서술했으나, 원문에는 '進饌于惠慶宮', '慈宮', '孝康慈禧貞宣徽穆惠嬪邸下'로 명시되어 있어 진찬의 대상은 정순왕후가 아니라 혜경궁(혜빈 홍씨)이다."
+    }
+  ],
+  "reasoning": "정조실록 19년(1795년) 윤2월 13일(을미) 기사에 따르면, 정조가 행궁(화성행궁)의 봉수당에 나아가 진찬을 올린 날짜와 장소, 주체는 사실과 일치한다. 그러나 핵심 요소인 진찬의 대상이 원문에는 '惠慶宮'(慈宮, 孝康慈禧貞宣徽穆惠嬪)으로 명백히 기록되어 있음에도 주장에서는 전혀 다른 인물인 '정순왕후'로 잘못 서술하여 사료와 정면으로 모순된다. 따라서 이 주장은 지지되지 않는다(not_supported)."
+}

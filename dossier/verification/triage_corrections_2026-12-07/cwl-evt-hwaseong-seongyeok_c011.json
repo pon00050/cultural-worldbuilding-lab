@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-evt-hwaseong-seongyeok#c011",
+  "statement": "1793년 1월 12일(양력 1793-02-22) 수원부의 이름을 화성(華城)으로 바꾸고, 부사를 유수로 올려 장용외사와 행궁정리사를 겸하게 하고 판관 1명을 두어 돕게 했다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The date header reads 정조 17년 1월 12일 丙午, which matches the claim. The stated conversion to 1793-02-22 is plausible and was not challenged. The 원문 says: 改號水原府爲華城 (Suwon-bu was renamed Hwaseong); 陞府使爲留守, 兼壯勇外使、行宮整理使 (the 부사 was raised to 유수 and made concurrently 장용외사 and 행궁정리사); and 置判官一員佐之 (one 판관 was appointed to assist). Every element of the claim is stated directly in the source.",
+  "usage": {
+    "input": 9239,
+    "output": 220
+  },
+  "served_by": "claude-opus-5-5"
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The Encyclopedia of Korean Culture entry's definition line reads: \"조선 후기 1793년(정조 17)에 왕권 강화를 위해 설치한 군영(軍營).\" The claim repeats this almost verbatim. The body supports it too: the Jangyongyeong precursor, the Jangyongwi, was created in 1785, and in 1793 it was expanded into a full military command, which is the Jangyongyeong. The entry also says its establishment purpose was to strengthen royal authority. The year 1793 corresponds to Jeongjo 17. The source is a modern encyclopedia in Korean rather than a classical Chinese text, but it is the cited source and it matches the claim in every part: date, purpose, and type of institution.",
+  "usage": {
+    "input": 6790,
+    "output": 272
+  }
+}

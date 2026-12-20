@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source is dated 정조 19년 윤2월 1일 (1795), and the 하교 reads: 初九日陪慈宮, 詣顯隆園展謁, 至華城行宮, 進饌于慈宮, 仍行養老宴. The claim's account of the 윤2월 1일 하교 matches this: on the 9th, attend 자궁, visit 현륭원, reach 화성행궁, give 진찬, and hold the 양로연. The 1795 date fits. The 하교 is also addressed to the 정리소 and lays out the whole itinerary through the 16th, so describing the 진찬 as pre-planned as part of the 을묘원행 follows directly. Linking this to the 을묘원행 record is a standard identification given the date and content.",
+  "usage": {
+    "input": 1819,
+    "output": 276
+  }
+}

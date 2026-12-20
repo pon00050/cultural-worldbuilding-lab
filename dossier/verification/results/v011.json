@@ -1,0 +1,14 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "person_or_actor",
+      "detail": "The claim says a 판서 (minister) was sent to ask after their labor, but the source says 遣承旨勞問, i.e. a 승지 (royal secretary) was sent. 판서 and 승지 are different offices."
+    }
+  ],
+  "reasoning": "The source (정조 20년 8월 18일 庚寅) says 犒饋華城役匠手, 遣承旨勞問: the king gave a feast to the craftsmen and workers of the Hwaseong construction and sent a 승지 to console them. The date, the Hwaseong project, and the feast and consolation all match the claim. The claim's 판서 contradicts the source's 승지. Calling 匠手 '장인과 일꾼' is a reasonable gloss. The wording '음식을 내려' for 犒饋 is acceptable.",
+  "usage": {
+    "input": 1523,
+    "output": 296
+  }
+}

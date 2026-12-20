@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source (정조 19년 윤2월 13일 乙未) says: 前一日, 尙寢帥其屬, 設慈宮座於行宮內殿北壁南向. The claim restates this: the day before, 상침 set up the 자궁's seat on the north wall of the 행궁 inner hall, facing south. The 慈宮 = 혜경궁 identification is unambiguous, since the article is titled 혜경궁 and its first line names 惠慶宮. 'Previous day' is relative to the 13th, and the claim's date qualifier is 윤2월 13일 = 1795-04-02, which is consistent. The claim leaves out only that 상침 led his subordinates, which is a harmless omission. All details match.",
+  "usage": {
+    "input": 15206,
+    "output": 264
+  }
+}

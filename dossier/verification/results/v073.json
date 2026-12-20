@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim says the 관례 was the 왕세자's, but the source only says 冠禮 (관례) with no mention of 왕세자. The 분류 tag (왕실-종친) does not identify the person."
+    },
+    {
+      "type": "other",
+      "detail": "Minor nuance: the claim says the 술잔 was \"다시\" used. The source says it was used at the 乙卯 봉수당 진찬 and is to be brought in again (入用). This part is acceptable. The 1800년 1월 date matches the header (정조 24년 1월 13일)."
+    }
+  ],
+  "reasoning": "The source (정조 24년 1월 13일) orders that the 醴爵 for the 冠禮 use the 兕觥 from the 乙卯 奉壽堂 進饌, which matches the core of the claim, the date and the 술잔 identification. However, the source never says the 冠禮 is for the 왕세자. That detail goes beyond the cited text, so the claim is only partly supported.",
+  "usage": {
+    "input": 1581,
+    "output": 349
+  }
+}

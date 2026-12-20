@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source (정조 19년 윤2월 14일, 낙남헌 양로연) has the king say: \"壽考之化, 由於慈德。群老醉飽, 亦我慈宮之賜也。今日群老之稱觴上壽, 皆歸之慈宮也。\" This matches the quoted line, \"노인들이 취하고 배부른 것도 우리 자궁께서 내리신 것이다.\" The claim that Jeongjo credited the banquet to Hyegyeonggung (자궁) also follows from the closing line, which says all the elders' toasts should be attributed to 자궁. The date, 윤2월 14일 with day ganji 丙申, matches the 실록 article id wva_11902114_002, and the Gregorian conversion looks consistent. No problems found.",
+  "usage": {
+    "input": 6524,
+    "output": 288
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source's definition reads \"역학적인 원리를 이용하여 무거운 물체를 들어올리는 데 사용하던 기구,\" which is essentially identical to the claim. The qualifier \"1792/1796\" is not in the source text. It reads as metadata about when the device was designed and built, and the claim itself makes no date assertion. The source does place the device in Jeongjo's reign and ties it to the Suwon fortress construction, so the dates do not conflict with it.",
+  "usage": {
+    "input": 4454,
+    "output": 182
+  }
+}

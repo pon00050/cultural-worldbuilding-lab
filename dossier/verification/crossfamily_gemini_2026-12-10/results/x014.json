@@ -1,0 +1,29 @@
+{
+  "item": "x014",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 7411,
+    "candidatesTokenCount": 376,
+    "totalTokenCount": 11168,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7411
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 376
+      }
+    ],
+    "thoughtsTokenCount": 3381,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.07859,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "All four cited Sillok articles directly support every part of the claim. In the 1608 case of Seonjo's death (선조 41년 / 광해 즉위년 2월 1일), 『선조실록』 (wna_14102001_019) records the Crown Prince quoting the Queen's edict using '昇遐' ('內殿下敎曰: ‘卽刻, 上在正寢昇遐。’'), whereas the narrative entry in 『광해군일기』[중초본] (woa_10002001_015) uses '上薨' ('○俄而 哭聲自內達外。 上薨。'). In the 1649 case of Injo's death (인조 27년 / 효종 즉위년 5월 8일), 『인조실록』 (wpa_12705008_001) uses '上升遐' ('上升遐于 昌德宮 之 大造殿 東寢'), whereas 『효종실록』 (wqa_10005008_001) uses '仁祖大王薨' ('仁祖大王 薨于 昌德宮 之正殿'). The claim properly restricts its statement to these two cases (1608–1649), distinguishes the character variants 昇遐 and 升遐 accurately, and accurately notes that Seonjo's '昇遐' appears in a quoted edict of the Queen rather than a narrator's line."
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "2.0.0",
+  "source_id": "src-encykorea-jangyongyeong",
+  "title": "장용영(壯勇營)",
+  "source_type": "secondary",
+  "language": [
+    "ko"
+  ],
+  "url": "https://encykorea.aks.ac.kr/Article/E0048705",
+  "archived_url": null,
+  "author": "장필기",
+  "date": "1995",
+  "publisher_or_holder": "한국학중앙연구원, 한국민족문화대백과사전",
+  "source_db": "encykorea",
+  "source_record_id": "E0048705",
+  "rights": [
+    {
+      "content_layer": "secondary_text",
+      "rights_basis": "institution_terms",
+      "kogl_type": null,
+      "republish_mode": "excerpt",
+      "attribution_text": "[출처 : 장용영 - 한국민족문화대백과사전]",
+      "rights_evidence": "V",
+      "note": "No KOGL type is attached to entry text. AKS grants free use under 저작권법 §24-2 only for entries in which it holds all economic rights; commercial use and derivatives are not addressed (research/reviews/reconciliation_sources_2026-12-04.md B12).",
+      "terms_url": "https://encykorea.aks.ac.kr/Guide/ContentUse",
+      "terms_checked_on": "2026-12-04",
+      "commercial_ok": "ask"
+    }
+  ],
+  "registry_provenance": {
+    "run_id": "20261204-schema_v2-port",
+    "created_at": "2026-12-04T23:00:00+09:00",
+    "ported_from": "research/data_model/fill_test/record_jangyongyeong.json"
+  }
+}

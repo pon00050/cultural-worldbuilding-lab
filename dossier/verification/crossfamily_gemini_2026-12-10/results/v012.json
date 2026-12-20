@@ -1,0 +1,29 @@
+{
+  "item": "v012",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 7638,
+    "candidatesTokenCount": 156,
+    "totalTokenCount": 8392,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7638
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 156
+      }
+    ],
+    "thoughtsTokenCount": 598,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.03422,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Both cited sources directly support the claim. Citation 1 states that in 1793 Jangyongyeong was divided into Naeyeong (centered on the capital, 도성) and Oeyeong (centered on Suwon Hwaseong), following the promotion of Suwon to Yusubu in the first month. Citation 2 explicitly states that in 1793 (Jeongjo 17), Jangyongyeong established Naeyeong in the capital Hanseongbu and Oeyeong centered on Suwonbu. The year qualifier (1793) and all spatial and structural details match the sources."
+}

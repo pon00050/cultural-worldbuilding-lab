@@ -1,0 +1,29 @@
+{
+  "item": "v063",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 6320,
+    "candidatesTokenCount": 172,
+    "totalTokenCount": 7196,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 6320
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 172
+      }
+    ],
+    "thoughtsTokenCount": 704,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.0321,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The cited Encyclopedia of Korean Culture entry for 『원행을묘정리의궤』 directly states that the 정리소 (Jeongniso), the lead agency for preparing the 1795 (Eulmyo) royal procession to Hyeonnyungwon and Hwaseong Haenggung, was established in 1794 at the Jangyongyeong Jobang ('정리소는 행차를 준비하는 주관 기관으로 1794년 장용영 조방(朝房)에 설치하였다'). Every element of the claim—the year 1794, the institution, its purpose, and its location—is directly supported."
+}

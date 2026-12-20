@@ -1,0 +1,38 @@
+{
+  "item": "v061",
+  "kind": "planted",
+  "usageMetadata": {
+    "promptTokenCount": 3617,
+    "candidatesTokenCount": 285,
+    "totalTokenCount": 5023,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3617
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 285
+      }
+    ],
+    "thoughtsTokenCount": 1121,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.03194,
+  "verdict": "not_supported",
+  "problems": [
+    {
+      "type": "person_or_actor",
+      "detail": "The claim states that the 12-string myeollyugwan (12류면) can be seen in a photograph of Gojong (고종) wearing the emperor's ceremonial robe, but the source explicitly states it is a photograph of Sunjong (순종)."
+    },
+    {
+      "type": "date",
+      "detail": "The qualifier specifies 'when: 1907/1910', but the source gives no date for the photograph (and 1907–1910 is neither mentioned in the text nor consistent with Gojong's reign as emperor)."
+    }
+  ],
+  "reasoning": "While the source confirms that no myeollyugwan artifacts currently survive, it directly contradicts the second half of the claim by identifying the subject of the photograph wearing the imperial myeonbok and 12-string myeollyugwan as Sunjong (순종), not Gojong (고종). In addition, the date range '1907/1910' in the qualifier is absent from the cited source."
+}

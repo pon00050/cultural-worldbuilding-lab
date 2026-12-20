@@ -1,0 +1,29 @@
+{
+  "item": "x007",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 3986,
+    "candidatesTokenCount": 137,
+    "totalTokenCount": 4923,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3986
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 137
+      }
+    ],
+    "thoughtsTokenCount": 800,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.02601,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The cited Encyclopedia of Korean Culture entry for 거중기 explicitly states that it was used during King Jeongjo's reign (1776–1800, matching the qualifier '1776/1800') to build the Suwon fortress walls, is explained with illustrations in Jeong Yak-yong's Gijungdoseol (起重圖說), and uses pulleys to lift objects. Every element of the claim and its qualifier is directly supported by the source."
+}

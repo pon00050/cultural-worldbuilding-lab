@@ -1,0 +1,29 @@
+{
+  "item": "v001",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 1325,
+    "candidatesTokenCount": 175,
+    "totalTokenCount": 3031,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1325
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 175
+      }
+    ],
+    "thoughtsTokenCount": 1531,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.02957,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "정조 19년(1795년, 을묘년) 윤2월 1일 기사에서 정조는 정리소에 하교하여 9일에 자궁을 모시고 현륭원에 나아가 참배하고 화성행궁에 이르러 자궁에게 진찬하고 이어 양로연을 행한 뒤 16일에 환궁할 일정을 미리 밝혔다(初九日陪慈宮, 詣顯隆園展謁, 至華城行宮, 進饌于慈宮, 仍行養老宴 ... 當於十六日還宮, 令整理所知悉). 주장과 연도(1795), 인용 구절 모두 원문과 일치한다."
+}

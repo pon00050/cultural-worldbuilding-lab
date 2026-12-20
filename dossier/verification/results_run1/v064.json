@@ -1,0 +1,22 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim says the troop increase came \"by transfer (이속)\" in 1788. Citation 1 says the transfers happened later: Howicheong in 1793, Yongho-yeong in 1791, and Hullyeon Dogam's Muyecheong 30 men with the Byeolgigun and Nanhucho at unspecified dates. Only the general statement that the 1788 Jangyongyeong's troops were filled by cuts and adjustments in the five military camps matches the claim's wording."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "Citation 1 describes the growth as coming from continuous troop replenishment before 1788 and large increases afterward. It does not say the 1788 reorganization itself enlarged the force through transfers."
+    },
+    {
+      "type": "date",
+      "detail": "Citation 2, the Encyclopedia of Korean Culture, dates the establishment of the Jangyongyeong to 1793 and does not mention 1788. This conflicts with the claim's date, but Citation 1 explicitly gives 1788, so the claim's date is supported only by Citation 1."
+    }
+  ],
+  "reasoning": "Citation 1 (우리역사넷) directly states that the Jangyongyeong was an expansion and reorganization of the existing Jangyongwi in 1788 (Jeongjo 12). It also says the 1788 force was filled through cuts and adjustments of troops in the five military camps and other units, so the core of the claim (1788 renaming and expansion) holds. The detail \"by transfer (이속)\" is only partly backed. The specific transfers cited are dated 1791 and 1793, not 1788. Citation 2 gives 1793 as the founding year and does not support 1788, so it adds nothing to the claim and slightly conflicts with it. The claim is therefore partly supported.",
+  "usage": {
+    "input": 11487,
+    "output": 625
+  }
+}

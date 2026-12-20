@@ -1,0 +1,1217 @@
+{
+  "schema_version": "2.0.0",
+  "record_id": "cwl-con-myeollyugwan",
+  "kind": "concept",
+  "labels": {
+    "ko": "면류관",
+    "hanja": [
+      "冕旒冠"
+    ],
+    "rr": "myeollyugwan",
+    "en": "Mianliu crown: 9 strands for a Joseon king, 12 for the Korean Empire",
+    "alt": [
+      "평천관(平天冠)",
+      "구류면",
+      "십이류면"
+    ]
+  },
+  "domains": [
+    "clothing",
+    "ritual",
+    "government"
+  ],
+  "scope": {
+    "when": "1392/1910",
+    "polity_status": "any",
+    "note": "Controversy explainer. Answers kocca_gap failure test row 1 (21세기 대군부인, 2026: the crown case, type IGNORED). Polity matters: 9류 under the kingdom (joseon_kingdom), 12류 from the 1897 empire (korean_empire)."
+  },
+  "same_as": {
+    "encykorea": {
+      "id": "E0018145",
+      "url": "https://encykorea.aks.ac.kr/Article/E0018145",
+      "match": "exact",
+      "read_method": "full_text"
+    }
+  },
+  "summary": {
+    "lang": "ko",
+    "text": "조선 국왕은 명의 사여 제도에 따른 9류 면류관을 썼고(c012, c002, c011) 이는 1720년에도 확인된다(c003). 한국민족문화대백과와 실록위키에 따르면 1897년 대한제국 선포로 황제는 12류, 황태자는 9류가 되었다(c013, c014). 실록(태조–철종)에 十二旒는 없다(c006).",
+    "based_on_claims": [
+      "c012",
+      "c002",
+      "c003",
+      "c013",
+      "c014",
+      "c006",
+      "c011"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "c001",
+      "field": "physical.form",
+      "statement": "조선 국왕의 면류관은 9류(앞뒤 18류)였다. 한국민족문화대백과는 『국조오례의서례』를 인용해 이렇게 쓴다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "B",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-myeollyugwan",
+          "quote_original": "면류(冕旒)는 9류로서 앞뒤 18류인데 유마다 주(朱)·백·창(蒼)·황·흑의 5채옥을 차례로 꿰었다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 56
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "locator": "내용",
+          "locator_type": "section"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: the quoted sentence was re-found verbatim in the locally stripped page text. Same model and session; not independent verification."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c012 on 2026-12-07. Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1392/1897",
+        "polity_status": "joseon_kingdom"
+      }
+    },
+    {
+      "claim_id": "c002",
+      "field": "legal_basis",
+      "statement": "9류 면복은 명의 사여 제도에서 왔다. 1403년 명 예부 자문은 국왕 관복으로 '九旒平天冠' 한 정을 보낸다고 적었다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wca_10310027_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "國王冠服一副、香皂皺紗九旒平天冠一頂",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 18
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "국왕 관복 1벌, 향조추사 구류평천관 1정",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1403",
+        "polity_status": "joseon_kingdom"
+      },
+      "corpus_counts": [
+        {
+          "term": "九旒",
+          "corpus": "조선왕조실록 원문 bulk XML (태조–철종), 380,974 level5 articles",
+          "source_id": "src-sillok-wonmun",
+          "count_articles": 15,
+          "count_occurrences": 18,
+          "by_reign": {
+            "wca": 1,
+            "wda": 5,
+            "wea": 1,
+            "wfa": 2,
+            "wha": 1,
+            "wia": 2,
+            "wta": 1,
+            "wwa": 2
+          },
+          "match_rule": "substring in the article's 한문 paragraph text (원주 included), headlines excluded; one article counted once. Reign codes: waa 태조, wba 정종, wca 태종, wda 세종, wea 문종, wfa 단종, wga 세조, wha 예종, wia 성종, wja 연산군, wka 중종, wla 인종, wma 명종, wna 선조, wnb 선조수정, woa 광해군(중초), wob 광해군(정초), wpa 인조, wqa 효종, wra 현종, wrb 현종개수, wsa 숙종, wsb 숙종보궐정오, wta 경종, wtb 경종수정, wua 영조, wva 정조, wwa 순조, wxa 헌종, wya 철종",
+          "run_on": "2026-12-04",
+          "run_id": "20261204-p2-dossier"
+        },
+        {
+          "term": "十二旒",
+          "corpus": "조선왕조실록 원문 bulk XML (태조–철종), 380,974 level5 articles",
+          "source_id": "src-sillok-wonmun",
+          "count_articles": 0,
+          "count_occurrences": 0,
+          "by_reign": {},
+          "match_rule": "substring in the article's 한문 paragraph text (원주 included), headlines excluded; one article counted once. Reign codes: waa 태조, wba 정종, wca 태종, wda 세종, wea 문종, wfa 단종, wga 세조, wha 예종, wia 성종, wja 연산군, wka 중종, wla 인종, wma 명종, wna 선조, wnb 선조수정, woa 광해군(중초), wob 광해군(정초), wpa 인조, wqa 효종, wra 현종, wrb 현종개수, wsa 숙종, wsb 숙종보궐정오, wta 경종, wtb 경종수정, wua 영조, wva 정조, wwa 순조, wxa 헌종, wya 철종",
+          "run_on": "2026-12-04",
+          "run_id": "20261204-p2-dossier"
+        }
+      ],
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c003",
+      "field": "applicability.period",
+      "statement": "9류는 조선 후기까지 이어졌다. 1720년 경종의 즉위 의식에서 사왕(嗣王)은 '平天九旒冠'을 썼다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wta_10006013_004",
+          "locator_type": "sillok_article_id",
+          "quote_original": "嗣王戴平天九旒冠, 御黑冕服",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 14
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "사왕이 평천 구류관을 쓰고 흑면복을 입다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1720",
+        "polity_status": "joseon_kingdom"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c004",
+      "field": "change_event",
+      "statement": "1897년 고종이 황제로 즉위하면서 면류관도 천자의 12류면으로 바뀌었다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "B",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-myeollyugwan",
+          "quote_original": "1897년 고종이 황제로 즉위하면서, 면류관도 천자의 면류관인 12류면으로 바뀌었다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 47
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "locator": "내용",
+          "locator_type": "section"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: the quoted sentence was re-found verbatim in the locally stripped page text. Same model and session; not independent verification."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c013 on 2026-12-07. Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1897",
+        "polity_status": "korean_empire"
+      }
+    },
+    {
+      "claim_id": "c005",
+      "field": "variation",
+      "statement": "대한제국의 『대한예전』(1898)에서는 황제가 12류, 황태자가 9류 면류관을 썼다. 왕국 시기의 왕세자는 8류였다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "B",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillokwiki-myeollyugwan",
+          "quote_original": "황제는 12류 7채 12옥의 십이류면을 사용하고 황태자는 9류 5채 9옥의 구류면을 사용하였다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 53
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "locator": "개설",
+          "locator_type": "section"
+        },
+        {
+          "source_id": "src-encykorea-myeollyugwan",
+          "quote_original": "또 세자의 8류관은, “9류면과 모든 양식이 같으나",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 28
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "locator": "내용",
+          "locator_type": "section"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: the quoted sentence was re-found verbatim in the locally stripped page text. Same model and session; not independent verification."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c014 on 2026-12-07. Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1898",
+        "polity_status": "korean_empire"
+      }
+    },
+    {
+      "claim_id": "c006",
+      "field": "terminology",
+      "statement": "실록(태조–철종)에는 '十二旒'가 한 번도 나오지 않는다. '九旒'는 15개 기사에 나온다. 12류는 대한제국 이후의 일이며, 고종·순종실록은 이 검색에 포함되지 않았다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "D",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Drafted in P2; awaiting owner review."
+      },
+      "reasoning": "Measured absence with controls (華城 225 articles; XQZJ 0). The 고종·순종실록 (1897 onward) are a separate dataset and were not searched, so this says nothing about the empire period.",
+      "attestation": {
+        "status": "not_attested_in_searched_corpus",
+        "search_log": [
+          {
+            "corpus": "조선왕조실록 원문 bulk XML (태조–철종), 380,974 level5 articles",
+            "source_id": "src-sillok-wonmun",
+            "query": "十二旒",
+            "match_rule": "substring in the article's 한문 paragraph text (원주 included), headlines excluded; one article counted once",
+            "hit_count": 0,
+            "run_on": "2026-12-04",
+            "run_id": "20261204-p2-dossier",
+            "known_answer_control": {
+              "query": "華城 (expected 338 occurrences / 225 articles, as in the failure test)",
+              "hit_count": 225
+            },
+            "nonsense_control": {
+              "query": "XQZJ",
+              "hit_count": 0
+            }
+          }
+        ]
+      },
+      "qualifiers": {
+        "when": "1392/1863",
+        "polity_status": "joseon_kingdom"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c007",
+      "field": "historiography",
+      "statement": "실록위키는 끈 색에 관한 문헌 충돌을 짚는다: 『국조오례서례』에는 자색 끈(紫組)이 있으나 『태종실록』과 『상방정례』에는 보이지 않는다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "B",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillokwiki-myeollyugwan",
+          "quote_original": "『국조오례서례』에는 자색 끈[紫組] 두 줄을 늘여서 턱 아래에서 묶는다는 내용이 보이지만, 『태종실록』이나 『상방정례』 등의 기록에 자색 끈은 보이지 않는다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 88
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "locator": "형태",
+          "locator_type": "section"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: the quoted sentence was re-found verbatim in the locally stripped page text. Same model and session; not independent verification."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1392/1897",
+        "polity_status": "joseon_kingdom"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c008",
+      "field": "existence_of_example",
+      "statement": "현재 남아 있는 면류관 유물은 없다. 순종이 황제용 면복을 입은 사진에서 12류면을 확인할 수 있다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "B",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillokwiki-myeollyugwan",
+          "quote_original": "현재 면류관 유물은 남아 있지 않으나, 순종의 황제용 면복을 입은 사진에서 12류면을 사용하고 있는 모습을 확인할 수 있으며",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 69
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "locator": "형태",
+          "locator_type": "section"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: the quoted sentence was re-found verbatim in the locally stripped page text. Same model and session; not independent verification."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c015 on 2026-12-07. Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1907/1910",
+        "polity_status": "korean_empire"
+      }
+    },
+    {
+      "claim_id": "c009",
+      "field": "physical.form",
+      "statement": "1897년 10월 12일 고종의 황제 즉위식 기사는 '十二章袞冕'을 올렸다고 적는다. 이 기사에는 면류관의 류(旒) 수가 적혀 있지 않다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wza_13410012_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "舜澤進十二章袞冕, 加于聖躬",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 14
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "심순택이 십이장 곤면을 올려 성궁에 더하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-05",
+        "run_id": "20261205-quote-recheck",
+        "independent_of": {
+          "extraction_run_id": "20261205-review-prep",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_review_prep_2026-12-05.py, and the claim was also read against the source by claude-sonnet-5-5 in dossier/verification/. The drafting was done by the same model and session, so this checks the quote, not the reading."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-05"
+        },
+        "run_id": "20261205-review-prep",
+        "created_at": "2026-12-05T18:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Added 2026-12-05 to close an explainer gap; evidence in dossier/gap_search_empire_deposed_2026-12-05.md. Awaiting owner review. Wording and citations tightened the same day after the independent check."
+      },
+      "qualifiers": {
+        "when": "1897-10-12",
+        "polity_status": "korean_empire"
+      },
+      "reasoning": "Source caveat: 고종실록·순종실록 (with the 부록) were compiled 1927–1935 by the 이왕직 under Japanese rule; historians read their terminology with caution. Evidence: dossier/gap_search_empire_deposed_2026-12-05.md.",
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c010",
+      "field": "terminology",
+      "statement": "고종실록·순종실록(부록 포함)에는 '十二旒'가 나오지 않는다. 旒가 나오는 58건도 면류관의 류 수를 황제에 대해 적지 않는다. 12류 면류관의 근거는 실록 밖(예: 『대한예전』)에서 찾아야 한다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "D",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-05"
+        },
+        "run_id": "20261205-review-prep",
+        "created_at": "2026-12-05T18:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Added 2026-12-05 to close an explainer gap; evidence in dossier/gap_search_empire_deposed_2026-12-05.md. Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1897/1910",
+        "polity_status": "korean_empire"
+      },
+      "attestation": {
+        "status": "not_attested_in_searched_corpus",
+        "search_log": [
+          {
+            "corpus": "조선왕조실록 원문, 고종실록·순종실록·순종실록부록 (sillok.history.go.kr 원문 검색, ids wza_/wzb_/wzc_)",
+            "source_id": "src-sillok-wonmun",
+            "match_rule": "site 원문 search for the contiguous string; hits filtered by id prefix",
+            "run_on": "2026-12-05",
+            "run_id": "20261205-review-prep",
+            "known_answer_control": {
+              "query": "上薨 (expected: 세종's death wda_13202017_001 among the hits)",
+              "hit_count": 14
+            },
+            "nonsense_control": {
+              "query": "XQZJ",
+              "hit_count": 0
+            },
+            "query": "十二旒",
+            "hit_count": 0
+          },
+          {
+            "corpus": "조선왕조실록 원문, 고종실록·순종실록·순종실록부록 (sillok.history.go.kr 원문 검색, ids wza_/wzb_/wzc_)",
+            "source_id": "src-sillok-wonmun",
+            "match_rule": "site 원문 search for the contiguous string; hits filtered by id prefix",
+            "run_on": "2026-12-05",
+            "run_id": "20261205-review-prep",
+            "known_answer_control": {
+              "query": "上薨 (expected: 세종's death wda_13202017_001 among the hits)",
+              "hit_count": 14
+            },
+            "nonsense_control": {
+              "query": "XQZJ",
+              "hit_count": 0
+            },
+            "query": "冕十二旒",
+            "hit_count": 0
+          },
+          {
+            "corpus": "조선왕조실록 원문, 고종실록·순종실록·순종실록부록 (sillok.history.go.kr 원문 검색, ids wza_/wzb_/wzc_)",
+            "source_id": "src-sillok-wonmun",
+            "match_rule": "site 원문 search for the contiguous string; hits filtered by id prefix",
+            "run_on": "2026-12-05",
+            "run_id": "20261205-review-prep",
+            "known_answer_control": {
+              "query": "上薨 (expected: 세종's death wda_13202017_001 among the hits)",
+              "hit_count": 14
+            },
+            "nonsense_control": {
+              "query": "XQZJ",
+              "hit_count": 0
+            },
+            "query": "十二旒冕",
+            "hit_count": 0
+          },
+          {
+            "corpus": "조선왕조실록 원문, 고종실록·순종실록·순종실록부록 (sillok.history.go.kr 원문 검색, ids wza_/wzb_/wzc_)",
+            "source_id": "src-sillok-wonmun",
+            "match_rule": "site 원문 search for the contiguous string; hits filtered by id prefix",
+            "run_on": "2026-12-05",
+            "run_id": "20261205-review-prep",
+            "known_answer_control": {
+              "query": "上薨 (expected: 세종's death wda_13202017_001 among the hits)",
+              "hit_count": 14
+            },
+            "nonsense_control": {
+              "query": "XQZJ",
+              "hit_count": 0
+            },
+            "query": "旒十二",
+            "hit_count": 0
+          },
+          {
+            "corpus": "조선왕조실록 원문, 고종실록·순종실록·순종실록부록 (sillok.history.go.kr 원문 검색, ids wza_/wzb_/wzc_)",
+            "source_id": "src-sillok-wonmun",
+            "match_rule": "site 원문 search for the contiguous string; hits filtered by id prefix",
+            "run_on": "2026-12-05",
+            "run_id": "20261205-review-prep",
+            "known_answer_control": {
+              "query": "上薨 (expected: 세종's death wda_13202017_001 among the hits)",
+              "hit_count": 14
+            },
+            "nonsense_control": {
+              "query": "XQZJ",
+              "hit_count": 0
+            },
+            "query": "十二旒袞冕",
+            "hit_count": 0
+          }
+        ]
+      },
+      "reasoning": "Measured absence with controls in the 고종·순종 실록 (all five strings 0; known answer 上薨 14, nonsense XQZJ 0). All 58 旒 hits in 고종/순종 and the 부록 were read: 綴旒 metaphors, an 1882 crown-prince 冕旒冠, a foreign decoration, rhetoric; none gives the emperor's tassel count. The 1897 enthronement article has 十二章袞冕 (c009). Evidence: dossier/gap_search_empire_deposed_2026-12-05.md.",
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c011",
+      "field": "physical.form",
+      "statement": "『세종실록』 五禮 吉禮序例 冠冕圖의 '殿下冕服'은 국왕의 면복을 '玉圭'를 들고 '冕은 五色珠 九旒'이며 '旒마다 옥 9개(旒各九玉)'라고 적고, 이것이 '永樂 원년(1403)에 내려 준 제도에 의거한 것(依永樂元年賜與之制)'이라고 밝힌다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wda_20002016_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "殿下冕服 【依永樂元年賜與之制。】 玉圭。冕五色珠九旒, 【旒各九玉。】",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 36
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "전하의 면복. 영락 원년에 내려 준 제도에 의거했다. 옥규. 면은 오색주 구류이고, 류는 각기 9개의 옥으로 되어 있다",
+          "translation_by": "agent"
+        }
+      ],
+      "reasoning": "This is the primary-source statement of the 9류 crown that c001 reports from EncyKorea. The article is an undated 五禮 序例 entry (id form allowed by Q3, 2026-12-07), so it fixes the rule and its Ming origin, not a date of use; c003 shows the crown in use in 1720. The '앞뒤 18류' that c001 takes from EncyKorea is not stated in this passage.",
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-07",
+        "run_id": "20261207-opus-check",
+        "independent_of": {
+          "extraction_run_id": "20261207-q3-claim",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_triage_corrections_2026-12-07.py, and the claim was checked against the source by claude-opus-5-5 (dossier/verification/triage_corrections_2026-12-07/). The drafter was claude-sonnet-5-5, a different model, but the same family: errors both would make the same way can pass. Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-07"
+        },
+        "run_id": "20261207-q3-claim",
+        "created_at": "2026-12-07T12:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Added after Q3 made this article citable. Supports c001 and c002 and supersedes neither. Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1403",
+        "polity_status": "joseon_kingdom"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c012",
+      "field": "physical.form",
+      "statement": "한국민족문화대백과는 조선시대에 1403년(태종 3) 명나라에서 왕의 면복을 가져온 이후 한말까지 착용했다고 쓰고, 면류(冕旒)는 9류로서 앞뒤 18류이며 유마다 주·백·창·황·흑의 5채옥을 차례로 꿰었다고 설명한다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "B",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-myeollyugwan",
+          "locator": "내용",
+          "locator_type": "encykorea_section",
+          "quote_original": "조선시대에는 1403년(태종 3)에 명나라에서 왕의 면복을 가져온 이후 한말까지 착용하였다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 51
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07"
+        },
+        {
+          "source_id": "src-encykorea-myeollyugwan",
+          "locator": "내용",
+          "locator_type": "encykorea_section",
+          "quote_original": "면류(冕旒)는 9류로서 앞뒤 18류인데 유마다 주(朱)·백·창(蒼)·황·흑의 5채옥을 차례로 꿰었다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 56
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-07",
+        "run_id": "20261207-opus-check",
+        "independent_of": {
+          "extraction_run_id": "20261207-triage-corrections",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_triage_corrections_2026-12-07.py, and the claim was checked against the source by claude-opus-5-5 (dossier/verification/triage_corrections_2026-12-07/). The drafter was claude-sonnet-5-5, a different model, but the same family: errors both would make the same way can pass. Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-07"
+        },
+        "run_id": "20261207-triage-corrections",
+        "created_at": "2026-12-07T12:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c001. c001's period began in 1392, but the EncyKorea entry says the 면복 was worn from 1403 (태종 3). The new claim attributes the statement to the encyclopedia, starts the period at 1403 and adds the sentence that gives the date. Chosen during review (owner: proceed per Claude's recommendations). Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1403",
+        "polity_status": "joseon_kingdom"
+      },
+      "supersedes": {
+        "claim_ref": "c001",
+        "reason": "c001's period began in 1392, but the EncyKorea entry says the 면복 was worn from 1403 (태종 3). The new claim attributes the statement to the encyclopedia, starts the period at 1403 and adds the sentence that gives the date. Chosen during review (owner: proceed per Claude's recommendations).",
+        "actor": "20261207-triage-corrections",
+        "date": "2026-12-07"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c013",
+      "field": "change_event",
+      "statement": "한국민족문화대백과는 1897년 고종이 황제로 즉위하면서 면류관도 천자의 면류관인 12류면으로 바뀌었다고 쓰고, 『대한예전』 제복도설에서 황제의 면류에 7채옥주를 꿴 12류가 있다고 한다고 전한다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "B",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-myeollyugwan",
+          "locator": "내용",
+          "locator_type": "encykorea_section",
+          "quote_original": "1897년 고종이 황제로 즉위하면서, 면류관도 천자의 면류관인 12류면으로 바뀌었다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 47
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07"
+        },
+        {
+          "source_id": "src-encykorea-myeollyugwan",
+          "locator": "내용",
+          "locator_type": "encykorea_section",
+          "quote_original": "앞뒤에는 황·적·청·백·흑·홍·녹의 7채옥주를 꿴 12류가 있다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 36
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-07",
+        "run_id": "20261207-opus-check",
+        "independent_of": {
+          "extraction_run_id": "20261207-triage-corrections",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_triage_corrections_2026-12-07.py, and the claim was checked against the source by claude-opus-5-5 (dossier/verification/triage_corrections_2026-12-07/). The drafter was claude-sonnet-5-5, a different model, but the same family: errors both would make the same way can pass. Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-07"
+        },
+        "run_id": "20261207-triage-corrections",
+        "created_at": "2026-12-07T12:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c004. c004 stated the 12류 change as fact while resting on EncyKorea alone; the 실록 does not confirm the count (c009, c010). The new claim states it as what the encyclopedia says, with the 『대한예전』 passage it quotes. Chosen during review (owner: proceed per Claude's recommendations). Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1897",
+        "polity_status": "korean_empire"
+      },
+      "reasoning": "Interpretation, not in these quotes: the 12류 here rests on the encyclopedia and on the 『대한예전』 as the encyclopedia quotes it. The 고종실록 enthronement entry gives 十二章袞冕 and no 류 count, and 十二旒 does not occur in the 고종·순종실록 (c009, c010).",
+      "supersedes": {
+        "claim_ref": "c004",
+        "reason": "c004 stated the 12류 change as fact while resting on EncyKorea alone; the 실록 does not confirm the count (c009, c010). The new claim states it as what the encyclopedia says, with the 『대한예전』 passage it quotes. Chosen during review (owner: proceed per Claude's recommendations).",
+        "actor": "20261207-triage-corrections",
+        "date": "2026-12-07"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c014",
+      "field": "variation",
+      "statement": "실록위키는 1898년(광무 2) 편찬된 『대한예전』에서 대한제국의 황제는 12류 7채 12옥의 십이류면을, 황태자는 9류 5채 9옥의 구류면을 사용했다고 쓴다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "B",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillokwiki-myeollyugwan",
+          "locator": "개설",
+          "locator_type": "section",
+          "quote_original": "대한제국 시기에 면류관 제도는 1898년(광무 2)에 편찬된 『대한예전(大韓禮典)』 길례의 「제복도설(祭服圖說)」과 가례 서례의 「관복도설(冠服圖說)」 부분에 보이는데 황제는 12류 7채 12옥의 십이류면을 사용하고 황태자는 9류 5채 9옥의 구류면을 사용하였다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 147
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-07",
+        "run_id": "20261207-opus-check",
+        "independent_of": {
+          "extraction_run_id": "20261207-triage-corrections",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_triage_corrections_2026-12-07.py, and the claim was checked against the source by claude-opus-5-5 (dossier/verification/triage_corrections_2026-12-07/). The drafter was claude-sonnet-5-5, a different model, but the same family: errors both would make the same way can pass. Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-07"
+        },
+        "run_id": "20261207-triage-corrections",
+        "created_at": "2026-12-07T12:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c005. c005 stated the 『대한예전』 forms as fact while resting on 실록위키 and EncyKorea only, and put a kingdom-period fact (the 세자's 8류) in an empire-period claim (the validator's POLITY rule rejects that mix). The new claim states what 실록위키 says about the 1898 forms and drops the 세자 sentence, which the summary never used. Chosen during review (owner: proceed per Claude's recommendations). Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1898",
+        "polity_status": "korean_empire"
+      },
+      "supersedes": {
+        "claim_ref": "c005",
+        "reason": "c005 stated the 『대한예전』 forms as fact while resting on 실록위키 and EncyKorea only, and put a kingdom-period fact (the 세자's 8류) in an empire-period claim (the validator's POLITY rule rejects that mix). The new claim states what 실록위키 says about the 1898 forms and drops the 세자 sentence, which the summary never used. Chosen during review (owner: proceed per Claude's recommendations).",
+        "actor": "20261207-triage-corrections",
+        "date": "2026-12-07"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c015",
+      "field": "existence_of_example",
+      "statement": "실록위키는 현재 면류관 유물은 남아 있지 않으나 순종의 황제용 면복을 입은 사진에서 12류면을 확인할 수 있다고 쓴다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "B",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillokwiki-myeollyugwan",
+          "locator": "형태",
+          "locator_type": "section",
+          "quote_original": "현재 면류관 유물은 남아 있지 않으나, 순종의 황제용 면복을 입은 사진에서 12류면을 사용하고 있는 모습을 확인할 수 있으며",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 69
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-07",
+        "run_id": "20261207-opus-check",
+        "independent_of": {
+          "extraction_run_id": "20261207-triage-corrections",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_triage_corrections_2026-12-07.py, and the claim was checked against the source by claude-opus-5-5 (dossier/verification/triage_corrections_2026-12-07/). The drafter was claude-sonnet-5-5, a different model, but the same family: errors both would make the same way can pass. Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-07"
+        },
+        "run_id": "20261207-triage-corrections",
+        "created_at": "2026-12-07T12:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c008. c008's qualifier gave 1907/1910, years the 실록위키 passage does not state for the photograph, and it presented a wiki statement as fact. The new claim attributes it to 실록위키 and carries no period. Chosen during review (owner: proceed per Claude's recommendations). Awaiting owner review."
+      },
+      "qualifiers": {
+        "polity_status": "korean_empire"
+      },
+      "supersedes": {
+        "claim_ref": "c008",
+        "reason": "c008's qualifier gave 1907/1910, years the 실록위키 passage does not state for the photograph, and it presented a wiki statement as fact. The new claim attributes it to 실록위키 and carries no period. Chosen during review (owner: proceed per Claude's recommendations).",
+        "actor": "20261207-triage-corrections",
+        "date": "2026-12-07"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_id": "x001",
+      "claim_ids": [
+        "c012",
+        "c013"
+      ],
+      "nature": "polity",
+      "description": "9류 and 12류 are both 'the Korean king's crown' depending on period.",
+      "resolution": "reconciled",
+      "resolution_note": "Not a contradiction: 9류 applies to the kingdom (to 1897-10), 12류 to the emperor of the 대한제국. Each claim carries its polity_status.",
+      "independent_sources": false
+    }
+  ],
+  "gaps": [
+    {
+      "gap_id": "g001",
+      "question": "Do the 고종실록 / 순종실록 record the 12류 crown at the 1897 enthronement?",
+      "why_it_matters": "c004 rests on EncyKorea only; the primary record for 1897 was not searched (separate dataset 15053646).",
+      "candidate_sources": [
+        "data.go.kr 15053646 (고종·순종실록 bulk)",
+        "대한예전 (1898)"
+      ],
+      "needs_physical_access": false,
+      "status": "closed",
+      "note": "Not a library item: download the second dataset. Closed 2026-12-05 by the gap search (dossier/gap_search_empire_deposed_2026-12-05.md).",
+      "closed_by_claims": [
+        "c009",
+        "c010"
+      ]
+    },
+    {
+      "gap_id": "g002",
+      "question": "Which primary source states the 12류 crown for the Korean emperor (e.g. 『大韓禮典』 冕服 圖說), since the 실록 records only 十二章袞冕?",
+      "why_it_matters": "c004/c005 (12류 from 1897) rest on EncyKorea and 실록위키; the 실록 does not confirm the count (c009, c010).",
+      "candidate_sources": [
+        "『大韓禮典』 (장서각/규장각 digital images)"
+      ],
+      "needs_physical_access": false,
+      "status": "open",
+      "note": "Opened 2026-12-05 by the gap search."
+    }
+  ],
+  "common_misconceptions": [
+    {
+      "misconception_id": "m001",
+      "popular_claim": "Korean kings wore the 9-strand crown, so a Korean monarch on screen should wear 9류.",
+      "where_seen": [
+        "21세기 대군부인 (2026) controversy: production apology, https://v.daum.net/v/20260516185538912 (via research/kocca_gap/kocca_gap_failure_test_2026-12-04.md row 1)"
+      ],
+      "verdict": "polity_shifted",
+      "why": "9류 is right for the kingdom; from 1897 the emperor wore 12류. A modern setting that descends from the 대한제국 inherits the imperial form.",
+      "corrected_by_claims": [
+        "c012",
+        "c013"
+      ]
+    }
+  ],
+  "worldbuilding": [
+    {
+      "item_id": "w001",
+      "type": "setting_transfer_note",
+      "text": "An alternate-history 21st-century Korean monarchy that continues the 대한제국 would inherit the emperor's 12류 crown; only one that never became an empire would keep 9류. Writers should decide which line their setting continues before choosing the crown.",
+      "status": "interpretation",
+      "based_on_claims": [
+        "c012",
+        "c013"
+      ],
+      "inherited_grade": "B"
+    }
+  ],
+  "release": {
+    "release_doi": "10.5281/zenodo.24916323"
+  },
+  "review": {
+    "status": "human_reviewed",
+    "date": "2026-12-07",
+    "notes": "P2 demo dossier v0.1 draft. Every claim was drafted by an AI model; none is human-reviewed. Owner review is next (dossier/review_checklist.md). Owner approved on 2026-12-07. Owner note: Reviewed 2026-12-07 (owner: proceed per Claude's recommendations). c001, c004, c005, c008 replaced by c012-c015 as attributed statements (c004/c005 now say they rest on EncyKorea and 실록위키; c001 period starts 1403; c008 carries no year). c011 is the primary-source 九旒 claim. c006/c010 are measured absences kept at grade D. Two first attempts failed a check (quote variant character; kingdom/empire period mix) and are kept on file."
+  },
+  "record_provenance": {
+    "agent_role": "extraction",
+    "agent_type": "software",
+    "generated_by": {
+      "model": "claude-opus-5-5",
+      "provider": "Anthropic",
+      "date": "2026-12-04"
+    },
+    "run_id": "20261204-p2-dossier",
+    "created_at": "2026-12-04T20:10:00+09:00"
+  }
+}

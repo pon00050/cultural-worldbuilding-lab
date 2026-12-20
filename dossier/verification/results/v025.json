@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source (Encyclopedia of Korean Culture, 면류관 entry) says that 천자 uses 12 류 (백옥주 12류), and states: \"1897년 고종이 황제로 즉위하면서, 면류관도 천자의 면류관인 12류면으로 바뀌었다.\" The claim restates this sentence almost verbatim, so the year, actor, and 12류 detail all match the source. The 대한예전 passage that follows also describes a 12류 면제.",
+  "usage": {
+    "input": 6068,
+    "output": 185
+  }
+}

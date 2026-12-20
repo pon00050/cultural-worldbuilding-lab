@@ -1,0 +1,29 @@
+{
+  "item": "x020",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 8394,
+    "candidatesTokenCount": 183,
+    "totalTokenCount": 10854,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 8394
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 183
+      }
+    ],
+    "thoughtsTokenCount": 2277,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.06208,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The claim accurately reproduces both statements from the cited 한국민족문화대백과사전 entry on 면류관. The source explicitly states that in the Joseon period, the king's myeonbok was worn from 1403 (Taejong 3), when it was brought from Ming China, until the end of the dynasty (한말), and explains (citing the 제복도설 of 국조오례의) that the myeollyu had 9 strings (18 front and back), each strung in order with five-colored jades of red (주), white (백), blue-green (창), yellow (황), and black (흑). All dates, numbers, colors, and details match the source text."
+}

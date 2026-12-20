@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "Citation 1 says the 1788 renaming to 장용영 came after continued troop reinforcement and that the troops were filled by transfers from the 오군영 and other units. But the 이속 (transfers) it mentions happened in 1791 (용호영, 100 men) and 1793 (호위청). Only the 무예청 30 and 별기군/난후초 transfers have no date. The claim implies the 1788 renaming and the transfers were a single event, which the source does not state."
+    },
+    {
+      "type": "other",
+      "detail": "The claim's causal wording, that the renaming was followed by troop growth through transfers, is imprecise. The source says the 1788 장용영 was staffed by reductions and adjustments in other units. It also says the 1793 내영/외영 structure expanded the force further. Citation 2 gives only 1793 as the date of expansion into a 군영 and does not mention 1788, so it does not confirm the date."
+    }
+  ],
+  "reasoning": "Citation 1 states that in 1788 (정조 12) the 장용위 was expanded and reorganized into the 장용영. This supports the core of the claim. The troop increase through 이속 is also partly supported, since the source says the 장용영's troops were staffed through reductions and transfers from other units. The dates of the transfers differ from 1788, though: 용호영 in 1791 and 호위청 in 1793. The 1793 expansion is also a separate step. Citation 2 is silent on 1788 and dates the 군영 to 1793, so it adds no support. The 1788 renaming holds, but the claim compresses the timing of the 이속 and the growth, so the verdict is partly supported.",
+  "usage": {
+    "input": 11591,
+    "output": 568
+  }
+}

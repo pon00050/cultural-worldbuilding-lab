@@ -1,0 +1,989 @@
+{
+  "schema_version": "2.0.0",
+  "record_id": "cwl-evt-bongsudang-jinchan",
+  "kind": "event",
+  "labels": {
+    "ko": "봉수당 진찬",
+    "hanja": [
+      "奉壽堂進饌"
+    ],
+    "rr": "bongsudang-jinchan",
+    "en": "Banquet for Lady Hyegyeong at Bongsudang, Hwaseong (1795)",
+    "alt": [
+      "혜경궁 회갑 진찬(화성)"
+    ]
+  },
+  "domains": [
+    "events",
+    "ritual",
+    "customs"
+  ],
+  "scope": {
+    "when": "1795",
+    "where": "화성행궁 봉수당",
+    "polity_status": "joseon_kingdom"
+  },
+  "summary": {
+    "lang": "ko",
+    "text": "1795년 윤2월 13일(양력 4월 2일) 화성행궁 봉수당에서 정조가 혜경궁에게 올린 진찬(c001). 원행 일정으로 미리 계획되었고(c004), 산호에 맞춰 정조가 '千歲'를 외쳤다(c007). 같은 해 6월 18일에는 명정전과 내전에서 혜경궁에게 진찬이 한 번 더 있었다(c008).",
+    "based_on_claims": [
+      "c001",
+      "c007",
+      "c004",
+      "c008"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "c001",
+      "field": "date",
+      "statement": "1795년 윤2월 13일(양력 1795-04-02) 정조는 화성행궁 봉수당에 나아가 혜경궁에게 진찬을 올렸다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902113_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○乙未/御奉壽堂, 進饌于惠慶宮。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 17
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "봉수당에 나아가 혜경궁에게 진찬하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Upgrades cwl-evt-eulmyo-wonhaeng#c010 (relayed, C) to a full-text read (A)."
+      },
+      "qualifiers": {
+        "when": "1795-04-02",
+        "polity_status": "joseon_kingdom",
+        "when_original": {
+          "start": {
+            "text": "정조 19년 윤2월 13일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 19",
+            "year": 1795,
+            "month": 2,
+            "day": 13,
+            "leap_month": true,
+            "day_ganji": "乙未",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_11902113_001",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1795-04-02",
+              "julian": "1795-03-22",
+              "ganji_returned": "을미(乙未)",
+              "run_id": "20261204-p2-dossier"
+            },
+            "note": "day 干支 as printed in the 실록 XML day header (and, for the day's first article, at the head of its text)."
+          }
+        },
+        "where": [
+          "봉수당(奉壽堂)",
+          "화성행궁"
+        ]
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c002",
+      "field": "place",
+      "statement": "전날 상침(尙寢)이 행궁 내전 북벽에 남향으로 혜경궁의 자리를 설치했다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902113_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "前一日, 尙寢帥其屬, 設慈宮座於行宮內殿北壁南向",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 25
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "하루 전 상침이 그 속관을 거느리고 자궁의 자리를 행궁 내전 북벽에 남향으로 설치하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c010 on 2026-12-10. Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1795-04-02",
+        "polity_status": "joseon_kingdom",
+        "when_original": {
+          "start": {
+            "text": "정조 19년 윤2월 13일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 19",
+            "year": 1795,
+            "month": 2,
+            "day": 13,
+            "leap_month": true,
+            "day_ganji": "乙未",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_11902113_001",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1795-04-02",
+              "julian": "1795-03-22",
+              "ganji_returned": "을미(乙未)",
+              "run_id": "20261204-p2-dossier"
+            },
+            "note": "day 干支 as printed in the 실록 XML day header (and, for the day's first article, at the head of its text)."
+          }
+        }
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c003",
+      "field": "participants",
+      "statement": "진찬에서 정조가 직접 산호(山呼)를 하여 '千歲, 千歲, 千千歲'를 외쳤고, 명부와 여관 이하가 선 자리에서 함께 소리를 맞추었다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902113_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "唱山呼, 上拱手加額曰千歲, 唱山呼, 曰千歲, 唱再山呼, 曰千千歲。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 36
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "산호를 외치면 임금이 두 손을 이마에 얹고 천세라 하고 … 재산호에 천천세라 하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902113_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "凡呼千歲, 命婦及女官以下, 皆於立位齊聲應之。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 24
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "천세를 부를 때마다 명부와 여관 이하가 선 자리에서 일제히 소리 내어 응하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c007 on 2026-12-07. Directly relevant to the 千歲/萬歲 explainer (cwl-con-cheonse-manse)."
+      },
+      "qualifiers": {
+        "when": "1795-04-02",
+        "polity_status": "joseon_kingdom",
+        "when_original": {
+          "start": {
+            "text": "정조 19년 윤2월 13일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 19",
+            "year": 1795,
+            "month": 2,
+            "day": 13,
+            "leap_month": true,
+            "day_ganji": "乙未",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_11902113_001",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1795-04-02",
+              "julian": "1795-03-22",
+              "ganji_returned": "을미(乙未)",
+              "run_id": "20261204-p2-dossier"
+            },
+            "note": "day 干支 as printed in the 실록 XML day header (and, for the day's first article, at the head of its text)."
+          }
+        }
+      }
+    },
+    {
+      "claim_id": "c004",
+      "field": "relation",
+      "statement": "이 진찬은 을묘원행의 일정으로 미리 계획되었다. 윤2월 1일 하교는 9일에 자궁을 모시고 현륭원에 참배하고 화성행궁에 이르러 진찬하고 양로연을 행한다고 했다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902101_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "初九日陪慈宮, 詣顯隆園展謁, 至華城行宮, 進饌于慈宮, 仍行養老宴。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 36
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "9일에 자궁을 모시고 현륭원에 나아가 참배하고, 화성행궁에 이르러 자궁에게 진찬하고 이어 양로연을 행한다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Drafted in P2; awaiting owner review."
+      },
+      "value": {
+        "type": "record_ref",
+        "record_ref": "cwl-evt-eulmyo-wonhaeng"
+      },
+      "qualifiers": {
+        "when": "1795",
+        "polity_status": "joseon_kingdom"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c005",
+      "field": "sub_event",
+      "statement": "같은 해 혜경궁에게는 두 번째 진찬이 있었다. 6월 18일(양력 1795-08-02) 정조는 명정전에서 치사·전문·표리를 올리고 내전에서 진찬하였다. 그러므로 1795년의 '회갑연'은 하나가 아니다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11906018_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○丁酉/御明政殿, 親傳致詞、箋文、表裏, 詣內殿, 行親上禮, 進饌于慈宮。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 39
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "명정전에 나아가 친히 치사·전문·표리를 전하고, 내전에 나아가 친상례를 행하고 자궁에게 진찬하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c008 on 2026-12-07. Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1795-08-02",
+        "polity_status": "joseon_kingdom",
+        "when_original": {
+          "start": {
+            "text": "정조 19년 6월 18일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 19",
+            "year": 1795,
+            "month": 6,
+            "day": 18,
+            "leap_month": false,
+            "day_ganji": "丁酉",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_11906018_001",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1795-08-02",
+              "julian": "1795-07-22",
+              "ganji_returned": "정유(丁酉)",
+              "run_id": "20261204-p2-dossier"
+            },
+            "note": "day 干支 as printed in the 실록 XML day header (and, for the day's first article, at the head of its text)."
+          }
+        },
+        "where": "창경궁 내전"
+      }
+    },
+    {
+      "claim_id": "c006",
+      "field": "outcome",
+      "statement": "봉수당 진찬에 쓴 술잔 兕觥은 1800년 1월 왕세자 관례의 예작(醴爵)에 다시 쓰도록 명해졌다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_12401013_005",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○命冠禮時醴爵, 以乙卯奉壽堂進饌時兕觥入用",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 22
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "관례 때의 예작은 을묘년 봉수당 진찬 때의 시굉을 쓰라고 명하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c009 on 2026-12-07. Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1800",
+        "polity_status": "joseon_kingdom"
+      }
+    },
+    {
+      "claim_id": "c007",
+      "field": "participants",
+      "statement": "진찬에서 산호를 외치는 소리가 나면(唱山呼) 정조가 두 손을 이마에 얹고 '千歲, 千歲, 千千歲'라 했고, 천세를 부를 때마다 명부와 여관 이하가 선 자리에서 일제히 소리 내어 응했다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902113_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "唱山呼, 上拱手加額曰千歲, 唱山呼, 曰千歲, 唱再山呼, 曰千千歲。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 36
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "산호를 외치면 임금이 두 손을 이마에 얹고 천세라 하고 … 재산호에 천천세라 하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902113_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "凡呼千歲, 命婦及女官以下, 皆於立位齊聲應之。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 24
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "천세를 부를 때마다 명부와 여관 이하가 선 자리에서 일제히 소리 내어 응하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-07",
+        "run_id": "20261207-opus-check",
+        "independent_of": {
+          "extraction_run_id": "20261207-triage-corrections",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_triage_corrections_2026-12-07.py, and the claim was checked against the source by claude-opus-5-5 (dossier/verification/triage_corrections_2026-12-07/). The drafter was claude-sonnet-5-5, a different model, but the same family: errors both would make the same way can pass. Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-07"
+        },
+        "run_id": "20261207-triage-corrections",
+        "created_at": "2026-12-07T12:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c003. c003 said 정조 'did the 山呼 himself' and that the attendants 'joined voices with him'. In the article the 山呼 is called out (唱山呼) and the king responds with 千歲; the 명부 and 여관 answer at each 千歲. Chosen during review (owner: proceed per Claude's recommendations). Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1795-04-02",
+        "polity_status": "joseon_kingdom",
+        "when_original": {
+          "start": {
+            "text": "정조 19년 윤2월 13일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 19",
+            "year": 1795,
+            "month": 2,
+            "day": 13,
+            "leap_month": true,
+            "day_ganji": "乙未",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_11902113_001",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1795-04-02",
+              "julian": "1795-03-22",
+              "ganji_returned": "을미(乙未)",
+              "run_id": "20261204-p2-dossier"
+            },
+            "note": "day 干支 as printed in the 실록 XML day header (and, for the day's first article, at the head of its text)."
+          }
+        }
+      },
+      "supersedes": {
+        "claim_ref": "c003",
+        "reason": "c003 said 정조 'did the 山呼 himself' and that the attendants 'joined voices with him'. In the article the 山呼 is called out (唱山呼) and the king responds with 千歲; the 명부 and 여관 answer at each 千歲. Chosen during review (owner: proceed per Claude's recommendations).",
+        "actor": "20261207-triage-corrections",
+        "date": "2026-12-07"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c008",
+      "field": "sub_event",
+      "statement": "같은 해 혜경궁에게는 진찬이 한 번 더 있었다. 6월 18일(양력 1795-08-02) 정조는 명정전에 나아가 친히 치사·전문·표리를 전하고 내전에서 자궁에게 진찬했다. 윤2월 13일 봉수당 진찬과 함께, 1795년에 혜경궁에게 올린 진찬은 적어도 두 번 있었고 '회갑연'은 하나가 아니다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902113_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○乙未/御奉壽堂, 進饌于惠慶宮。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 17
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "을미일에 봉수당에 나아가 혜경궁에게 진찬을 올리다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11906018_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○丁酉/御明政殿, 親傳致詞、箋文、表裏, 詣內殿, 行親上禮, 進饌于慈宮。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 39
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "명정전에 나아가 친히 치사·전문·표리를 전하고, 내전에 나아가 친상례를 행하고 자궁에게 진찬하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-07",
+        "run_id": "20261207-opus-check",
+        "independent_of": {
+          "extraction_run_id": "20261207-triage-corrections",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_triage_corrections_2026-12-07.py, and the claim was checked against the source by claude-opus-5-5 (dossier/verification/triage_corrections_2026-12-07/). The drafter was claude-sonnet-5-5, a different model, but the same family: errors both would make the same way can pass. Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-07"
+        },
+        "run_id": "20261207-triage-corrections",
+        "created_at": "2026-12-07T12:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c005. c005 said 올리고 where the article says 親傳 (personally conveyed), put the 6월 18일 진찬 in 창경궁 (the article names only 명정전 and the 내전), and called it the 'second' banquet while citing only the 6월 18일 article. The new claim cites both articles and states what they say. Chosen during review (owner: proceed per Claude's recommendations). Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1795-08-02",
+        "polity_status": "joseon_kingdom",
+        "when_original": {
+          "start": {
+            "text": "정조 19년 6월 18일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 19",
+            "year": 1795,
+            "month": 6,
+            "day": 18,
+            "leap_month": false,
+            "day_ganji": "丁酉",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_11906018_001",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1795-08-02",
+              "julian": "1795-07-22",
+              "ganji_returned": "정유(丁酉)",
+              "run_id": "20261204-p2-dossier"
+            },
+            "note": "day 干支 as printed in the 실록 XML day header (and, for the day's first article, at the head of its text)."
+          }
+        }
+      },
+      "reasoning": "Interpretation, not in the articles: 명정전 is the main hall of 창경궁, so the 6월 18일 진찬 was held there; the articles name only 명정전 and the 내전. 'At least two' is the count of the two articles cited; the articles do not say there were no others.",
+      "supersedes": {
+        "claim_ref": "c005",
+        "reason": "c005 said 올리고 where the article says 親傳 (personally conveyed), put the 6월 18일 진찬 in 창경궁 (the article names only 명정전 and the 내전), and called it the 'second' banquet while citing only the 6월 18일 article. The new claim cites both articles and states what they say. Chosen during review (owner: proceed per Claude's recommendations).",
+        "actor": "20261207-triage-corrections",
+        "date": "2026-12-07"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c009",
+      "field": "outcome",
+      "statement": "1800년 1월 13일(정조 24) 관례 때의 예작(醴爵)은 을묘년 봉수당 진찬 때의 兕觥을 쓰라는 명이 내려졌다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_12401013_005",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○命冠禮時醴爵, 以乙卯奉壽堂進饌時兕觥入用",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 22
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "관례 때의 예작은 을묘년 봉수당 진찬 때의 시굉을 쓰라고 명하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-07",
+        "run_id": "20261207-opus-check",
+        "independent_of": {
+          "extraction_run_id": "20261207-triage-corrections",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_triage_corrections_2026-12-07.py, and the claim was checked against the source by claude-opus-5-5 (dossier/verification/triage_corrections_2026-12-07/). The drafter was claude-sonnet-5-5, a different model, but the same family: errors both would make the same way can pass. Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-07"
+        },
+        "run_id": "20261207-triage-corrections",
+        "created_at": "2026-12-07T12:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c006. c006 said the 관례 was the 왕세자's, but the article says only 冠禮. The new claim states what the article says and keeps the identification of the person in its reasoning as an inference. Chosen during review (owner: proceed per Claude's recommendations). Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1800",
+        "polity_status": "joseon_kingdom"
+      },
+      "reasoning": "Interpretation, not in the article: the 관례 was the crown prince's (the future 순조). The article names no person.",
+      "supersedes": {
+        "claim_ref": "c006",
+        "reason": "c006 said the 관례 was the 왕세자's, but the article says only 冠禮. The new claim states what the article says and keeps the identification of the person in its reasoning as an inference. Chosen during review (owner: proceed per Claude's recommendations).",
+        "actor": "20261207-triage-corrections",
+        "date": "2026-12-07"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c010",
+      "field": "place",
+      "statement": "윤2월 13일 봉수당 진찬의 하루 전(前一日), 곧 윤2월 12일에 상침(尙寢)이 소속 인원을 거느리고 행궁 내전 북벽에 남향으로 혜경궁의 자리를 설치했다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902113_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "前一日, 尙寢帥其屬, 設慈宮座於行宮內殿北壁南向",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 25
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-10",
+          "quote_translation": "하루 전 상침이 그 속관을 거느리고 자궁의 자리를 행궁 내전 북벽에 남향으로 설치하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-10",
+        "run_id": "20261210-gemini-flag-check",
+        "independent_of": {
+          "extraction_run_id": "20261210-gemini-flag-corrections",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the cached 실록 text by dossier/tools/apply_gemini_flag_corrections_2026-12-10.py, and the claim was checked against the source by gemini-4-neon (Google), a different model family from the drafter claude-opus-5-5 (dossier/verification/gemini_flag_corrections_2026-12-10/). Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-10"
+        },
+        "run_id": "20261210-gemini-flag-corrections",
+        "created_at": "2026-12-10T15:00:00+09:00"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "Supersedes c002. Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1795",
+        "polity_status": "joseon_kingdom"
+      },
+      "reasoning": "The 실록 article is dated 윤2월 13일 (乙未), the day of the banquet; the seating was set up 前一日, the day before. The day-level date of the act (윤2월 12일) is stated in the text only; its KASI conversion has not been run, so the structured date is kept at year precision.",
+      "supersedes": {
+        "claim_ref": "c002",
+        "reason": "Gemini (2026-12-10) flagged that c002 carried the 윤2월 13일 article date while the act happened 前一日. Confirmed against the 원문 and 국역 ('하루 전에'); the new claim names the day in its text and drops the off-by-one day-level date.",
+        "actor": "20261210-gemini-flag-corrections",
+        "date": "2026-12-10"
+      }
+    }
+  ],
+  "conflicts": [],
+  "gaps": [
+    {
+      "gap_id": "g001",
+      "question": "What did the 원행을묘정리의궤 record for this banquet: the 찬품 (dishes), the 樂章, the 儀註 and the list of guests?",
+      "why_it_matters": "The 실록 gives the rite only; a creator needs the table, music and seating, which are in the 의궤 권4 and its 도식.",
+      "candidate_sources": [
+        "원행을묘정리의궤 권4 진찬 (print translation)",
+        "NLK reading room"
+      ],
+      "needs_physical_access": true,
+      "status": "open",
+      "note": "Library visit P6."
+    },
+    {
+      "gap_id": "g002",
+      "question": "Which 1795 진찬 does EncyKorea call the formal 회갑연 at 연희당, and where does the name 연희당 come from?",
+      "why_it_matters": "c005's 실록 article says only 內殿.",
+      "candidate_sources": [
+        "원행을묘정리의궤 부편"
+      ],
+      "needs_physical_access": true,
+      "status": "open",
+      "note": "Library visit P6."
+    }
+  ],
+  "common_misconceptions": [
+    {
+      "misconception_id": "m001",
+      "popular_claim": "혜경궁의 회갑연은 1795년 화성에서 한 번 열렸다.",
+      "where_seen": [
+        "This project's own earlier drafts (research/reviews/reconciliation_history_2026-12-04.md B6). Spread outside the project not observed in P2."
+      ],
+      "verdict": "oversimplified",
+      "why": "The 실록 records two 진찬 for her in 1795: 윤2월 13일 at 봉수당 and 6월 18일 in the palace.",
+      "corrected_by_claims": [
+        "c001",
+        "c008"
+      ]
+    }
+  ],
+  "visual_references": [
+    {
+      "label": "화성능행도 병풍 (8폭; 봉수당진찬도 포함)",
+      "holder": "국립중앙박물관",
+      "object_number": "덕수1042",
+      "page_url": "https://www.museum.go.kr/site/main/relic/search/view?relicId=4508",
+      "iiif_manifest": null,
+      "depicts_claims": [
+        "c001"
+      ],
+      "read_method": "not_read",
+      "rights": {
+        "kogl_type": 1,
+        "republish_mode": "link_only",
+        "attribution_text": null,
+        "rights_evidence": "S",
+        "note": "URL discovered by the pilot-sources run (research/pilot_sources/pilot_sources_url_log_2026-12-04.md); 공공누리 Type 1 reported there [V by that run]. Not re-opened in P2, nothing downloaded."
+      },
+      "caution": "Painted after the event; a depiction, not a record. Panel identification not re-checked in P2."
+    },
+    {
+      "label": "화성원행의궤도 (화첩)",
+      "holder": "국립중앙박물관",
+      "object_number": "신수201",
+      "page_url": "https://www.museum.go.kr/site/main/relic/search/view?relicId=1919",
+      "iiif_manifest": null,
+      "depicts_claims": [
+        "c001"
+      ],
+      "read_method": "not_read",
+      "rights": {
+        "kogl_type": 1,
+        "republish_mode": "link_only",
+        "attribution_text": null,
+        "rights_evidence": "S",
+        "note": "URL discovered by the pilot-sources run (research/pilot_sources/pilot_sources_url_log_2026-12-04.md); 공공누리 Type 1 reported there [V by that run]. Not re-opened in P2, nothing downloaded."
+      },
+      "caution": "Album of the 의궤 illustrations; panel list not read in P2."
+    }
+  ],
+  "worldbuilding": [
+    {
+      "item_id": "w001",
+      "type": "visual_brief",
+      "text": "At the banquet the king himself leads the 'thousand years' acclamation for his mother, and the court ladies answer in unison from where they stand.",
+      "status": "interpretation",
+      "based_on_claims": [
+        "c007"
+      ],
+      "inherited_grade": "A"
+    }
+  ],
+  "release": {
+    "release_doi": "10.5281/zenodo.24916323"
+  },
+  "review": {
+    "status": "human_reviewed",
+    "date": "2026-12-07",
+    "notes": "P2 demo dossier v0.1 draft. Every claim was drafted by an AI model; none is human-reviewed. Owner review is next (dossier/review_checklist.md). Owner approved on 2026-12-07. Owner note: Reviewed 2026-12-07 (owner: proceed per Claude's recommendations). c003, c005, c006 replaced by c007, c008, c009 after each checker objection was confirmed against the article; each passed Opus. g001/g002 need the library visit."
+  },
+  "record_provenance": {
+    "agent_role": "extraction",
+    "agent_type": "software",
+    "generated_by": {
+      "model": "claude-opus-5-5",
+      "provider": "Anthropic",
+      "date": "2026-12-04"
+    },
+    "run_id": "20261204-p2-dossier",
+    "created_at": "2026-12-04T20:10:00+09:00"
+  }
+}

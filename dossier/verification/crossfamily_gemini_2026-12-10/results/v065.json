@@ -1,0 +1,34 @@
+{
+  "item": "v065",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 4290,
+    "candidatesTokenCount": 341,
+    "totalTokenCount": 9690,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4290
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 341
+      }
+    ],
+    "thoughtsTokenCount": 5059,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.09387,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "scope_overreach",
+      "detail": "The claim that 9-ryu myeonbok originated from Ming's 'bestowal system' (명의 사여 제도에서 왔다) generalizes beyond the cited 1403 Sillok entry, which only records a single instance of Ming imperial bestowal (欽依給賜) of a 9-tassel crown and 9-emblem robe to the King of Joseon and does not state that 9-ryu myeonbok originated from a Ming bestowal system or describe such an institutional framework."
+    }
+  ],
+  "reasoning": "The second sentence is supported by the source: the Taejong Sillok entry dated Taejong 3, 10th month, 27th day (1403) records a dispatch from the Ming Ministry of Rites (禮部咨) announcing the bestowal of gifts sent via envoys led by Huang Yan, listing under the King's official attire (國王冠服一副) one fragrant black crape 9-tassel Pyeongcheongwan (香皂皺紗九旒平天冠一頂) along with the nine-emblem robe set (九章絹地紗袞服一套). However, the first sentence goes beyond the text by claiming as a general institutional origin that 9-ryu myeonbok came from Ming's bestowal system (사여 제도), whereas this single 1403 record only attests to one specific bestowal event."
+}

@@ -1,0 +1,29 @@
+{
+  "item": "x032",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 7935,
+    "candidatesTokenCount": 239,
+    "totalTokenCount": 9234,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7935
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 239
+      }
+    ],
+    "thoughtsTokenCount": 1060,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.04329,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The claim and its date qualifier (정조 19년 윤2월 14일 丙申, 1795-04-03) match the cited Jeongjo Sillok article (wva_11902114_002) in full. The original classical Chinese text states that Jeongjo (上) said '予當爲群老興' ('내가 마땅히 노인들을 위해 일어서겠다') and had a seat-couch placed in front of the royal tent to show respect for age ('設座榻於幄次之前, 以示尊年之意'). It then states that the Master of Ceremonies knelt and requested that the king rise for the elders, whereupon the king rose and stood upon the couch before returning to his throne ('通禮跪, 啓請爲群老興, 上興立於榻上, 還陞座'). Every element of the claim is directly supported by the source."
+}

@@ -1,0 +1,34 @@
+{
+  "item": "v010",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 4477,
+    "candidatesTokenCount": 342,
+    "totalTokenCount": 8439,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4477
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 342
+      }
+    ],
+    "thoughtsTokenCount": 3620,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.07286,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The 'when' qualifier sets the period as 1392/1897, but 1392 does not appear in the source; the source explicitly states that in the Joseon period the king's myeonbok (and myeollyugwan) was worn starting from 1403 (Taejong 3) when it was brought from Ming China, until it changed to a 12-ryu crown in 1897."
+    }
+  ],
+  "reasoning": "The core claim and quoted span accurately reflect the Encyclopedia of Korean Culture (한국민족문화대백과사전) entry on 면류관, which cites 『국조오례의』 서례 길례 제복도설 to state that the Joseon king's myeollyugwan had 9 ryu (18 ryu front and back), and notes that it changed to 12 ryu when Gojong became emperor in 1897. However, the qualifier 'when: 1392/1897' extends the start date back to 1392, whereas the source explicitly states that in Joseon it was worn after the king's myeonbok was brought from Ming in 1403 (태종 3). Because the start year differs from the source, the claim is only partly supported."
+}

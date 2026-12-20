@@ -1,0 +1,29 @@
+{
+  "item": "v035",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 4397,
+    "candidatesTokenCount": 231,
+    "totalTokenCount": 5716,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4397
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 231
+      }
+    ],
+    "thoughtsTokenCount": 1088,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.03298,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The cited Sillok article (정조 19년 윤2월 14일 丙申, wva_11902114_002) records King Jeongjo hosting the Yangnoyeon (養老宴) at Nangnamheon. In it, Jeongjo (上) states: '壽考之化, 由於慈德。群老醉飽, 亦我慈宮之賜也。今日群老之稱觴上壽, 皆歸之慈宮也。' Under Jeongjo, 慈宮 unambiguously refers to Lady Hyegyeong (혜경궁). The claim accurately summarizes Jeongjo attributing the feast and its blessings to her grace, accurately translates the quoted clause '群老醉飽, 亦我慈宮之賜也' as '노인들이 취하고 배부른 것도 우리 자궁께서 내리신 것이다', and matches the date header and qualifiers."
+}

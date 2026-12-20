@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-grp-jangyongyeong#c018",
+  "statement": "우리역사넷(신편 한국사)은 장용영이 처음부터 군사권의 일원화를 표방하지는 않았다고 하면서, 5군영 규모의 점차적인 축소와 병행되었다고 보고 '드러나지 않도록 점진적으로 군사권의 일원화를 도모했던 것'이라고 평가한다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The 신편 한국사 page on 우리역사넷 says: '장용영은 처음부터 군사권의 일원화를 표방하지는 않았다.' It then says the expansion of 장용영 '또한 5군영 규모의 점차적인 축소와 병행되고 있기도 했다,' and concludes '드러나지 않도록 점진적으로 군사권의 일원화를 도모했던 것이다.' The claim reproduces all three points and the quoted evaluation faithfully. The qualifier dates also match the source. 1785 is 정조 9년, when 장용위 was established and 장용영's founding began. 1793 is 정조 17년, when the 내영·외영 system was proclaimed.",
+  "usage": {
+    "input": 9709,
+    "output": 479
+  },
+  "served_by": "claude-opus-5-5"
+}

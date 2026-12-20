@@ -1,0 +1,22 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The source passage gives no date of 1800 or January, and no month. The claim's 'January 1800' is not in the quoted text, which carries only the article ID and volume details."
+    },
+    {
+      "type": "person_or_actor",
+      "detail": "The source says only 'the 冠禮 (capping ceremony)' with no mention of 王世子 (the crown prince). The claim's identification of the ceremony as the crown prince's is not in this text."
+    },
+    {
+      "type": "other",
+      "detail": "The source says the 兕觥 was to be brought in and used (入用) as the 醴爵. The claim says it was ordered used 'again', which fits loosely, but the commissioning of the order is not attributed to anyone."
+    }
+  ],
+  "reasoning": "The core is supported: the text orders that the 冠禮 醴爵 use the 兕觥 from the 乙卯 奉壽堂 進饌. But the passage has no date, so '1800년 1월' cannot be checked from it, and it does not say the ceremony was for the crown prince. Those details go beyond the source text provided.",
+  "usage": {
+    "input": 1322,
+    "output": 363
+  }
+}

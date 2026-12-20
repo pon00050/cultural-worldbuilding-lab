@@ -1,0 +1,29 @@
+{
+  "item": "x011",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 7988,
+    "candidatesTokenCount": 191,
+    "totalTokenCount": 12470,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7988
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 191
+      }
+    ],
+    "thoughtsTokenCount": 4291,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.09119,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Citation 1 (Gojong Sillok, 1900/5/11) quotes a petition (上言) by Eom Ju-ho and others in which Danjong's death in the 10th month of Jeongchuk (1457) is recorded as '端廟昇遐', referring to him by his restored royal titles (端宗大王, 端廟) and royal tomb (莊陵). Citation 2 (Sejo Sillok, 1457/10/21) records the same death of Danjong (then called 魯山) as '自縊而卒'. Every element of the claim—dates, source type, exact quotations, and the identity of the event—is directly supported by the two sources."
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The article is dated 정조 19년 윤2월 13일 乙未, which matches the claimed lunar date and day ganji. The stated Gregorian date of 1795-04-02 is consistent with that. The text says \"御奉壽堂, 進饌于惠慶宮\", so 정조 went to 봉수당 and 진찬 was offered to 혜경궁. The article also describes the setting as the 行宮 inner hall and mentions the \"新邑\". Together with 봉수당 itself, this makes 화성행궁 an unambiguous identification, even though 화성 is not named outright in this passage. 정조 is the actor, shown by 上 performing the offerings and the rites. No part of the claim goes beyond the source.",
+  "usage": {
+    "input": 15211,
+    "output": 676
+  }
+}

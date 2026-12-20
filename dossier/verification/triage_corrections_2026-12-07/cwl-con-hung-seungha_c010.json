@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-con-hung-seungha#c010",
+  "statement": "세종(1450)부터 명종(1567)까지, 재위 중 죽은 일곱 왕의 사망 기사는 서술에서 '上薨'으로 적혔다: 세종·문종·예종·성종·중종·인종·명종(왕마다 기사 1건씩 확인). 이 일곱 건 밖의 왕과 기사는 이 주장에서 확인하지 않았다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Each of the seven cited 실록 articles records the king's death with the phrase '上薨' in its narrative. 세종 32년 2월 17일 (1450) reads '上薨于永膺大君第東別宮'. 문종 2년 5월 14일 (1452) reads '上薨于康寧殿'. 예종 1년 11월 28일 (1469) reads '辰時, 上薨于紫薇堂'. 성종 25년 12월 24일 (1494) reads '午時, 上薨于大造殿'. 중종 39년 11월 15일 (1544) reads '酉時, 上薨于歡慶殿小寢'. 인종 1년 7월 1일 (1545) reads '卯時, 上薨于淸讌樓下小寢'. 명종 22년 6월 28일 (1567) reads '丑時。上薨于景福宮養心堂'. The date headers place each article within the named king's reign and match the 1450–1567 range. The sources do not themselves state that these were the only kings who died in office in that span. However, the claim explicitly limits itself to these seven articles, one per king, and says it checked nothing beyond them, so it does not overreach what the sources show.",
+  "usage": {
+    "input": 26674,
+    "output": 1041
+  },
+  "served_by": "claude-opus-5-5"
+}

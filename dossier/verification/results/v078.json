@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim says Jeongjo named the fortress '華城' on this day. The source says only that 名此城曰華城 ('taking the meaning of the Hua-region person's blessing, [this city] is named Hwaseong'). It does not say the naming happened that day. The king speaks as though the name was already settled, and mentions that he had told the 領府事 about 華城 and 柳川 the day before ('昨以華城、柳川之義, 已有諭及於領府事者'). The claim presents the naming as a new act of 1/15, which the text does not establish."
+    },
+    {
+      "type": "other",
+      "detail": "The claim leaves out the source's stated reason for the name, 取華人祝聖之意 (adopting the blessing offered to the sage-king by the person of Hua). The claim's parenthetical covers only the 花/華 equivalence."
+    }
+  ],
+  "reasoning": "The date (정조 18년 1월 15일 癸卯, 1794-02-14) matches the header. The source says the king climbed 八達山 and surveyed the site for the fortress wall ('仍登八達山, 周覽築城基址'), which supports the first half. It also contains '名此城曰華城, 花與華通', which supports the name and the 花/華 point. However, the name is spoken of as already fixed, and the king had mentioned it to the 領府事 the previous day. So the claim that he named it on this day goes beyond the source.",
+  "usage": {
+    "input": 11266,
+    "output": 487
+  }
+}

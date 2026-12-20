@@ -1,0 +1,29 @@
+{
+  "item": "x019",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 1636,
+    "candidatesTokenCount": 161,
+    "totalTokenCount": 2888,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1636
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 161
+      }
+    ],
+    "thoughtsTokenCount": 1091,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.02369,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source header confirms the location (세종실록 五禮 吉禮序例 冠冕圖 殿下冕服), and the classical Chinese text explicitly states '殿下冕服 【依永樂元年賜與之制。】 玉圭。冕五色珠九旒, 【旒各九玉。】'. Every element of the claim—including the Yongle 1st year (1403) date conversion, the jade tablet (玉圭), the crown with nine strings of five-colored beads (冕五色珠九旒), and nine jade beads per string (旒各九玉)—matches the source text accurately."
+}

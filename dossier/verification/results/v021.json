@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The 실록 entry for 정조 20년 11월 9일 (庚戌) opens with 「華城城役儀軌 成」, so the completion is dated correctly. The stated Gregorian date of 1796-12-07 is consistent with the lunar date, and I accept it. 정조 then tells 조심태: 「此書刊行, 使擧世人, 曉然知城役本末, 可也」, which matches the claim that he ordered it published so the whole world would know the construction's 본말. The claim's word \"원고\" (manuscript) is not in the source. It follows reasonably, because the book is described as finished and only then ordered to be printed. The claim also leaves out that the order was addressed to 조심태, but that omission does not change its meaning.",
+  "usage": {
+    "input": 2502,
+    "output": 563
+  }
+}

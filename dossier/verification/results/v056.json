@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim says 'this is the start of the 외영(화성)/내영(한성) system.' The article does not say so. It only mentions 內營 and 外營 in passing, in the clause on military supplies and provisions (內外營軍需、兵食), and it never calls this the beginning of such a system."
+    },
+    {
+      "type": "other",
+      "detail": "The claim says only that the 유수 concurrently held 장용외사. The source also has him concurrently serve as 행궁정리사 and adds a 판관. This is an omission, not a contradiction."
+    }
+  ],
+  "reasoning": "Original text: 1793 (정조 17) 1월 12일 丙午, 改號水原府爲華城, 陞府使爲留守, 兼壯勇外使、行宮整理使, and 改壯勇營兵房爲壯勇使, 置都提擧. The date, the renaming, the 유수 holding 장용외사 concurrently, the 병방→장용사 change and the 도제거 are all stated in the source and occur on the same day. The 2/22 Gregorian conversion looks consistent. The final sentence, which presents this as the origin of the 내영/외영 system, is the claim's own interpretation. The source supports only a weaker version: 內營 and 外營 appear as terms, and 'waiting for the 외사 to come out' implies an external command structure. It does not name 한성 as the 내영 location or call this the start of the system. The factual parts are supported and the framing goes beyond the text, so the verdict is partly supported.",
+  "usage": {
+    "input": 9231,
+    "output": 523
+  }
+}

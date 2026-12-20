@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "person_or_actor",
+      "detail": "The source says the photograph shows 순종 (Sunjong) in imperial myeonbok with a 12-ryu crown. The claim says 고종 (Gojong), which the source does not support."
+    },
+    {
+      "type": "date",
+      "detail": "The qualifier '1907/1910' is not in the source. The source gives no date for the photograph. The years may be the claimant's inference tied to Sunjong's reign (1907-1910), but the source does not state them."
+    }
+  ],
+  "reasoning": "The first part of the claim, that no myeollyugwan relics survive today, matches the source: '현재 면류관 유물은 남아 있지 않으나'. The second part changes the person. The source says the photograph of 순종 in imperial myeonbok shows a 12-ryu crown, but the claim names 고종. Since the source gives no date, the 1907/1910 qualifier is also unsupported. The actor is a key element of the claim, so the claim is only partly supported.",
+  "usage": {
+    "input": 5596,
+    "output": 337
+  }
+}

@@ -1,0 +1,540 @@
+{
+  "schema_version": "2.0.0",
+  "record_id": "cwl-grp-jangyongyeong",
+  "kind": "group",
+  "labels": {
+    "ko": "장용영",
+    "hanja": [
+      "壯勇營"
+    ],
+    "rr": "jangyongyeong",
+    "en": "Jangyongyeong (Robust Guards Command)",
+    "alt": [
+      "장용위(壯勇衛, predecessor)",
+      "장용내영",
+      "장용외영"
+    ]
+  },
+  "domains": [
+    "military",
+    "government"
+  ],
+  "scope": {
+    "when": "1785/1802",
+    "where": "한양 (내영), 수원 화성 (외영)",
+    "polity_status": "joseon_kingdom"
+  },
+  "same_as": {
+    "encykorea": {
+      "id": "E0048705",
+      "url": "https://encykorea.aks.ac.kr/Article/E0048705",
+      "match": "exact",
+      "read_method": "model_summary"
+    }
+  },
+  "summary": {
+    "lang": "en",
+    "text": "Jeongjo's guard unit, which grew from the 1785 장용위 into a camp with an inner command in Seoul and an outer command at Hwaseong (1793) and was abolished in 1802. Founding-year conventions differ between sources (1785, 1788, 1793).",
+    "based_on_claims": [
+      "c001",
+      "c002",
+      "c003",
+      "c004",
+      "c008"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "c001",
+      "field": "definition",
+      "statement": "조선 후기 1793년(정조 17)에 왕권 강화를 위해 설치한 군영.",
+      "statement_lang": "ko",
+      "value": {
+        "type": "date",
+        "date": "1793"
+      },
+      "qualifiers": {
+        "when": "1793"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-jangyongyeong",
+          "locator": "정의",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-grp",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_jangyongyeong.json#c001"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c002",
+      "field": "founding",
+      "statement": "정조는 1785년 국왕 호위 전담부대인 장용위를 만들었고, 무과 출신 정예 금군을 두었다.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1785"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-jangyongyeong",
+          "locator": "1785 장용위",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        },
+        {
+          "source_id": "src-urihistory-jangyongyeong",
+          "locator": "1785",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-grp",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_jangyongyeong.json#c002"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c003",
+      "field": "renaming",
+      "statement": "1788년(정조 12)에 장용위가 장용영으로 개편되고 이속으로 병력이 늘었다.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1788"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-urihistory-jangyongyeong",
+          "locator": "1788",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        },
+        {
+          "source_id": "src-encykorea-jangyongyeong",
+          "locator": "not mentioned in this entry",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "silent",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-grp",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_jangyongyeong.json#c003"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "v1 cited the encykorea entry as 'qualifies' because it does not mention 1788; v2 records this as 'silent', which never counts as support."
+      }
+    },
+    {
+      "claim_id": "c004",
+      "field": "structure",
+      "statement": "1793년 장용영은 한성의 내영과 수원의 외영으로 나뉘었다.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1793"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-jangyongyeong",
+          "locator": "1793",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        },
+        {
+          "source_id": "src-urihistory-jangyongyeong",
+          "locator": "1793",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-grp",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_jangyongyeong.json#c004"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c005",
+      "field": "location",
+      "statement": "외영은 수원이 화성으로 승격되고 부사가 정2품 유수로 오르면서 수원 화성을 중심으로 설치되었고, 입방군 20초와 협수군 22초를 두었다.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1793",
+        "where": "수원 화성"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-jangyongyeong",
+          "locator": "외영",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-grp",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_jangyongyeong.json#c005"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c006",
+      "field": "strength",
+      "statement": "내영은 마보군 3초에서 5사 25초로 확대되었다.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1793",
+        "where": "한양"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-jangyongyeong",
+          "locator": "내영",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-grp",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_jangyongyeong.json#c006"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c007",
+      "field": "change_event",
+      "statement": "1798년 외영은 오위법에 따라 개편되었다.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1798"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "low",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-jangyongyeong",
+          "locator": "1798 개편",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-grp",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_jangyongyeong.json#c007"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c008",
+      "field": "abolition",
+      "statement": "장용영은 정조 사후 1802년(순조 2) 혁파되었다. 우리역사넷은 1801년 재정 삭감 뒤 심환지의 건의와 정순왕후의 명으로 혁파되었다고 쓴다.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1802"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-jangyongyeong",
+          "locator": "혁파",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        },
+        {
+          "source_id": "src-urihistory-jangyongyeong",
+          "locator": "혁파",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-grp",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_jangyongyeong.json#c008"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c009",
+      "field": "relation",
+      "statement": "1794년 을묘원행을 준비하는 정리소가 장용영 조방에 설치되었다.",
+      "statement_lang": "ko",
+      "value": {
+        "type": "record_ref",
+        "record_ref": "cwl-evt-eulmyo-wonhaeng"
+      },
+      "qualifiers": {
+        "when": "1794"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-wonhaeng-uigwe",
+          "locator": "기관",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-grp",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_jangyongyeong.json#c009"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c010",
+      "field": "purpose",
+      "statement": "장용영은 5군영의 군사를 옮겨 와 그 군사력을 약화시키고 왕권을 강화하는 수단이었다는 평가가 있다.",
+      "statement_lang": "ko",
+      "status": "interpretation",
+      "evidence_grade": "C",
+      "confidence": "low",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-urihistory-gunjugwon",
+          "locator": "search-result snippet of 우리역사넷 '장용영과 군주권 강화'; page not read",
+          "read_method": "snippet",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "reasoning": "Evaluation by the cited author, from a search snippet only.",
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-grp",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_jangyongyeong.json#c010"
+      },
+      "review": {
+        "status": "draft"
+      }
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_id": "x001",
+      "claim_ids": [
+        "c001",
+        "c002",
+        "c003"
+      ],
+      "nature": "date",
+      "description": "Founding is dated 1785 (장용위), 1788 (renamed 장용영) or 1793 (군영 with 내영/외영). The sources describe different milestones, not different events.",
+      "resolution": "reconciled",
+      "resolution_note": "Milestones: 1785 장용위, 1788 장용영, 1793 내영/외영. Which one counts as 'founding' is a convention.",
+      "independent_sources": false
+    }
+  ],
+  "gaps": [
+    {
+      "gap_id": "g001",
+      "question": "Troop strength and funding of the 장용영 in the 1790s, and its exact role in the 1795 procession escort.",
+      "candidate_sources": [
+        "장용영고사",
+        "정조실록",
+        "보물 장용영 본영도형 (국가유산청)"
+      ],
+      "status": "open"
+    }
+  ],
+  "release": {
+    "release_doi": null
+  },
+  "review": {
+    "status": "draft",
+    "notes": "Pages read via summarising fetch tool: all citations S, grade C. Ported to schema v2 by run 20261204-schema_v2-port (2026-12-04): sources moved to schema/sources/, read_method recorded per citation, reconciliation corrections applied as new or superseding claims."
+  },
+  "record_provenance": {
+    "agent_role": "extraction",
+    "agent_type": "software",
+    "run_id": "20261204-filltest-grp",
+    "created_at": "2026-12-04T18:50:00+09:00",
+    "generated_by": {
+      "model": "claude-sonnet-5-5",
+      "provider": "Anthropic",
+      "date": "2026-12-04"
+    },
+    "ported_from": "research/data_model/fill_test/record_jangyongyeong.json"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-evt-nangnamheon-yangnoyeon#c009",
+  "statement": "1795년 윤2월 14일(양력 1795-04-03) 정조는 화성행궁 낙남헌에서 양로연을 베풀었다. 바로 전날인 윤2월 13일(乙未)에는 같은 행궁의 봉수당에서 혜경궁에게 진찬을 올렸다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Citation 1 is dated 정조 19년 윤2월 14일 丙申. It states 御洛南軒, 行養老宴 and places the setup at the 行宮正殿. Citation 2 is dated 윤2월 13일 乙未, the day before. It states 御奉壽堂, 進饌于惠慶宮 and places 慈宮's seat in the 行宮內殿, so both events took place at the 행궁. Its texts refer to the place as 華 (恭陪于華, 時觀于華), which supports reading the 행궁 as 화성행궁. The cyclical day names are consecutive (乙未 → 丙申), which fits the stated conversion of 윤2월 14일 to 1795-04-03. Every part of the claim is borne out by the sources.",
+  "usage": {
+    "input": 20827,
+    "output": 577
+  },
+  "served_by": "claude-opus-5-5"
+}

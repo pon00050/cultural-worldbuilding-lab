@@ -1,0 +1,14 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim says the 양로연 was the day after the 봉수당 진찬. The cited article never mentions 봉수당 or 진찬. It only has 정조 saying \"昨日雖皆簪花\" (yesterday everyone was given flowers), which implies some event the day before but does not name it or say where it was held."
+    }
+  ],
+  "reasoning": "The quoted span \"御洛南軒, 行養老宴\" confirms that 정조 held the 양로연 at 낙남헌. The text refers to the 行宮正殿 and sets the seating for the elders at 낙남헌, so the 화성행궁 location is acceptable. The date 윤2월 14일 is not printed in the text shown. It comes from the article ID (wva_11902114) and the qualifier metadata, and I accept the stated Gregorian conversion. The final sentence, \"봉수당 진찬 다음 날이다\", is not stated in this source. The remark about flowers worn \"yesterday\" is consistent with a banquet on the 13th but does not identify it as the 봉수당 진찬. That part rests on outside knowledge, so the claim is only partly supported.",
+  "usage": {
+    "input": 6533,
+    "output": 951
+  }
+}

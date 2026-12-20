@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The claim dates the split to 1788, but both sources place the creation of the 내영/외영 structure in 1793 (정조 17). The 우리역사넷 text does say 1788 for the change to 장용영 and then adds that it was 'divided into 내영 and 외영', but its detailed section says '1793년(정조 17) 내영과 외영을 두면서'. EncyKorea says it became a full 군영 in 1793, and the 내영 emerged when 수원 was raised to 유수 that year. The claim's own qualifier says 1793, so the 1788 date in the text contradicts it."
+    },
+    {
+      "type": "other",
+      "detail": "The claim text (1788) and its qualifier (when: 1793) are internally inconsistent. The sources support 1793 for the 내영/외영 division, so the claim cannot be fully endorsed as written."
+    }
+  ],
+  "reasoning": "The sources agree on the structure: the 내영 was at 한성 (도성) and the 외영 at 수원 (화성). The date is the problem. 우리역사넷 says the 장용영 was established in 1788 and in one sentence adds that it was divided into 내영 and 외영. Its detailed section, however, dates the creation of the 내영 and 외영 to 1793, and EncyKorea dates the expansion into a full 군영 with 내영/외영 to 1793. The 1788 date in the claim therefore conflicts with the more specific evidence and with the claim's own qualifier of 1793. The structure is supported but the date is not reliably so, hence partly supported.",
+  "usage": {
+    "input": 11582,
+    "output": 531
+  }
+}

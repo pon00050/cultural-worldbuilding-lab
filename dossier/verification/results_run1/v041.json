@@ -1,0 +1,14 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "The sentence \"성을 쌓기 1년 전에 고을 이름이 먼저 바뀌었다\" (the name changed one year before the fortress was built) is not stated in the cited article. The source says nothing about when wall construction began, so the one-year gap cannot be verified from it."
+    }
+  ],
+  "reasoning": "The first sentence matches the source. The article (정조 17년 1월 12일, 丙午) says 改號水原府爲華城, and 陞府使爲留守, 兼壯勇外使、行宮整理使. The date matches the lunar date and the conversion is plausible. The second sentence, about the wall being built a year later, is outside the cited text. That makes it an unsupported addition.",
+  "usage": {
+    "input": 4999,
+    "output": 265
+  }
+}

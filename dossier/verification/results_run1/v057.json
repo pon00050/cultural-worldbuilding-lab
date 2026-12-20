@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source (Encyclopedia of Korean Culture, 장용영) says the outer camp (외영) was centered on Suwon Hwaseong, and that the 수원부 was renamed 화성 and its 부사 (정3품) was promoted to 유수 (정2품), concurrently holding the 장용외사 and 행궁정리부 posts. It states the 외영 organization consisted of 입방군 20초 and 협수군 22초. The year 1793 is given as the date of the 장용영's expansion into a full camp. The claim's causal framing (설치 with the promotion) fits the source's account of the 외영제. The source does not say 정2품 as '부사가 오르면서' in different terms, but it directly states the promotion from 정3품 부사 to 정2품 유수. All parts are supported.",
+  "usage": {
+    "input": 6817,
+    "output": 287
+  }
+}

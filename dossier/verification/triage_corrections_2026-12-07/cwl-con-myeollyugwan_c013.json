@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-con-myeollyugwan#c013",
+  "statement": "한국민족문화대백과는 1897년 고종이 황제로 즉위하면서 면류관도 천자의 면류관인 12류면으로 바뀌었다고 쓰고, 『대한예전』 제복도설에서 황제의 면류에 7채옥주를 꿴 12류가 있다고 한다고 전한다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Both parts of the claim appear in the Encykorea entry 면류관. First, the entry says: \"1897년 고종이 황제로 즉위하면서, 면류관도 천자의 면류관인 12류면으로 바뀌었다.\" This matches the claim's date, actor, and change. Second, the entry quotes ≪대한예전≫ 제복도설: \"앞뒤에는 황·적·청·백·흑·홍·녹의 7채옥주를 꿴 12류가 있다.\" The claim's summary, that the emperor's 면류 had 12 strands strung with jade beads in seven colours, is a faithful reflection of that line. The claim attributes both statements to the encyclopedia and does not assert them independently, which is accurate. No date, number, or actor discrepancies were found.",
+  "usage": {
+    "input": 9115,
+    "output": 291
+  },
+  "served_by": "claude-opus-5-5"
+}

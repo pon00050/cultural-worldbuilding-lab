@@ -1,0 +1,958 @@
+{
+  "schema_version": "2.0.0",
+  "record_id": "cwl-evt-nangnamheon-yangnoyeon",
+  "kind": "event",
+  "labels": {
+    "ko": "낙남헌 양로연",
+    "hanja": [
+      "洛南軒養老宴"
+    ],
+    "rr": "nangnamheon-yangnoyeon",
+    "en": "Banquet for the elderly at Nangnamheon, Hwaseong (1795)"
+  },
+  "domains": [
+    "events",
+    "ritual",
+    "customs",
+    "social_structure"
+  ],
+  "scope": {
+    "when": "1795",
+    "where": "화성행궁 낙남헌",
+    "polity_status": "joseon_kingdom"
+  },
+  "summary": {
+    "lang": "ko",
+    "text": "1795년 윤2월 14일(양력 4월 3일) 낙남헌 양로연이고, 전날 13일에는 봉수당 진찬이 있었다(c009). 노인 389명(c002)에게 노란 수건과 비단을 주고(c004), 왕이 노인을 위해 좌탑 위에 일어섰으며(c008), 노인들은 춤추며 천세를 외쳤다(c006). 왕은 이를 혜경궁의 은혜로 돌렸다(c005).",
+    "based_on_claims": [
+      "c009",
+      "c002",
+      "c008",
+      "c004",
+      "c005",
+      "c006"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "c001",
+      "field": "date",
+      "statement": "1795년 윤2월 14일(양력 1795-04-03) 정조는 화성행궁 낙남헌에서 양로연을 베풀었다. 봉수당 진찬 다음 날이다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902114_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○御洛南軒, 行養老宴。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 12
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "낙남헌에 나아가 양로연을 행하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c009 on 2026-12-07. Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1795-04-03",
+        "polity_status": "joseon_kingdom",
+        "when_original": {
+          "start": {
+            "text": "정조 19년 윤2월 14일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 19",
+            "year": 1795,
+            "month": 2,
+            "day": 14,
+            "leap_month": true,
+            "day_ganji": "丙申",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_11902114_002",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1795-04-03",
+              "julian": "1795-03-23",
+              "ganji_returned": "병신(丙申)",
+              "run_id": "20261204-p2-dossier"
+            },
+            "note": "day 干支 as printed in the 실록 XML day header (and, for the day's first article, at the head of its text)."
+          }
+        },
+        "where": [
+          "낙남헌(洛南軒)",
+          "화성행궁"
+        ]
+      }
+    },
+    {
+      "claim_id": "c002",
+      "field": "participants",
+      "statement": "참석한 노인은 왕을 수행한 노인 영의정 홍낙성 등 15명과 사서인(士庶) 노인 374명이었다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902114_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "隨駕老人領議政洪樂性等十五人、士庶老人三百七十四人以次入庭。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 30
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "수가 노인 영의정 홍낙성 등 15인과 사서 노인 374인이 차례로 뜰에 들어오다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Drafted in P2; awaiting owner review."
+      },
+      "value": {
+        "type": "quantity",
+        "amount": 389,
+        "unit": "persons (15 + 374)"
+      },
+      "qualifiers": {
+        "when": "1795-04-03",
+        "polity_status": "joseon_kingdom",
+        "when_original": {
+          "start": {
+            "text": "정조 19년 윤2월 14일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 19",
+            "year": 1795,
+            "month": 2,
+            "day": 14,
+            "leap_month": true,
+            "day_ganji": "丙申",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_11902114_002",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1795-04-03",
+              "julian": "1795-03-23",
+              "ganji_returned": "병신(丙申)",
+              "run_id": "20261204-p2-dossier"
+            },
+            "note": "day 干支 as printed in the 실록 XML day header (and, for the day's first article, at the head of its text)."
+          }
+        }
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c003",
+      "field": "sub_event",
+      "statement": "정조는 '내가 노인들을 위해 일어서겠다'며 자리 앞에 의자를 놓고 일어섰다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902114_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "上曰: \"予當爲群老興。\" 設座榻於幄次之前, 以示尊年之意。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 31
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "임금이 '내가 마땅히 노인들을 위해 일어나겠다' 하고, 장막 앞에 좌탑을 설치하여 나이를 높이는 뜻을 보이다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c008 on 2026-12-05. Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1795-04-03",
+        "polity_status": "joseon_kingdom",
+        "when_original": {
+          "start": {
+            "text": "정조 19년 윤2월 14일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 19",
+            "year": 1795,
+            "month": 2,
+            "day": 14,
+            "leap_month": true,
+            "day_ganji": "丙申",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_11902114_002",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1795-04-03",
+              "julian": "1795-03-23",
+              "ganji_returned": "병신(丙申)",
+              "run_id": "20261204-p2-dossier"
+            },
+            "note": "day 干支 as printed in the 실록 XML day header (and, for the day's first article, at the head of its text)."
+          }
+        }
+      }
+    },
+    {
+      "claim_id": "c004",
+      "field": "sub_event",
+      "statement": "노인들에게 노란 명주 수건을 나누어 주어 지팡이 머리에 매게 하고, 각각 비단 한 단을 내렸다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902114_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "分頒黃紬巾, 使群老繫杖頭, 各賜帛一段。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 21
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "황주건을 나누어 주어 노인들이 지팡이 머리에 매게 하고, 각각 비단 1단을 내리다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1795-04-03",
+        "polity_status": "joseon_kingdom",
+        "when_original": {
+          "start": {
+            "text": "정조 19년 윤2월 14일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 19",
+            "year": 1795,
+            "month": 2,
+            "day": 14,
+            "leap_month": true,
+            "day_ganji": "丙申",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_11902114_002",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1795-04-03",
+              "julian": "1795-03-23",
+              "ganji_returned": "병신(丙申)",
+              "run_id": "20261204-p2-dossier"
+            },
+            "note": "day 干支 as printed in the 실록 XML day header (and, for the day's first article, at the head of its text)."
+          }
+        }
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c005",
+      "field": "purpose",
+      "statement": "정조는 이 잔치를 혜경궁의 은혜로 돌렸다: '노인들이 취하고 배부른 것도 우리 자궁께서 내리신 것이다.'",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902114_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "群老醉飽, 亦我慈宮之賜也。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 14
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "노인들이 취하고 배부른 것 또한 우리 자궁께서 내리신 것이다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1795-04-03",
+        "polity_status": "joseon_kingdom",
+        "when_original": {
+          "start": {
+            "text": "정조 19년 윤2월 14일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 19",
+            "year": 1795,
+            "month": 2,
+            "day": 14,
+            "leap_month": true,
+            "day_ganji": "丙申",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_11902114_002",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1795-04-03",
+              "julian": "1795-03-23",
+              "ganji_returned": "병신(丙申)",
+              "run_id": "20261204-p2-dossier"
+            },
+            "note": "day 干支 as printed in the 실록 XML day header (and, for the day's first article, at the head of its text)."
+          }
+        }
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c006",
+      "field": "sub_event",
+      "statement": "음식을 내리자 노인들이 모두 일어나 춤추며 '千歲'를 외쳤다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902114_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "賜饌, 群老皆起舞, 呼千歲。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 15
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "음식을 내리니 노인들이 모두 일어나 춤추며 천세를 부르다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1795-04-03",
+        "polity_status": "joseon_kingdom",
+        "when_original": {
+          "start": {
+            "text": "정조 19년 윤2월 14일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 19",
+            "year": 1795,
+            "month": 2,
+            "day": 14,
+            "leap_month": true,
+            "day_ganji": "丙申",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_11902114_002",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1795-04-03",
+              "julian": "1795-03-23",
+              "ganji_returned": "병신(丙申)",
+              "run_id": "20261204-p2-dossier"
+            },
+            "note": "day 干支 as printed in the 실록 XML day header (and, for the day's first article, at the head of its text)."
+          }
+        }
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c007",
+      "field": "sub_event",
+      "statement": "의식 음악으로 《여민락령》과 《낙양춘곡》이 연주되었다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902114_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "樂作《與民樂令》",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 8
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "《여민락령》을 연주하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902114_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "樂作《洛陽春曲》",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 8
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "《낙양춘곡》을 연주하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1795-04-03",
+        "polity_status": "joseon_kingdom",
+        "when_original": {
+          "start": {
+            "text": "정조 19년 윤2월 14일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 19",
+            "year": 1795,
+            "month": 2,
+            "day": 14,
+            "leap_month": true,
+            "day_ganji": "丙申",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_11902114_002",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1795-04-03",
+              "julian": "1795-03-23",
+              "ganji_returned": "병신(丙申)",
+              "run_id": "20261204-p2-dossier"
+            },
+            "note": "day 干支 as printed in the 실록 XML day header (and, for the day's first article, at the head of its text)."
+          }
+        }
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c008",
+      "field": "sub_event",
+      "statement": "정조는 '내가 마땅히 노인들을 위해 일어서겠다(予當爲群老興)'고 하고 악차(幄次) 앞에 좌탑(座榻)을 놓게 하여 노인을 높이는 뜻을 보였다. 통례가 꿇어앉아 노인들을 위해 일어서기를 청하자 정조는 좌탑 위에 일어섰다가 자리로 돌아갔다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902114_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "上曰: \"予當爲群老興。\" 設座榻於幄次之前, 以示尊年之意。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 31
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "임금이 '내가 마땅히 노인들을 위해 일어서겠다' 하고, 악차 앞에 좌탑을 설치하여 나이를 높이는 뜻을 보이다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902114_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "通禮跪, 啓請爲群老興, 上興立於榻上, 還陞座。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 25
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "통례가 꿇어앉아 노인들을 위해 일어서기를 아뢰어 청하니, 임금이 좌탑 위에 일어섰다가 다시 자리에 오르다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-05",
+        "run_id": "20261205-quote-recheck",
+        "independent_of": {
+          "extraction_run_id": "20261205-review-prep",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_review_prep_2026-12-05.py, and the claim was also read against the source by claude-sonnet-5-5 in dossier/verification/. The drafting was done by the same model and session, so this checks the quote, not the reading."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-05"
+        },
+        "run_id": "20261205-review-prep",
+        "created_at": "2026-12-05T18:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c003. c003 said the king set a chair in front of his seat and stood up as he spoke. The source has a 座榻 set in front of the 幄次, and the king standing on it later, at the 通禮's request (flagged by the claim check; confirmed in the 원문). Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1795-04-03",
+        "polity_status": "joseon_kingdom",
+        "when_original": {
+          "start": {
+            "text": "정조 19년 윤2월 14일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 19",
+            "year": 1795,
+            "month": 2,
+            "day": 14,
+            "leap_month": true,
+            "day_ganji": "丙申",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_11902114_002",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1795-04-03",
+              "julian": "1795-03-23",
+              "ganji_returned": "병신(丙申)",
+              "run_id": "20261204-p2-dossier"
+            },
+            "note": "day 干支 as printed in the 실록 XML day header (and, for the day's first article, at the head of its text)."
+          }
+        }
+      },
+      "supersedes": {
+        "claim_ref": "c003",
+        "reason": "c003 said the king set a chair in front of his seat and stood up as he spoke. The source has a 座榻 set in front of the 幄次, and the king standing on it later, at the 通禮's request (flagged by the claim check; confirmed in the 원문).",
+        "actor": "20261205-review-prep",
+        "date": "2026-12-05"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c009",
+      "field": "date",
+      "statement": "1795년 윤2월 14일(양력 1795-04-03) 정조는 화성행궁 낙남헌에서 양로연을 베풀었다. 바로 전날인 윤2월 13일(乙未)에는 같은 행궁의 봉수당에서 혜경궁에게 진찬을 올렸다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902114_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○御洛南軒, 行養老宴。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 12
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "낙남헌에 나아가 양로연을 행하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902113_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○乙未/御奉壽堂, 進饌于惠慶宮。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 17
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "을미일에 봉수당에 나아가 혜경궁에게 진찬을 올리다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-07",
+        "run_id": "20261207-opus-check",
+        "independent_of": {
+          "extraction_run_id": "20261207-c001-fix",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_triage_corrections_2026-12-07.py, and the claim was checked against the source by claude-opus-5-5 (dossier/verification/triage_corrections_2026-12-07/). The drafter was claude-sonnet-5-5, a different model, but the same family: errors both would make the same way can pass. Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-07"
+        },
+        "run_id": "20261207-c001-fix",
+        "created_at": "2026-12-07T12:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c001. c001 ended with 'the day after the 봉수당 진찬', but its only citation (the 양로연 article) does not mention the 진찬. The new claim cites the 윤2월 13일 article (乙未), which records the 진찬 at 봉수당, next to the 14일 article (丙申). Chosen by the owner during review. Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1795-04-03",
+        "polity_status": "joseon_kingdom",
+        "when_original": {
+          "start": {
+            "text": "정조 19년 윤2월 14일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 19",
+            "year": 1795,
+            "month": 2,
+            "day": 14,
+            "leap_month": true,
+            "day_ganji": "丙申",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_11902114_002",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1795-04-03",
+              "julian": "1795-03-23",
+              "ganji_returned": "병신(丙申)",
+              "run_id": "20261204-p2-dossier"
+            },
+            "note": "day 干支 as printed in the 실록 XML day header (and, for the day's first article, at the head of its text)."
+          }
+        },
+        "where": [
+          "낙남헌(洛南軒)",
+          "화성행궁"
+        ]
+      },
+      "supersedes": {
+        "claim_ref": "c001",
+        "reason": "c001 ended with 'the day after the 봉수당 진찬', but its only citation (the 양로연 article) does not mention the 진찬. The new claim cites the 윤2월 13일 article (乙未), which records the 진찬 at 봉수당, next to the 14일 article (丙申).",
+        "actor": "20261207-c001-fix",
+        "date": "2026-12-07"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "gap_id": "g001",
+      "question": "Does the 원행을묘정리의궤 give the same number of elders (15 + 374) and the names, ages and gifts?",
+      "why_it_matters": "The 실록 count is the only one read; the 의궤 lists may differ.",
+      "candidate_sources": [
+        "원행을묘정리의궤 권4 양로연 (print translation)"
+      ],
+      "needs_physical_access": true,
+      "status": "open",
+      "note": "Library visit P6."
+    }
+  ],
+  "visual_references": [
+    {
+      "label": "화성능행도 병풍 (낙남헌양로연도 포함)",
+      "holder": "국립중앙박물관",
+      "object_number": "덕수1042",
+      "page_url": "https://www.museum.go.kr/site/main/relic/search/view?relicId=4508",
+      "iiif_manifest": null,
+      "depicts_claims": [
+        "c001"
+      ],
+      "read_method": "not_read",
+      "rights": {
+        "kogl_type": 1,
+        "republish_mode": "link_only",
+        "attribution_text": null,
+        "rights_evidence": "S",
+        "note": "URL discovered by the pilot-sources run (research/pilot_sources/pilot_sources_url_log_2026-12-04.md); 공공누리 Type 1 reported there [V by that run]. Not re-opened in P2, nothing downloaded."
+      },
+      "caution": "Panel identification not re-checked in P2."
+    }
+  ],
+  "worldbuilding": [
+    {
+      "item_id": "w001",
+      "type": "visual_brief",
+      "text": "Old men and commoners with yellow silk cloths tied to the tops of their walking staffs, a gift from the king.",
+      "status": "interpretation",
+      "based_on_claims": [
+        "c004"
+      ],
+      "inherited_grade": "A"
+    }
+  ],
+  "release": {
+    "release_doi": "10.5281/zenodo.24916323"
+  },
+  "review": {
+    "status": "human_reviewed",
+    "date": "2026-12-07",
+    "notes": "P2 demo dossier v0.1 draft. Every claim was drafted by an AI model; none is human-reviewed. Owner review is next (dossier/review_checklist.md). Owner approved on 2026-12-07. Owner note: Reviewed 2026-12-07 in chat walk-through; c001 replaced by c009 at the owner's choice; c002 kept at the 실록 count with the 의궤 gap open."
+  },
+  "record_provenance": {
+    "agent_role": "extraction",
+    "agent_type": "software",
+    "generated_by": {
+      "model": "claude-opus-5-5",
+      "provider": "Anthropic",
+      "date": "2026-12-04"
+    },
+    "run_id": "20261204-p2-dossier",
+    "created_at": "2026-12-04T20:10:00+09:00"
+  }
+}

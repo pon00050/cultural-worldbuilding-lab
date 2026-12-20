@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source (Encyclopedia of Korean Culture entry on 거중기) defines it as '역학적인 원리를 이용하여 무거운 물체를 들어올리는 데 사용하던 기구', which matches the claim almost word for word. The qualifier 1792/1796 is not stated in the source excerpt, but it is metadata and not part of the definitional claim. The entry says the device was used for Suwon Fortress under Jeongjo, which is consistent with those years but not contradicted or required by the claim.",
+  "usage": {
+    "input": 4350,
+    "output": 192
+  }
+}

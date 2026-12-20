@@ -1,0 +1,29 @@
+{
+  "item": "x033",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 12892,
+    "candidatesTokenCount": 306,
+    "totalTokenCount": 16165,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 12892
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 306
+      }
+    ],
+    "thoughtsTokenCount": 2967,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.08777,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "정조실록 42권 정조 19년(1795) 윤2월 14일(丙申) 기사(wva_11902114_002)는 정조가 행궁(화성행궁) 낙남헌에 나아가 양로연을 베푼 사실('御洛南軒, 行養老宴', '設御座於行宮正殿北壁南向')을 기록하고 있으며, 윤2월 14일의 양력 환산(1795-04-03)도 타당하다. 또한 바로 전날인 정조 19년 윤2월 13일(乙未) 기사(wva_11902113_001)는 정조가 같은 행궁('行宮內殿', 본문 중 '恭陪于華', '時觀于華', '樂此新邑' 등으로 화성행궁임이 명확함)의 봉수당에서 혜경궁에게 진찬을 올린 사실('乙未/御奉壽堂, 進饌于惠慶宮')을 전하고 있다. 주장과 한정자의 모든 요소가 인용 사료에 의해 뒷받침된다."
+}

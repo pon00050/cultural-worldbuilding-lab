@@ -1,0 +1,14 @@
+{
+  "verdict": "not_supported",
+  "problems": [
+    {
+      "type": "person_or_actor",
+      "detail": "The claim says the banquet was offered to 정순왕후, but the source says 進饌于惠慶宮 (진찬을 혜경궁에게 올렸다). The 慈宮 in the ritual is 혜경궁, and the 致詞 addresses 孝康慈禧貞宣徽穆惠嬪 (혜빈 저하), not 정순왕후."
+    }
+  ],
+  "reasoning": "The date (정조 19년 윤2월 13일 乙未), the place (봉수당 in the 화성행궁 내전) and the king's attendance all match the source. The recipient is wrong. The source states 進饌于惠慶宮, and the ritual text and congratulatory address concern 혜경궁's 회갑. 정순왕후 is not mentioned, so the key actor is contradicted.",
+  "usage": {
+    "input": 15211,
+    "output": 296
+  }
+}

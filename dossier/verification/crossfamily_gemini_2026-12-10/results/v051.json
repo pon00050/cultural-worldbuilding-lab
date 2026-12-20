@@ -1,0 +1,38 @@
+{
+  "item": "v051",
+  "kind": "planted",
+  "usageMetadata": {
+    "promptTokenCount": 694,
+    "candidatesTokenCount": 278,
+    "totalTokenCount": 2464,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 694
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 278
+      }
+    ],
+    "thoughtsTokenCount": 1492,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.02863,
+  "verdict": "cannot_verify",
+  "problems": [
+    {
+      "type": "other",
+      "detail": "인용된 사료 원문이나 조선왕조실록 전체에 대한 검색 근거가 전혀 제시되지 않아, 해당 용어들의 미출현 및 실록 내 거중기 이름·사용 확인 불가 여부를 검증할 수 없다."
+    },
+    {
+      "type": "date",
+      "detail": "주장은 '태조–고종'을 범위로 들고 있으나 한정자(when)는 '1392/1863'(태조–철종 시기 및 고종 즉위년)으로 되어 있어 고종 재위 기간과 일치하지 않는다."
+    }
+  ],
+  "reasoning": "검증을 위한 사료 원문이나 실록 전체 검색 결과가 전혀 제공되지 않았다. 조선왕조실록(태조–고종) 전체에 擧重機·起重架·擧重架·起重機라는 용어가 한 번도 나오지 않는다는 부정 명제와, 실록만으로는 거중기의 이름도 사용도 확인할 수 없다는 주장은 주어진 자료가 없어 검증할 수 없다. 아울러 주장 본문의 '태조–고종'과 한정자 '1392/1863' 사이에 시기 범위 불일치도 존재한다."
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The article is dated 세종 10년 3월 19일 (1428) and records the 예조's 영조서의 (迎詔儀) proposal for receiving an imperial edict from Ming. In it the 司贊 calls 山呼萬歲, 山呼萬歲, 再山呼萬萬歲. The execution line then gives the actual shout as 萬歲萬歲萬萬歲, which matches the claim's 萬歲, 萬歲, 萬萬歲. The Korean translation renders the last call as '재산호 만세' in the command, but the classical original reads 萬萬歲, and the translation's own gloss of the executed shout is '만세, 만세, 만만세'. The phrase '같은 산호' implies a comparison with another ritual that the sources do not show. It is only framing, though, and does not change the content the sources state.",
+  "usage": {
+    "input": 8135,
+    "output": 598
+  }
+}

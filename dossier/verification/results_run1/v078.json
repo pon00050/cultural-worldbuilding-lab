@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The article is dated 癸卯 in the 정조 18년 1월 15일 entry. It says 上 climbed 八達山 and surveyed the site for the wall (仍登八達山, 周覽築城基址). The king then says 名此城曰華城, 花與華通, which matches the claim's naming and its note that 花 and 華 are interchangeable. The date 1794-02-14 is accepted as the stated conversion. The claim leaves out the 華人祝聖 rationale and the 柳川 discussion, but it does not contradict them. Calling the king the one who named the city is a fair reading of his own words in the passage.",
+  "usage": {
+    "input": 10860,
+    "output": 228
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-con-geojunggi#c005",
+  "statement": "거중기는 정조 때 수원성곽을 쌓는 데 쓰였고, 정약용의 『기중도설(起重圖說)』에 그림과 함께 설명되어 있다. 도르래로 물체를 들어 올리는 구조이다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The cited 한국민족문화대백과사전 entry 거중기 states each part of the claim. It says the device was used in the reign of 정조 to build the 수원 fortress walls. It says it is explained with illustrations in 정약용's 『기중도설』. It says it lifts objects by means of pulleys (도르래를 이용하여 물체를 들어올리게끔). The qualifier 1776/1800 matches 정조's reign, so it is consistent with the source's '정조 때'.",
+  "usage": {
+    "input": 5449,
+    "output": 185
+  },
+  "served_by": "claude-opus-5-5"
+}

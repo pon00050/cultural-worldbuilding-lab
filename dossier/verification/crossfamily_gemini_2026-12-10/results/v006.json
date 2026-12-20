@@ -1,0 +1,34 @@
+{
+  "item": "v006",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 1194,
+    "candidatesTokenCount": 299,
+    "totalTokenCount": 5972,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1194
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 299
+      }
+    ],
+    "thoughtsTokenCount": 4479,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.07525,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "mistranslation",
+      "detail": "The source specifies '匠手' (장수, skilled artisans/craftsmen), not '장인과 일꾼들' (artisans and general laborers). Rendering '匠手' as '장인과 일꾼들' mistranslates the compound and expands the scope of recipients beyond skilled craftsmen to include general laborers (such as 募軍/役夫) not mentioned in the text."
+    }
+  ],
+  "reasoning": "The Sillok entry for Jeongjo 20 (1796), 8th lunar month, 18th day (庚寅) states '犒饋華城役匠手, 遣承旨勞問。' This supports the date (1796, lunar 8/18), the Hwaseong construction project (華城役), the feasting/consoling with food (犒饋), and sending a royal secretary to inquire after their toil (遣承旨勞問). However, '匠手' specifically refers to skilled artisans/craftsmen (장인/장수), whereas the claim expands this to '장인과 일꾼들' (artisans and laborers), going beyond what the source states."
+}

@@ -1,0 +1,29 @@
+{
+  "item": "x021",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 7318,
+    "candidatesTokenCount": 229,
+    "totalTokenCount": 8581,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7318
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 229
+      }
+    ],
+    "thoughtsTokenCount": 1034,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.0409,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The cited entry '면류관' from 한국민족문화대백과사전 states verbatim that in 1897, when Gojong ascended as emperor, the myeollyugwan changed to the 12-ryu crown (12류면) of an emperor ('1897년 고종이 황제로 즉위하면서, 면류관도 천자의 면류관인 12류면으로 바뀌었다'). It immediately continues by quoting 『대한예전』 제복도설's description of this imperial crown, noting that front and back it has 12 strands (12류) threaded with seven-colored jade beads ('앞뒤에는 황·적·청·백·흑·홍·녹의 7채옥주를 꿴 12류가 있다'). Every part of the claim and the 1897 qualifier are directly supported by the cited source."
+}

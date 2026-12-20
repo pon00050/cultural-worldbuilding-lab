@@ -1,0 +1,34 @@
+{
+  "item": "v070",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 1184,
+    "candidatesTokenCount": 317,
+    "totalTokenCount": 8523,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1184
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 317
+      }
+    ],
+    "thoughtsTokenCount": 7022,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.11364,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "Both the claim ('단위(냥)') and the structured value ('unit': '(unit not written; 냥 by context)') identify the omitted unit as 냥 (兩) by context, but the cited Sillok article never mentions 兩 or currency (錢) and provides no contextual basis within the text to establish that the unit is 냥."
+    }
+  ],
+  "reasoning": "The date header (정조 20년 11월 9일, 1796) confirms the year 1796 and that 上 refers to 정조, and the classical Chinese text ('城役所費, 幾近八十萬。') directly supports that 정조 said the cost of the fortress construction was nearly 800,000 (on the same day 《화성성역의궤》 was completed) and that no unit is written in the sentence. However, stating that the unstated unit is 냥 ('단위(냥)' in the claim and '냥 by context' in the structured value) relies on outside knowledge rather than the cited source text, which contains no mention of currency or unit. Note also that the structured value encodes 'amount': 800000 without indicating approximation, though the claim prose faithfully renders 幾近八十萬 as '거의 80만에 가깝다'."
+}

@@ -1,0 +1,38 @@
+{
+  "item": "v040",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 9207,
+    "candidatesTokenCount": 358,
+    "totalTokenCount": 15265,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 9207
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 358
+      }
+    ],
+    "thoughtsTokenCount": 5700,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.11849,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "scope_overreach",
+      "detail": "The claim generalizes to congratulatory ceremonies of the Joseon court itself as a whole ('조선 조정 자체의 하례 의식'), whereas the single cited source only presents the 1418 ritual protocol for honoring the Retired King (上王封崇儀) and does not establish a general practice across Joseon court congratulatory ceremonies or ceremonies for the reigning king."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The first sentence asserts as an enacted practice that officials shouted the acclamation ('외쳤다'), whereas the cited article only records the Ministry of Rites submitting a ritual protocol (禮曹啓上王封崇儀) without recording its approval or actual performance."
+    }
+  ],
+  "reasoning": "The cited Sejong Sillok entry dated 1418 (Sejong's accession year, 11th month, 7th day) records the Ministry of Rites submitting the ritual protocol for honoring the Retired King (禮曹啓上王封崇儀). Within its congratulatory rite (稱賀之禮), the protocol directs the assembled officials (宗室以下文武群官, 衆官) to acclaim '千歲, 千歲, 千千歲' (山呼千歲, 山呼千歲, 再山呼千千歲). Thus, the second sentence identifying the 1418 protocol as containing this acclamation is supported. However, the first sentence goes beyond the cited source by generalizing from a single proposed ritual protocol for the Retired King to an enacted general practice across congratulatory ceremonies of the Joseon court itself."
+}

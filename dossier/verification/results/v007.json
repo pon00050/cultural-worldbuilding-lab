@@ -1,0 +1,14 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim says the 실록 does not call this day '완공' (completion). The cited article only reports the reward and says nothing about whether the day is called completion. The sources cannot show what the 실록 does not say, and the article does not describe the work as finished or unfinished."
+    }
+  ],
+  "reasoning": "The article is dated 정조 20년 9월 10일 壬子, and the stated conversion to 1796-10-10 is consistent. It reports '施華城城役賞典' and gives 摠理大臣右議政 蔡濟恭 a 大虎皮一令. The claim that reward was given to 채제공 'et al.' (등) is supported, since 趙心泰, 李儒敬 and the craftsmen are also rewarded. The final sentence is a claim about what the whole 실록 does or does not say. The single cited article does not state it, though the article does not use 完工 either. The main event is supported, but the negative claim goes beyond the source.",
+  "usage": {
+    "input": 1954,
+    "output": 338
+  }
+}

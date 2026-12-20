@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-evt-bongsudang-jinchan#c008",
+  "statement": "같은 해 혜경궁에게는 진찬이 한 번 더 있었다. 6월 18일(양력 1795-08-02) 정조는 명정전에 나아가 친히 치사·전문·표리를 전하고 내전에서 자궁에게 진찬했다. 윤2월 13일 봉수당 진찬과 함께, 1795년에 혜경궁에게 올린 진찬은 적어도 두 번 있었고 '회갑연'은 하나가 아니다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Citation 2 (정조 19년 6월 18일 丁酉) says: 御明政殿, 親傳致詞、箋文、表裏, 詣內殿, 行親上禮, 進饌于慈宮. That matches the claim's actor, actions and date. Under 정조, 慈宮 is unambiguously 혜경궁. The text also places the event on her actual 회갑 day (是日回瑞甲; 花甲深樽). Citation 1 (정조 19년 윤2월 13일 乙未) records 御奉壽堂, 進饌于惠慶宮, and its 觀華章 likewise refers to her 花甲. So two separate 進饌 to 혜경궁 in 1795, each tied to her 회갑, are both attested. The claim's conclusions that there were at least two and that the '회갑연' was not a single event follow directly. The 정조 19 = 1795 equation is in both headers. The Gregorian conversion of 1795-08-02 for lunar 6/18 is plausible and not inconsistent. The qualifier '창경궁 내전' names the palace, which the source does not do. However, the source places the event at 明政殿 with nearby 明政門, 光政門 and 延禧堂, and 明政殿 is the main hall of 창경궁, so this is a standard identification rather than an unsupported addition.",
+  "usage": {
+    "input": 25394,
+    "output": 1013
+  },
+  "served_by": "claude-opus-5-5"
+}

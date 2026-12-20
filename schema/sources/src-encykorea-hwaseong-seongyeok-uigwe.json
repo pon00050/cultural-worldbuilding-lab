@@ -1,0 +1,33 @@
+{
+  "schema_version": "2.0.0",
+  "source_id": "src-encykorea-hwaseong-seongyeok-uigwe",
+  "title": "화성성역의궤(華城城役儀軌)",
+  "source_type": "secondary",
+  "language": [
+    "ko"
+  ],
+  "url": "https://encykorea.aks.ac.kr/Article/E0064682",
+  "archived_url": null,
+  "publisher_or_holder": "한국학중앙연구원, 한국민족문화대백과사전",
+  "source_db": "encykorea",
+  "source_record_id": "E0064682",
+  "rights": [
+    {
+      "content_layer": "secondary_text",
+      "rights_basis": "institution_terms",
+      "kogl_type": null,
+      "republish_mode": "excerpt",
+      "attribution_text": "[출처 : 화성성역의궤 - 한국민족문화대백과사전]",
+      "rights_evidence": "V",
+      "note": "Entry pages now state '한국민족문화대백과사전은 공공저작물로서 공공누리 제도에 따라 이용 가능합니다' without a per-text KOGL type (read 2026-12-04, raw page); commercial use unconfirmed, so quote briefly (research/reviews/reconciliation_sources_2026-12-04.md B12).",
+      "terms_url": "https://encykorea.aks.ac.kr/Guide/ContentUse",
+      "terms_checked_on": "2026-12-04",
+      "commercial_ok": "ask"
+    }
+  ],
+  "registry_provenance": {
+    "run_id": "20261204-p2-dossier",
+    "created_at": "2026-12-04T20:10:00+09:00"
+  },
+  "note": "Not fetched in P2; cited only through quotes relayed from research/reviews/reconciliation_history_2026-12-04.md (B2/B3)."
+}

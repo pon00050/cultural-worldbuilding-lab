@@ -1,0 +1,29 @@
+{
+  "item": "x026",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 1178,
+    "candidatesTokenCount": 133,
+    "totalTokenCount": 2129,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1178
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 133
+      }
+    ],
+    "thoughtsTokenCount": 818,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.0178,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "정조실록 53권 정조 24년(1800년) 1월 13일 기사 원문에 '命冠禮時醴爵, 以乙卯奉壽堂進饌時兕觥入用'이라 기록되어 있어, 해당 일자에 관례 때의 예작으로 을묘년 봉수당 진찬 때의 시굉(兕觥)을 쓰라는 명이 내려졌다는 주장의 날짜와 내용이 모두 출처와 정확히 일치합니다."
+}

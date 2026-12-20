@@ -1,0 +1,14 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The claim's qualifier gives the years 1794/1796, but the source says only 'during Jeongjo's reign' (정조 때). It gives no year for the construction, so 1794/1796 is not stated in the source."
+    }
+  ],
+  "reasoning": "The core of the claim matches the encyclopedia passage almost word for word. It says the geojunggi was used in building the Suwon fortress in Jeongjo's reign. It says Jeong Yak-yong's 『기중도설』 explains it with pictures. It says the device lifts objects with pulleys. The only part the source does not back is the specific dating in the qualifier (1794/1796). The source gives no years for the Suwon construction or for the 기중도설, so those dates cannot be confirmed from it. The date qualifier is therefore unsupported, while the rest of the claim is supported.",
+  "usage": {
+    "input": 5804,
+    "output": 299
+  }
+}

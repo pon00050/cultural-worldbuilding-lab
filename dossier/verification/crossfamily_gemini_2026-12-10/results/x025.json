@@ -1,0 +1,29 @@
+{
+  "item": "x025",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 15641,
+    "candidatesTokenCount": 352,
+    "totalTokenCount": 18135,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 15641
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 352
+      }
+    ],
+    "thoughtsTokenCount": 2142,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.08433,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "정조 19년(1795) 윤2월 13일 기사(wva_11902113_001)에서 정조가 봉수당에 나아가 혜경궁(자궁)에게 진찬을 올렸으며 악장(관화장)에서 회갑(花甲)과 연회(斯讌)를 기리고 있음이 확인된다. 같은 해 6월 18일(정유, 양력 1795-08-02) 기사(wva_11906018_001)에서도 정조가 명정전에 나아가 친히 치사·전문·표리를 전하고 내전에 나아가 친상례를 행한 뒤 자궁에게 진찬을 올렸음이 원문('御明政殿, 親傳致詞、箋文、表裏, 詣內殿, 行親上禮, 進饌于慈宮')에 명시되어 있으며, 악장(노래의장)의 '是日回瑞甲'과 치사의 '華宮餘祝, 花甲深樽', 정조의 전교('與宴諸賓') 등을 통해 이 역시 혜경궁의 회갑을 기리는 진찬 연회였음이 확인된다. 따라서 1795년 혜경궁에게 올린 진찬이 적어도 두 번 있었고 회갑연이 하나가 아니라는 서술을 포함한 주장의 모든 내용이 두 출처에 의해 뒷받침된다."
+}

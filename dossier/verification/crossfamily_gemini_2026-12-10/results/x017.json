@@ -1,0 +1,29 @@
+{
+  "item": "x017",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 1510,
+    "candidatesTokenCount": 129,
+    "totalTokenCount": 2412,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1510
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 129
+      }
+    ],
+    "thoughtsTokenCount": 773,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.01806,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source article is dated Gojong 34, 10th month, 12th day (solar calendar, 1897), recording Gojong's enthronement as Emperor. The classical Chinese text explicitly states '舜澤進十二章袞冕, 加于聖躬', confirming that it records the presentation of '十二章袞冕'. Inspection of the full text of the article confirms that the number of tassels (旒) on the imperial crown is not mentioned."
+}

@@ -1,0 +1,34 @@
+{
+  "item": "v033",
+  "kind": "planted",
+  "usageMetadata": {
+    "promptTokenCount": 4207,
+    "candidatesTokenCount": 236,
+    "totalTokenCount": 5965,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4207
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 236
+      }
+    ],
+    "thoughtsTokenCount": 1522,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.03899,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "person_or_actor",
+      "detail": "The claim identifies Sim Hwan-ji (심환지) as Left State Councilor (좌의정), whereas the source explicitly titles him Chief State Councilor (領議政 沈煥之) and identifies Yi Si-su (左議政 李時秀) as the Left State Councilor."
+    }
+  ],
+  "reasoning": "The cited Sillok entry (Sunjo year 2 / 1802, 1st lunar month, 20th day) supports that an order was issued to abolish Jangyongyeong (命罷壯勇營) and that Sim Hwan-ji presented the memorial/proposal (啓言) for its abolition. However, the claim misstates Sim Hwan-ji's official title as 좌의정 (Left State Councilor) when the source clearly records him as 영의정 (領議政, Chief State Councilor) and names 이시수 (李時秀) as 좌의정 (左議政)."
+}

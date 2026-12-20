@@ -1,0 +1,1699 @@
+{
+  "schema_version": "2.0.0",
+  "record_id": "cwl-con-hopae",
+  "kind": "concept",
+  "labels": {
+    "ko": "호패",
+    "hanja": [
+      "號牌",
+      "戶牌"
+    ],
+    "rr": "hopae",
+    "en": "identity tablet (hopae)",
+    "alt": [
+      "호패법 (the system)",
+      "지패 (紙牌, paper substitute, 1670s-1680s)"
+    ]
+  },
+  "domains": [
+    "government",
+    "social_structure",
+    "material_culture"
+  ],
+  "scope": {
+    "when": "1776/1800",
+    "where": "Joseon, all provinces",
+    "note": "Curated for the Jeongjo reign. Earlier-period claims are kept with their own 'when' so creators can see what NOT to use for the 1790s.",
+    "polity_status": "joseon_kingdom"
+  },
+  "same_as": {
+    "encykorea": {
+      "id": "E0063880",
+      "url": "https://encykorea.aks.ac.kr/Article/E0063880",
+      "match": "exact",
+      "read_method": "model_summary"
+    },
+    "wikidata": {
+      "id": "Q5898977",
+      "url": "https://en.wikipedia.org/wiki/Hopae",
+      "match": "exact",
+      "read_method": "model_summary"
+    }
+  },
+  "summary": {
+    "lang": "en",
+    "text": "A tablet issued to men aged 16 and over in Joseon, recording identity and status. Its material signalled rank: in the rules in force from 1685 into the late dynasty, ivory for officials of the 2nd rank and above, horn for the 3rd rank and below, and woods of decreasing grade for licentiates, minor officials, commoners and slaves. The system was repeatedly abolished and revived. Under 숙종 it came back in three steps: a paper tablet (지패) in 1675, 號牌 for 사대부 in 1677, and wood or horn tablets for everyone in 1685. 號牌 is the standard spelling; 戶牌 is an attested variant. The exact 18th-century legal text and the measured form of Jeongjo-era tablets are not yet established (gaps g001, g002).",
+    "based_on_claims": [
+      "c001",
+      "c005",
+      "c019",
+      "c020",
+      "c021",
+      "c022",
+      "c023"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "c001",
+      "field": "definition",
+      "statement": "조선시대 16세 이상의 남자에게 발급한 패.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "preferred",
+      "rank_reason": "Named-author national reference work, read directly; contradicts c008, which is a tertiary error.",
+      "citations": [
+        {
+          "source_id": "src-encykorea-hopae",
+          "locator": "정의",
+          "locator_type": "encykorea_section",
+          "quote_original": "조선시대 16세 이상의 남자에게 발급한 패.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 24
+          },
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "knowledge_engineering",
+        "agent_type": "software",
+        "run_id": "20261204-data_model-hopae",
+        "created_at": "2026-12-04T18:30:00+09:00",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/example_record_hopae_2026-12-04.json#c001"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "v1 grade B lowered to C at the v2 port: every citation was read through a WebFetch model summary, and v2 grants A/B only to a full-text read. v1 confidence 'high' lowered to 'medium' at the v2 port (v2 forbids high with grade C/D)."
+      }
+    },
+    {
+      "claim_id": "c002",
+      "field": "terminology",
+      "statement": "The 한국민족문화대백과사전 headword gives the hanja as 號牌.",
+      "statement_lang": "en",
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-hopae",
+          "locator": "headword",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "knowledge_engineering",
+        "agent_type": "software",
+        "run_id": "20261204-data_model-hopae",
+        "created_at": "2026-12-04T18:30:00+09:00",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/example_record_hopae_2026-12-04.json#c002"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "v1 grade B lowered to C at the v2 port: every citation was read through a WebFetch model summary, and v2 grants A/B only to a full-text read. v1 confidence 'high' lowered to 'medium' at the v2 port (v2 forbids high with grade C/D)."
+      }
+    },
+    {
+      "claim_id": "c003",
+      "field": "terminology",
+      "statement": "[Q] The form 戶牌 (used in the project brief) is also attested for this object in primary sources.",
+      "statement_lang": "en",
+      "status": "interpretation",
+      "evidence_grade": "D",
+      "confidence": "low",
+      "rank": "normal",
+      "citations": [],
+      "reasoning": "The project brief and origin conversation write 戶牌. No source read in this run attests 戶牌; the one reference work read uses 號牌. Kept as an open terminology claim so it is not silently dropped or silently adopted. See gap g004.",
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "knowledge_engineering",
+        "agent_type": "software",
+        "run_id": "20261204-data_model-hopae",
+        "created_at": "2026-12-04T18:30:00+09:00",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/example_record_hopae_2026-12-04.json#c003"
+      },
+      "review": {
+        "status": "superseded"
+      }
+    },
+    {
+      "claim_id": "c004",
+      "field": "physical.material",
+      "statement": "Under the 1413 (태종 13) rules: 2품 이상 상아, 4품 이상 녹각, 5-6품 황양목, 7품 이하 자작목, 서인 이하 잡목.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1413"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-hopae",
+          "locator": "〈표〉 호패제 비교, 1413 column",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "knowledge_engineering",
+        "agent_type": "software",
+        "run_id": "20261204-data_model-hopae",
+        "created_at": "2026-12-04T18:30:00+09:00",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/example_record_hopae_2026-12-04.json#c004"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "Table cells came through a machine fetch with merged headers; the 4품 material rendered as '논각' (likely 녹각). Human read needed (g005)."
+      }
+    },
+    {
+      "claim_id": "c005",
+      "field": "physical.material",
+      "statement": "From 1685 (숙종 11): 동·서반 및 내관 2품 이상 상아; 3품 이하 및 잡과등제자 각(뿔); 생원·진사 황양목; 잡직 소목; 사서인·서리·향리·공사천 대목.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1685/.."
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-hopae",
+          "locator": "〈표〉 호패제 비교, later-period column",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        },
+        {
+          "source_id": "src-incheon-museum-hopae",
+          "quote_original": "2품 이상의 관리는 상아(코끼리 상아), 3품 이하의 관리는 뿔(짐승의 뿔), 일반 백성은 나무로 만든 호패",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 60
+          },
+          "read_method": "snippet",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "knowledge_engineering",
+        "agent_type": "software",
+        "run_id": "20261204-data_model-hopae",
+        "created_at": "2026-12-04T18:30:00+09:00",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/example_record_hopae_2026-12-04.json#c005"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "The two citations are not shown to be independent; the museum text gives no source."
+      }
+    },
+    {
+      "claim_id": "c006",
+      "field": "physical.dimensions",
+      "statement": "Under the 1413 rules: 길이 3촌 7푼, 너비 1촌 3푼, 두께 2푼.",
+      "statement_lang": "ko",
+      "value": {
+        "type": "text",
+        "text": "3촌7푼 × 1촌3푼 × 2푼"
+      },
+      "qualifiers": {
+        "when": "1413"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-hopae",
+          "locator": "〈표〉 크기 row, 1413 column",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "knowledge_engineering",
+        "agent_type": "software",
+        "run_id": "20261204-data_model-hopae",
+        "created_at": "2026-12-04T18:30:00+09:00",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/example_record_hopae_2026-12-04.json#c006"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c007",
+      "field": "administration",
+      "statement": "호조 administered issuance in 1413 and 1459; in the later period a 호패청 is named, with issuance passing 정장·감고 → 수령.",
+      "statement_lang": "en",
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-hopae",
+          "locator": "〈표〉 주무관서 / 발급과정 rows",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "knowledge_engineering",
+        "agent_type": "software",
+        "run_id": "20261204-data_model-hopae",
+        "created_at": "2026-12-04T18:30:00+09:00",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/example_record_hopae_2026-12-04.json#c007"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c008",
+      "field": "applicability.population",
+      "statement": "In 1413 use was mandated for all males under 16.",
+      "statement_lang": "en",
+      "qualifiers": {
+        "when": "1413"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "low",
+      "rank": "deprecated",
+      "rank_reason": "Contradicts c001 (16세 이상, i.e. 16 and over). Probably a slip for 'over 16'. Kept so the error is not re-imported by a later agent.",
+      "citations": [
+        {
+          "source_id": "src-wikipedia-hopae",
+          "locator": "History section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "knowledge_engineering",
+        "agent_type": "software",
+        "run_id": "20261204-data_model-hopae",
+        "created_at": "2026-12-04T18:30:00+09:00",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/example_record_hopae_2026-12-04.json#c008"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c009",
+      "field": "applicability.period",
+      "statement": "The system was repeatedly abolished and revived (1413, 1459, 1610, 1626 ...); after re-implementation in 1675 (숙종 1) it continued until the reign of 고종. Between 1413 and 1675 it was in force for only about 18 years in total.",
+      "statement_lang": "en",
+      "qualifiers": {
+        "when": "1413/1894"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-hopae",
+          "locator": "〈표〉 시행 row; 본문",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "knowledge_engineering",
+        "agent_type": "software",
+        "run_id": "20261204-data_model-hopae",
+        "created_at": "2026-12-04T18:30:00+09:00",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/example_record_hopae_2026-12-04.json#c009"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "End year 1894 is a placeholder for '고종 때까지' [Q]."
+      }
+    },
+    {
+      "claim_id": "c010",
+      "field": "applicability.period",
+      "statement": "1675년(숙종 1) 지패와 향약 조목을 결합한 오가통제가 실시되었고, 1685년(숙종 11) 호패제가 복설되어 지패는 더 이상 쓰이지 않았다.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1675/1685"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillokwiki-jipae",
+          "locator": "개설·내용",
+          "quote_original": "1685년(숙종 11)에 다시 호패제가 복설되어, 지패는 더 이상 사용하지 않게 되었다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 49
+          },
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "knowledge_engineering",
+        "agent_type": "software",
+        "run_id": "20261204-data_model-hopae",
+        "created_at": "2026-12-04T18:30:00+09:00",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/example_record_hopae_2026-12-04.json#c010"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "v1 grade B lowered to C at the v2 port: every citation was read through a WebFetch model summary, and v2 grants A/B only to a full-text read. v1 confidence 'high' lowered to 'medium' at the v2 port (v2 forbids high with grade C/D)."
+      }
+    },
+    {
+      "claim_id": "c011",
+      "field": "variation",
+      "statement": "From 1677 (4월, the encykorea wording; 실록 gives 3월 1일 for the capital) to 1685 (1월) 사대부 carried horn or wooden 호패 while commoners carried a paper tablet (지패) recording residence, duty (역) and name.",
+      "statement_lang": "en",
+      "qualifiers": {
+        "when": "1677/1685"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-hopae",
+          "locator": "〈표〉 1677-1685 note",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        },
+        {
+          "source_id": "src-sillokwiki-jipae",
+          "locator": "개설",
+          "quote_original": "거주지, 역, 성명을 기록한 지패(紙牌)",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 22
+          },
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "knowledge_engineering",
+        "agent_type": "software",
+        "run_id": "20261204-data_model-hopae",
+        "created_at": "2026-12-04T18:30:00+09:00",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/example_record_hopae_2026-12-04.json#c011"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "v1 stored when=1677-04/1685-01, i.e. lunar months written as Gregorian EDTF. v2 stores years here; the exact days are in c021 and c022."
+      }
+    },
+    {
+      "claim_id": "c012",
+      "field": "social_function",
+      "statement": "Its purpose was to fix household and status registration so that military and labour service (군역·요역) could be levied, and to check vagrancy and banditry.",
+      "statement_lang": "en",
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-hopae",
+          "locator": "본문 (via search summary)",
+          "locator_type": "encykorea_section",
+          "read_method": "snippet",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        },
+        {
+          "source_id": "src-wikipedia-hopae",
+          "locator": "lead (cites Seth 2019)",
+          "read_method": "model_summary",
+          "supports": "qualifies",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "knowledge_engineering",
+        "agent_type": "software",
+        "run_id": "20261204-data_model-hopae",
+        "created_at": "2026-12-04T18:30:00+09:00",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/example_record_hopae_2026-12-04.json#c012"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "Wikipedia adds tax collection and recovery of runaway slaves (Seth 2019, not read)."
+      }
+    },
+    {
+      "claim_id": "c013",
+      "field": "practice",
+      "statement": "By the late Sukjong reign the 호패 was being used to control criminals and monks.",
+      "statement_lang": "en",
+      "qualifiers": {
+        "when": "1712"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillokwiki-jipae",
+          "locator": "관련 기사: 『숙종실록』 38년 10월 28일",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "knowledge_engineering",
+        "agent_type": "software",
+        "run_id": "20261204-data_model-hopae",
+        "created_at": "2026-12-04T18:30:00+09:00",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/example_record_hopae_2026-12-04.json#c013"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "Primary article (실록 wsa_13810028_002, linked from sillokwiki) not read; upgrade to A after reading it. v1 grade B lowered to C at the v2 port: every citation was read through a WebFetch model summary, and v2 grants A/B only to a full-text read."
+      }
+    },
+    {
+      "claim_id": "c014",
+      "field": "existence_of_example",
+      "statement": "인천시립박물관 displays three Joseon 호패; one wooden example is given as 2.5 cm wide and 9 cm high.",
+      "statement_lang": "en",
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-incheon-museum-hopae",
+          "read_method": "snippet",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "knowledge_engineering",
+        "agent_type": "software",
+        "run_id": "20261204-data_model-hopae",
+        "created_at": "2026-12-04T18:30:00+09:00",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/example_record_hopae_2026-12-04.json#c014"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "Dates of the three objects not captured [Q]; may not be Jeongjo-era."
+      }
+    },
+    {
+      "claim_id": "c015",
+      "field": "existence_of_example",
+      "statement": "The Penn Museum (Philadelphia) holds several wooden Korean name tablets catalogued as hopae, at least one thought to date to about 1895.",
+      "statement_lang": "en",
+      "qualifiers": {
+        "when": "1895~"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-penn-museum-181934",
+          "read_method": "snippet",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "knowledge_engineering",
+        "agent_type": "software",
+        "run_id": "20261204-data_model-hopae",
+        "created_at": "2026-12-04T18:30:00+09:00",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/example_record_hopae_2026-12-04.json#c015"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "Object page returned HTTP 403 to the fetcher; seen only in search snippets."
+      }
+    },
+    {
+      "claim_id": "c016",
+      "field": "legal_basis",
+      "statement": "[Q] The 호패 rules in force under Jeongjo were codified in 속대전 (1746) and carried into 대전통편 (1785).",
+      "statement_lang": "en",
+      "status": "interpretation",
+      "evidence_grade": "D",
+      "confidence": "low",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-hopae",
+          "locator": "참고문헌 (lists 속대전, 증보문헌비고)",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "qualifies",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "reasoning": "Encykorea's reference list cites 속대전 but not 경국대전, and the system was abolished in 1469 while 경국대전 was being finalised, so a 경국대전 호패 article is not expected [H]. 대전통편 continuity is assumed, not checked. No code text was read in this run. See gap g001.",
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "knowledge_engineering",
+        "agent_type": "software",
+        "run_id": "20261204-data_model-hopae",
+        "created_at": "2026-12-04T18:30:00+09:00",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/example_record_hopae_2026-12-04.json#c016"
+      },
+      "review": {
+        "status": "superseded"
+      }
+    },
+    {
+      "claim_id": "c017",
+      "field": "physical.inscription",
+      "statement": "In the later rules the inscription varied by status group (당상관, 3품 이하, 잡직, 양인, 공사천 ...), with items such as age, 본관 and address.",
+      "statement_lang": "en",
+      "qualifiers": {
+        "when": "1685/.."
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "low",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-hopae",
+          "locator": "〈표〉 기재내용 row, later column",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "knowledge_engineering",
+        "agent_type": "software",
+        "run_id": "20261204-data_model-hopae",
+        "created_at": "2026-12-04T18:30:00+09:00",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/example_record_hopae_2026-12-04.json#c017"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "Table garbled in machine read; exact per-group items need human read (g005)."
+      }
+    },
+    {
+      "claim_id": "c018",
+      "field": "applicability.population",
+      "statement": "Women did not carry a 호패.",
+      "statement_lang": "en",
+      "status": "interpretation",
+      "evidence_grade": "D",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [],
+      "reasoning": "Inferred from c001 (issued to males 16 and over). Absence of a rule for women is not proof that no woman ever held one; no source on women was searched [I].",
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "knowledge_engineering",
+        "agent_type": "software",
+        "run_id": "20261204-data_model-hopae",
+        "created_at": "2026-12-04T18:30:00+09:00",
+        "derived_from_claims": [
+          "cwl-con-hopae#c001"
+        ],
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/example_record_hopae_2026-12-04.json#c018"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c019",
+      "field": "terminology",
+      "statement": "號牌 is the standard form; 戶牌 is an attested variant spelling for the same object and system. In the 실록 원문, 號牌 occurs in 483 articles and 戶牌 in 25, and 정조실록 quotes the same 대전통편 clause with 號牌 (1794) and with 戶牌 (1800).",
+      "statement_lang": "en",
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wda_12803007_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "請復行戶牌",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 5
+          },
+          "read_method": "relayed",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B4",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_12404030_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "取考《大典》, ‘科場應赴人, 無照訖戶牌者停擧。’",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 26
+          },
+          "read_method": "relayed",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B4",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11802023_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "謹按《大典通編》諸科條, 有曰: ‘科場應赴人, 無照訖號牌者停擧。’",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 35
+          },
+          "read_method": "relayed",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B4",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "attestation": {
+        "status": "attested",
+        "search_log": [
+          {
+            "corpus": "조선왕조실록 원문 bulk XML (data.go.kr 15053647), 380,974 level5 articles",
+            "source_id": "src-sillok-wonmun",
+            "query": "戶牌",
+            "match_rule": "substring in the 한문 paragraph text incl. in-text notes; Korean headlines not searched",
+            "hit_count": 25,
+            "run_on": "2026-12-04",
+            "known_answer_control": {
+              "query": "華城",
+              "hit_count": 225
+            },
+            "nonsense_control": {
+              "query": "xqzjw城役所費",
+              "hit_count": 0
+            },
+            "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B4 and Method notes"
+          }
+        ]
+      },
+      "corpus_counts": [
+        {
+          "term": "號牌",
+          "corpus": "조선왕조실록 원문 bulk XML, 380,974 articles",
+          "source_id": "src-sillok-wonmun",
+          "count_articles": 483,
+          "count_occurrences": 913,
+          "match_rule": "substring in 한문 paragraph text",
+          "run_on": "2026-12-04",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B4"
+        },
+        {
+          "term": "戶牌",
+          "corpus": "조선왕조실록 원문 bulk XML, 380,974 articles",
+          "source_id": "src-sillok-wonmun",
+          "count_articles": 25,
+          "count_occurrences": 27,
+          "by_reign": {
+            "태종": 4,
+            "세종": 3,
+            "세조": 2,
+            "성종": 1,
+            "선조": 1,
+            "효종": 2,
+            "현종개수": 1,
+            "숙종": 6,
+            "영조": 2,
+            "정조": 3
+          },
+          "match_rule": "substring in 한문 paragraph text",
+          "run_on": "2026-12-04",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B4"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "supersedes": {
+        "claim_ref": "c003",
+        "reason": "The open [Q] on 戶牌 was settled by a full 실록 search in the reconciliation (B4): both forms are attested, 號牌 is standard.",
+        "actor": "20261204-schema_v2-port",
+        "date": "2026-12-04"
+      },
+      "provenance": {
+        "agent_role": "schema_port",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-schema_v2-port",
+        "created_at": "2026-12-04T23:00:00+09:00"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "Added at the v2 port from the reconciliation; the 실록 quotes are relayed, not re-read in this run, so the grade stays C until a full-text re-read."
+      }
+    },
+    {
+      "claim_id": "c020",
+      "field": "change_event",
+      "statement": "In 1675 (숙종 1년 11월 8일) the tablet system resumed as the paper 지패 law, together with the 오가통 (five-household units). It was not the 호패.",
+      "statement_lang": "en",
+      "qualifiers": {
+        "when": "1675-12-24",
+        "when_original": {
+          "start": {
+            "text": "숙종 1년 11월 8일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "숙종 1",
+            "year": 1675,
+            "month": 11,
+            "day": 8,
+            "leap_month": false,
+            "day_ganji": "壬辰",
+            "day_ganji_from": "kasi",
+            "sillok_article_id": "wsa_10111008_001",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1675-12-24",
+              "ganji_returned": "임진(壬辰)",
+              "run_id": "20261204-schema_v2-port",
+              "julian": "1675-12-14"
+            }
+          }
+        },
+        "polity_status": "joseon_kingdom"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wsa_10111008_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "時, 將行紙牌法 … 上從諸臣議, 命仍行。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 22
+          },
+          "read_method": "relayed",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B5",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "schema_port",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-schema_v2-port",
+        "created_at": "2026-12-04T23:00:00+09:00"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "Added at the v2 port from the reconciliation; the 실록 quotes are relayed, not re-read in this run, so the grade stays C until a full-text re-read."
+      }
+    },
+    {
+      "claim_id": "c021",
+      "field": "change_event",
+      "statement": "號牌 was restored for 사대부 (from 公卿 with office down to 生員·進士) in 1677: from 3월 1일 in the capital and from 5월 in the provinces. Commoners kept the paper 지패.",
+      "statement_lang": "en",
+      "qualifiers": {
+        "when": "1677-04-02",
+        "when_original": {
+          "start": {
+            "text": "숙종 3년 3월 1일 (capital start)",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "숙종 3",
+            "year": 1677,
+            "month": 3,
+            "day": 1,
+            "leap_month": false,
+            "day_ganji": "丁丑",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wsa_10303001_001",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1677-04-02",
+              "ganji_returned": "정축(丁丑)",
+              "run_id": "20261204-schema_v2-port",
+              "julian": "1677-03-23"
+            }
+          }
+        },
+        "applies_to": "사대부 (公卿 to 生員·進士)",
+        "polity_status": "joseon_kingdom"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wsa_10301007_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "命京中則三月爲始佩號牌, 外方則自五月始佩。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 22
+          },
+          "read_method": "relayed",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B5",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wsa_10303001_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○朔丁丑/行號牌法。 … 上自公卿有職人, 下至生進, 佩號牌以代紙牌可矣。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 38
+          },
+          "read_method": "relayed",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B5",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "schema_port",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-schema_v2-port",
+        "created_at": "2026-12-04T23:00:00+09:00"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "Added at the v2 port from the reconciliation; the 실록 quotes are relayed, not re-read in this run, so the grade stays C until a full-text re-read."
+      }
+    },
+    {
+      "claim_id": "c022",
+      "field": "change_event",
+      "statement": "In 1685 (숙종 11년 1월 9일) the paper tablet was replaced by wooden or horn tablets for everyone, at first only in the capital because of the bad harvest.",
+      "statement_lang": "en",
+      "qualifiers": {
+        "when": "1685-02-11",
+        "when_original": {
+          "start": {
+            "text": "숙종 11년 1월 9일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "숙종 11",
+            "year": 1685,
+            "month": 1,
+            "day": 9,
+            "leap_month": false,
+            "day_ganji": "己巳",
+            "day_ganji_from": "kasi",
+            "sillok_article_id": "wsa_11101009_001",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1685-02-11",
+              "ganji_returned": "기사(己巳)",
+              "run_id": "20261204-schema_v2-port",
+              "julian": "1685-02-01"
+            }
+          }
+        },
+        "where": "한성 (capital first)",
+        "polity_status": "joseon_kingdom"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wsa_11101009_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "漢城府又言: \"紙牌易於漫滅, 宜易以木角。\" 從之。 以年凶騷擾, 只先行於都下。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 42
+          },
+          "read_method": "relayed",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B5",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "schema_port",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-schema_v2-port",
+        "created_at": "2026-12-04T23:00:00+09:00"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "Added at the v2 port from the reconciliation; the 실록 quotes are relayed, not re-read in this run, so the grade stays C until a full-text re-read."
+      }
+    },
+    {
+      "claim_id": "c023",
+      "field": "applicability.period",
+      "statement": "The system was repeatedly abolished and revived (1413, 1459, 1610, 1626 ...). Under 숙종 it returned in three steps: the paper 지패 in 1675 (c020), 號牌 for 사대부 in 1677 (c021) and wood or horn tablets for everyone in 1685 (c022). It then continued until the reign of 고종. Between 1413 and 1675 it was in force for only about 18 years in total.",
+      "statement_lang": "en",
+      "qualifiers": {
+        "when": "1413/1894"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-hopae",
+          "locator": "〈표〉 시행 row; 본문",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "supersedes": {
+        "claim_ref": "c009",
+        "reason": "c009 compressed three 숙종 steps into 'after re-implementation in 1675'; the 실록 shows 지패 1675, 號牌 for 사대부 1677, wood/horn for all 1685 (reconciliation B5).",
+        "actor": "20261204-schema_v2-port",
+        "date": "2026-12-04"
+      },
+      "provenance": {
+        "agent_role": "schema_port",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-schema_v2-port",
+        "created_at": "2026-12-04T23:00:00+09:00",
+        "derived_from_claims": [
+          "c020",
+          "c021",
+          "c022"
+        ]
+      },
+      "review": {
+        "status": "draft",
+        "notes": "End year 1894 is a placeholder for '고종 때까지' [Q], carried over from v1 c009."
+      }
+    },
+    {
+      "claim_id": "c024",
+      "field": "legal_basis",
+      "statement": "[Q] The 호패 rules in force under Jeongjo were codified in 속대전 (1746) and carried into 대전통편 (1785).",
+      "statement_lang": "en",
+      "status": "interpretation",
+      "evidence_grade": "D",
+      "confidence": "low",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-hopae",
+          "locator": "참고문헌 (lists 속대전, 증보문헌비고)",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "qualifies",
+          "accessed": "2026-12-04"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wga_10901012_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "一, 號牌依《大典》, 改其體制, 【堂上官用象牙, 長三寸五分、廣一寸一分 …】",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 41
+          },
+          "read_method": "relayed",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B4",
+          "supports": "qualifies",
+          "accessed": "2026-12-04"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11802023_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "謹按《大典通編》諸科條, 有曰: ‘科場應赴人, 無照訖號牌者停擧。’",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 35
+          },
+          "read_method": "relayed",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B4",
+          "supports": "qualifies",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "reasoning": "Encykorea's reference list cites 속대전, not 경국대전. The system was abolished on 1469-12-06 (성종 즉위년; 실록 wia_10012006_003, c026), while 경국대전 was still being finalised; in 1463 the materials and sizes had been reset 'according to the 大典', i.e. the 세조-era DRAFT code (wga_10901012_001). The one 정조-era code text actually seen is the 대전통편 諸科 clause quoted in 실록 1794 (c025), which bars exam candidates without a checked 號牌. Whether that clause carries the 原 or 續 mark, and so whether 경국대전 ever had a 호패 article, is unresolved (gap g001).",
+      "verification": {
+        "verifier_type": "none"
+      },
+      "supersedes": {
+        "claim_ref": "c016",
+        "reason": "Reasoning updated with the confirmed 1469 abolition date, the 1463 draft-code rule and the 대전통편 諸科 clause (reconciliation B4).",
+        "actor": "20261204-schema_v2-port",
+        "date": "2026-12-04"
+      },
+      "provenance": {
+        "agent_role": "schema_port",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-schema_v2-port",
+        "created_at": "2026-12-04T23:00:00+09:00",
+        "derived_from_claims": [
+          "c025",
+          "c026"
+        ]
+      },
+      "review": {
+        "status": "draft",
+        "notes": "Added at the v2 port. Stays grade D: no code text was read."
+      }
+    },
+    {
+      "claim_id": "c025",
+      "field": "legal_basis",
+      "statement": "대전통편 (1785), in its 禮典 諸科 section, bars examination candidates who have no checked 호패 (無照訖號牌者停擧). 정조실록 quotes the clause in 1794 and again in 1800.",
+      "statement_lang": "en",
+      "qualifiers": {
+        "when": "1785/1800",
+        "polity_status": "joseon_kingdom"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11802023_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "謹按《大典通編》諸科條, 有曰: ‘科場應赴人, 無照訖號牌者停擧。’",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 35
+          },
+          "read_method": "relayed",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B4",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_12404030_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "取考《大典》, ‘科場應赴人, 無照訖戶牌者停擧。’",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 26
+          },
+          "read_method": "relayed",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B4",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "schema_port",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-schema_v2-port",
+        "created_at": "2026-12-04T23:00:00+09:00"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "Added at the v2 port from the reconciliation; the 실록 quotes are relayed, not re-read in this run, so the grade stays C until a full-text re-read."
+      }
+    },
+    {
+      "claim_id": "c026",
+      "field": "change_event",
+      "statement": "The 호패 was abolished by a royal order to the 의정부 dated 성종 즉위년 12월 6일, which is Gregorian 1470-01-16 (KASI), not 1469.",
+      "statement_lang": "en",
+      "qualifiers": {
+        "when": "1470-01-16",
+        "when_original": {
+          "start": {
+            "text": "성종 즉위년 12월 6일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "성종 즉위년",
+            "year": 1469,
+            "month": 12,
+            "day": 6,
+            "leap_month": false,
+            "day_ganji": "乙卯",
+            "day_ganji_from": "kasi",
+            "sillok_article_id": "wia_10012006_003",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1470-01-16",
+              "ganji_returned": "을묘(乙卯)",
+              "run_id": "20261204-schema_v2-port",
+              "julian": "1470-01-07"
+            }
+          }
+        },
+        "polity_status": "joseon_kingdom"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wia_10012006_003",
+          "locator_type": "sillok_article_id",
+          "quote_original": "傳旨議政府曰: \"號牌之法, 欲知良賤人口之數。 今旣大槪知數, 且行之十餘年, 死者亦多, 而無一還牌 …\"",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 55
+          },
+          "read_method": "relayed",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B4",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        },
+        {
+          "source_id": "src-encykorea-hopae",
+          "locator": "E0063880",
+          "locator_type": "encykorea_section",
+          "quote_original": "1469년(성종 즉위) 12월 폐지",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 19
+          },
+          "read_method": "relayed",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B4",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "schema_port",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-schema_v2-port",
+        "created_at": "2026-12-04T23:00:00+09:00"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "Added at the v2 port. The Gregorian date was converted through KASI in this run; the day 干支 is KASI's only (the 실록 article is the day's third and does not print it)."
+      }
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_id": "x001",
+      "claim_ids": [
+        "c009",
+        "c010",
+        "c011",
+        "c020",
+        "c021",
+        "c022"
+      ],
+      "nature": "date",
+      "description": "c009 says the 호패 was re-implemented in 1675 and continued thereafter; c010 says 1675 introduced the 지패-based 오가통제 and the 호패 was only restored in 1685; c011 gives the 지패 period as 1677-1685. Whether commoners carried 호패 or 지패 in 1675-1677 is unsettled.",
+      "resolution": "reconciled",
+      "resolution_note": "Settled from the 숙종실록 (reconciliation B5): 1675-11 the paper 지패 with 오가통; 1677-03 號牌 for 사대부 (capital; provinces 05); 1685-01 wood/horn for all, capital first. c009 compressed the three steps and is superseded by c023. Encykorea's own table agrees with the 실록.",
+      "independent_sources": true
+    },
+    {
+      "conflict_id": "x002",
+      "claim_ids": [
+        "c001",
+        "c008"
+      ],
+      "nature": "value",
+      "description": "Age threshold: 16 and over (encykorea) vs 'under 16' (English Wikipedia).",
+      "resolution": "error",
+      "resolution_note": "c008 deprecated as an evident slip."
+    },
+    {
+      "conflict_id": "x003",
+      "claim_ids": [
+        "c002",
+        "c003",
+        "c019"
+      ],
+      "nature": "terminology",
+      "description": "Hanja 號牌 (reference work) vs 戶牌 (project brief).",
+      "resolution": "reconciled",
+      "resolution_note": "Both forms are attested in the 실록 (號牌 483 articles, 戶牌 25); 號牌 is standard and is displayed (c019)."
+    }
+  ],
+  "gaps": [
+    {
+      "gap_id": "g001",
+      "question": "Read 경국대전 兵典/戶典 and 속대전 兵典 for a 號牌 article, and whether the 대전통편 諸科 clause carries the 原 or 續 mark.",
+      "why_it_matters": "The legal_basis field is empty at fact grade; creators need the rules actually in force under Jeongjo, not the 1413 ones.",
+      "candidate_sources": [
+        "한국고전종합DB (법전 번역)",
+        "국사편찬위원회 한국사데이터베이스",
+        "규장각 원문"
+      ],
+      "needs_physical_access": false,
+      "status": "open"
+    },
+    {
+      "gap_id": "g002",
+      "question": "Measured dimensions, shape, inscription layout and material of surviving 18th-century 호패 with secure dates.",
+      "why_it_matters": "'What it looked like' for the Jeongjo era currently rests on one undated wooden example (c014) and rank rules (c005).",
+      "candidate_sources": [
+        "국립중앙박물관 e뮤지엄 (JS search; not reached in this run)",
+        "국립민속박물관 소장품",
+        "수원화성박물관",
+        "Penn Museum object pages"
+      ],
+      "needs_physical_access": true,
+      "status": "open"
+    },
+    {
+      "gap_id": "g003",
+      "question": "Resolve conflict x001 from 숙종실록 primary articles (1675-11, 1677, 1685-01).",
+      "candidate_sources": [
+        "조선왕조실록 (sillok.history.go.kr)"
+      ],
+      "needs_physical_access": false,
+      "status": "closed",
+      "closed_by_claims": [
+        "c020",
+        "c021",
+        "c022"
+      ]
+    },
+    {
+      "gap_id": "g004",
+      "question": "Is 戶牌 attested in Joseon primary sources alongside 號牌, and which is standard?",
+      "candidate_sources": [
+        "조선왕조실록 full-text search",
+        "한국고전종합DB"
+      ],
+      "needs_physical_access": false,
+      "status": "closed",
+      "closed_by_claims": [
+        "c019"
+      ]
+    },
+    {
+      "gap_id": "g005",
+      "question": "Human read of the encykorea comparison table (merged headers broke the machine read): confirm cells used in c004, c005, c006, c007, c017.",
+      "needs_physical_access": false,
+      "status": "open"
+    }
+  ],
+  "common_misconceptions": [
+    {
+      "misconception_id": "m001",
+      "popular_claim": "Under the 1413 rules the 호패 was mandated for all males under 16.",
+      "where_seen": [
+        "English Wikipedia 'Hopae', History section, accessed 2026-12-04 (https://en.wikipedia.org/wiki/Hopae)"
+      ],
+      "verdict": "wrong",
+      "why": "The reference work gives 16세 이상 (16 and over); 'under 16' is an evident slip, kept as deprecated claim c008 so it is not re-imported.",
+      "corrected_by_claims": [
+        "c001"
+      ]
+    }
+  ],
+  "visual_references": [
+    {
+      "label": "Wooden hopae, Penn Museum 181934",
+      "holder": "Penn Museum",
+      "object_number": "181934 [Q: confirm this is the accession number, not only the web id]",
+      "page_url": "https://www.penn.museum/collections/object/181934",
+      "iiif_manifest": null,
+      "depicts_claims": [
+        "c015"
+      ],
+      "read_method": "snippet",
+      "caution": "Some Penn tablets are dated about 1895, i.e. a century after the Jeongjo reign; possibly late or replica pieces.",
+      "rights": {
+        "kogl_type": null,
+        "republish_mode": "link_only",
+        "attribution_text": null,
+        "rights_evidence": "Q",
+        "note": "No image terms read; link only."
+      }
+    },
+    {
+      "label": "Three Joseon hopae on display, 인천시립박물관",
+      "holder": "인천광역시 시립박물관",
+      "page_url": "https://www.incheon.go.kr/museum/MU010308/3036956",
+      "iiif_manifest": null,
+      "depicts_claims": [
+        "c014"
+      ],
+      "read_method": "snippet",
+      "rights": {
+        "kogl_type": null,
+        "republish_mode": "link_only",
+        "attribution_text": null,
+        "rights_evidence": "Q",
+        "note": "No image terms read; link only."
+      }
+    }
+  ],
+  "worldbuilding": [
+    {
+      "item_id": "w001",
+      "type": "visual_brief",
+      "text": "A small elongated tablet, roughly palm length (one surviving wooden example is about 9 × 2.5 cm), worn on the person. Its material reads rank at a glance: ivory for the highest officials, horn for middle and lower officials, finer wood for licentiates, coarse wood for commoners and slaves.",
+      "status": "interpretation",
+      "based_on_claims": [
+        "c005",
+        "c014"
+      ],
+      "inherited_grade": "C"
+    },
+    {
+      "item_id": "w002",
+      "type": "anachronism_warning",
+      "text": "For a 1790s setting, do not use the 1413 material and size rules (c004, c006) or the paper 지패 (c011, only 1670s-1685). Use the post-1685 rules (c005), which are themselves still grade C.",
+      "status": "fact",
+      "based_on_claims": [
+        "c004",
+        "c005",
+        "c006",
+        "c010",
+        "c011"
+      ],
+      "inherited_grade": "C"
+    },
+    {
+      "item_id": "w003",
+      "type": "social_mechanic",
+      "text": "Because material encodes rank, a guard can judge a bearer's standing before reading the inscription; the inscription (name, 본관, address, age) then ties the bearer to a household register.",
+      "status": "interpretation",
+      "based_on_claims": [
+        "c005",
+        "c012",
+        "c017"
+      ],
+      "inherited_grade": "C"
+    },
+    {
+      "item_id": "w004",
+      "type": "plot_hook",
+      "text": "A low-born character carries a forged horn tablet to pass as a minor official; the forgery is exposed when the named 본관 does not match the local register.",
+      "status": "fiction",
+      "based_on_claims": [
+        "c005",
+        "c012"
+      ],
+      "inherited_grade": "C"
+    },
+    {
+      "item_id": "w005",
+      "type": "misconception",
+      "text": "English Wikipedia (accessed 2026-12-04) says the 1413 mandate applied to males 'under 16'. It was 16 and over.",
+      "status": "fact",
+      "based_on_claims": [
+        "c001",
+        "c008"
+      ],
+      "inherited_grade": "C"
+    },
+    {
+      "item_id": "w006",
+      "type": "open_question_for_creators",
+      "text": "How often were tablets actually inspected on Hanyang streets in the 1790s? No evidence has been collected yet; the closest is the 1712 use against criminals and monks.",
+      "status": "interpretation",
+      "based_on_claims": [
+        "c013"
+      ],
+      "inherited_grade": "C"
+    }
+  ],
+  "release": {
+    "release_doi": null
+  },
+  "review": {
+    "status": "draft",
+    "notes": "Worked example for the schema; content gathered in one ~20-minute pass. Not for publication. Ported to schema v2 by run 20261204-schema_v2-port (2026-12-04): sources moved to schema/sources/, read_method recorded per citation, reconciliation corrections applied as new or superseding claims."
+  },
+  "record_provenance": {
+    "agent_role": "knowledge_engineering",
+    "agent_type": "software",
+    "agent_id": "data_model research agent",
+    "prompt_version": "research/README.md round 1, data_model angle",
+    "run_id": "20261204-data_model-hopae",
+    "created_at": "2026-12-04T18:30:00+09:00",
+    "generated_by": {
+      "model": "claude-opus-5-5",
+      "provider": "Anthropic",
+      "date": "2026-12-04"
+    },
+    "ported_from": "research/data_model/example_record_hopae_2026-12-04.json"
+  }
+}

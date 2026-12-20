@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-grp-jangyongyeong#c019",
+  "statement": "1793년 1월 12일(양력 1793-02-22) 수원부의 이름을 화성으로 고치고, 부사를 유수로 올려 장용외사와 행궁정리사를 겸하게 하고 판관 1명을 두어 돕게 했다. 같은 날 장용영 병방을 장용사로 고치고 도제거를 두었다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source is article wva_11701012_002, dated 정조 17년 1월 12일 丙午. Its 원문 says 改號水原府爲華城, which matches the renaming of 수원부 to 화성. It also says 陞府使爲留守, 兼壯勇外使、行宮整理使, 置判官一員佐之, which matches the promotion of 부사 to 유수, the two concurrent posts, and the single 판관 appointed to assist. Finally it says 改壯勇營兵房爲壯勇使, 置都提擧, which matches the renaming of 장용영 병방 to 장용사 and the creation of 도제거. All of this appears in one article under one date header, so 'the same day' holds. The claim's lunar date agrees with the header, the 丙午 day 干支 matches, and the KASI conversion to 1793-02-22 is not inconsistent. Every element of the claim is stated directly in the source.",
+  "usage": {
+    "input": 13239,
+    "output": 328
+  },
+  "served_by": "claude-opus-5-5"
+}

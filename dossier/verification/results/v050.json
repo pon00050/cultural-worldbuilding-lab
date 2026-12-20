@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The encyclopedia entry says the 거중기 was \"영향을 받아 제작된 것으로 생각된다\" and names 테렌츠(鄧玉函)'s 『기기도설』 and 왕징's 『제기도설』. This matches the claim, including the hedged phrasing that marks the influence as a presumption. The source also gives 1627 for the 기기도설, but the claim does not repeat that date. The qualifier \"1792/1796\" is not contradicted by anything in the source. It sits outside what the passage addresses, since it is context for the claim and not part of the encyclopedia's statement.",
+  "usage": {
+    "input": 5648,
+    "output": 225
+  }
+}

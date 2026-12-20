@@ -1,0 +1,29 @@
+{
+  "item": "x036",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 5675,
+    "candidatesTokenCount": 242,
+    "totalTokenCount": 7732,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5675
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 242
+      }
+    ],
+    "thoughtsTokenCount": 1815,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.04788,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The cited 우리역사넷 (신편 한국사, 32권) article explicitly states that '장용영은 처음부터 군사권의 일원화를 표방하지는 않았다', explains that its expansion from the small guard unit 장용위 to a camp with 내영 and 외영 in 도성 and 화성 proceeded alongside '5군영 규모의 점차적인 축소와 병행되고 있기도 했다', and concludes verbatim that '드러나지 않도록 점진적으로 군사권의 일원화를 도모했던 것이다.' The qualifier 1785/1793 accurately reflects the span given in the source from the establishment of 장용위 in 정조 9년 (1785, seven years after 정조 2년/1778) to the institutional establishment of the 내영·외영 system in 정조 17년 (1793, five years after 정조 12년/1788)."
+}

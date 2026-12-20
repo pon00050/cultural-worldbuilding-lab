@@ -1,0 +1,29 @@
+{
+  "item": "x015",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 4432,
+    "candidatesTokenCount": 211,
+    "totalTokenCount": 5683,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4432
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 211
+      }
+    ],
+    "thoughtsTokenCount": 1040,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.03206,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Both cited articles are from 『예종실록』 권8, 예종 1년(1469) 11월 28일. The 4th article of that day narrates Yejong's death using '上薨' at the hour of Jin in Jamidang ('辰時, 上薨于紫薇堂'). The 10th article of the same day records reporting the accession and '昇遐' to Jongmyo, Yeongnyeongjeon, Yeongchangjeon, and Sajik ('告卽位及昇遐于宗廟、永寧殿、永昌殿、社稷'). Every detail of the claim, including the date, locations, terminology, and the observation that both terms appear on the same day in the same Sillok, is directly supported by the primary texts."
+}

@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-con-myeollyugwan#c011",
+  "statement": "『세종실록』 五禮 吉禮序例 冠冕圖의 '殿下冕服'은 국왕의 면복을 '玉圭'를 들고 '冕은 五色珠 九旒'이며 '旒마다 옥 9개(旒各九玉)'라고 적고, 이것이 '永樂 원년(1403)에 내려 준 제도에 의거한 것(依永樂元年賜與之制)'이라고 밝힌다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The 원문 of 세종실록 五禮 吉禮序例 冠冕圖 '殿下冕服' says 依永樂元年賜與之制, then 玉圭, then 冕五色珠九旒 with the note 旒各九玉. Every element of the claim matches these words. 永樂 원년 is 1403, so the stated year is correct. Describing the 玉圭 as something the king holds is a reasonable reading of the regalia list.",
+  "usage": {
+    "input": 2280,
+    "output": 287
+  },
+  "served_by": "claude-opus-5-5"
+}

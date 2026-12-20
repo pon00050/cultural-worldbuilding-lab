@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "person_or_actor",
+      "detail": "The claim says the dinner was offered to 정순왕후, but the source says 惠慶宮 (혜경궁), the 慈宮 in the ceremony and the king's mother. 정순왕후 is a different person (Yeongjo's queen) and is not mentioned."
+    },
+    {
+      "type": "other",
+      "detail": "The claim names the venue as the 화성행궁 봉수당. The source gives 奉壽堂 and mentions 行宮, so this part is acceptable. Only the recipient is wrong."
+    }
+  ],
+  "reasoning": "The source entry is dated 乙未, which fits 윤2월 13일 (the address also says 乾隆六十年閏二月十三日), and the king attended 奉壽堂 and presented the 進饌 (banquet). The date, place and action are therefore supported. The recipient is wrong: the source says 惠慶宮 (혜경궁), not 정순왕후. The cited span itself reads 進饌于惠慶宮, so the claim contradicts its own citation on this key point. The verdict is partly_supported because the date and place are correct but the person who received the banquet is wrong.",
+  "usage": {
+    "input": 14938,
+    "output": 396
+  }
+}

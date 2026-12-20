@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Citation 1 (한국민족문화대백과사전) says that in 1793 Jangyongyeong was expanded into a full military camp and split into 내영 (centered on the capital) and 외영 (centered on Suwon Hwaseong). Citation 2 (우리역사넷) says that in 1793 the 내영 and 외영 were established, that 장용내영 was set up in the capital 한성부, and that 장용외영 was set up around Suwon. The claim follows directly from both. One source (우리역사넷) elsewhere says the 내영/외영 division came with the 1788 reorganization, but the same article dates the establishment of both to 1793, and the encyclopedia entry also gives 1793, so the 1793 date holds. The claim's 'Hanseong' is the capital described in the sources, so nothing in it goes beyond them.",
+  "usage": {
+    "input": 11582,
+    "output": 300
+  }
+}

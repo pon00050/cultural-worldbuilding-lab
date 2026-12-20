@@ -1,0 +1,22 @@
+{
+  "verdict": "cannot_verify",
+  "problems": [
+    {
+      "type": "number",
+      "detail": "The claim says 21 articles were read and sorted into 6 + 4 + 9 + 2. Only two articles are provided (세조 6년 11월 4일 and 성종 7년 1월 10일), so the 21-article total and the four category counts cannot be checked."
+    },
+    {
+      "type": "scope_overreach",
+      "detail": "The categories include emperor/Ming-Qing rituals, Chinese precedents, and 반정 accession days. No cited source covers these, so the breakdown and the conclusion that the '황제에게만' rule 'mostly holds in ritual' are unsupported by the cited text."
+    },
+    {
+      "type": "other",
+      "detail": "The qualifier 1392/1863 implies a corpus spanning the whole dynasty. The two sources span only 1460 and 1476, so they cannot establish dynasty-wide classification."
+    }
+  ],
+  "reasoning": "Both citations are Korean-king verse offerings. In 세조 6년, 사녀 '爭呼萬歲' and 萬歲千秋 appear in songs presented to the king. In 성종 7년, '山呼萬歲獻瑤觴' and '共呼嵩' appear in 기로 verse. They show 萬歲 being used for Joseon kings in literary songs, which fits the last sentence of the claim. This is only illustrative evidence for the two examples. The claim's core is a quantified classification of 21 articles (6/4/9/2), and the other 19 articles are not provided. The ritual-side conclusion also rests on emperor-related articles that are absent. The numeric breakdown and the 'ritual mostly follows the rule' half therefore cannot be verified from these sources.",
+  "usage": {
+    "input": 24358,
+    "output": 567
+  }
+}

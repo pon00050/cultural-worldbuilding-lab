@@ -1,0 +1,38 @@
+{
+  "item": "v039",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 7174,
+    "candidatesTokenCount": 573,
+    "totalTokenCount": 13327,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7174
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 573
+      }
+    ],
+    "thoughtsTokenCount": 5580,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.11382,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim states that this was the 'second' jinchan for Hyegyeonggung in the same year ('같은 해 혜경궁에게는 두 번째 진찬이 있었다') and concludes that there was more than one 60th-birthday banquet in 1795 ('그러므로 1795년의 '회갑연'은 하나가 아니다'). However, the sole cited source (wva_11906018_001) only records the 6th month, 18th day jinchan on her hoegap ('是日回瑞甲', '花甲深樽') and never mentions an earlier jinchan in 1795 or states that this was the second one."
+    },
+    {
+      "type": "mistranslation",
+      "detail": "The claim says Jeongjo offered ('올리고') the chisa, jeonmun, and pyori at Myeongjeongjeon ('명정전에서 치사·전문·표리를 올리고'), whereas the original text distinguishes between personally transmitting them at Myeongjeongjeon ('御明政殿, 親傳致詞、箋文、表裏') and going to the inner hall (Naejeon) to perform the personal offering ceremony before the banquet ('詣內殿, 行親上禮, 進饌于慈宮')."
+    }
+  ],
+  "reasoning": "The cited Sillok article (정조 19년 6월 18일 丁酉, converted to 1795-08-02) supports the core event: on Hyegyeonggung's (慈宮) 60th birthday ('是日回瑞甲', '花甲深樽'), Jeongjo (上) went to Myeongjeongjeon (the main hall of Changgyeonggung) regarding the 致詞, 箋文, and 表裏 and then went to Naejeon to hold a 진찬 for her. However, two parts go beyond or slightly misstate the provided text: first, nothing in this single cited article mentions any other 1795 jinchan or establishes that this was the 'second' jinchan and that 1795 had more than one '회갑연' (even the poetic phrase '華宮餘祝' does not explicitly document a prior banquet); second, the text says Jeongjo performed 親傳 (personally transmitting) at Myeongjeongjeon and 行親上禮 (personally offering) at Naejeon, rather than offering them at Myeongjeongjeon."
+}

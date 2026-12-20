@@ -1,0 +1,26 @@
+{
+  "_note": "Inputs to dossier/tools/build_deposit.py. Creators were set by the owner on 2026-12-07; title follows Q2 (v0.1 name chosen by the owner, wider brand question open); licences follow C6 (decided 2026-12-07). Everything else in the deposit is derived from the records.",
+  "title": "Cultural Worldbuilding Lab: Jeongjo-era demo dossier",
+  "version": "0.1.0",
+  "description": "Claim-level, source-cited records on the 1795 Hwaseong events and three controversy explainers (冕旒冠 9류/12류, 千歲/萬歲, 薨/昇遐 by period). Every claim links to the 조선왕조실록 article or source it rests on, with a verbatim support span, its period, an evidence grade and its review state.",
+  "keywords": [
+    "Joseon",
+    "조선왕조실록",
+    "Jeongjo",
+    "Hwaseong",
+    "historical accuracy",
+    "worldbuilding",
+    "linked data"
+  ],
+  "creators": [
+    {
+      "name": "Yi, Jisoo",
+      "orcid": "0009-0008-1426-605X"
+    }
+  ],
+  "licences": {
+    "facts": "CC0 1.0",
+    "prose": "CC BY 4.0"
+  },
+  "zenodo_license_id": "cc0-1.0"
+}

@@ -1,0 +1,29 @@
+{
+  "item": "v042",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 7252,
+    "candidatesTokenCount": 209,
+    "totalTokenCount": 9211,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7252
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 209
+      }
+    ],
+    "thoughtsTokenCount": 1750,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.05114,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Citation 1 explicitly states that during the Daehan Empire, the Daehanyejeon compiled in 1898 (Gwangmu 2) records that the emperor used a 12-ryu myeollyugwan (12류 7채 12옥의 십이류면) and the crown prince (황태자) used a 9-ryu myeollyugwan (9류 5채 9옥의 구류면). Both Citation 1 (describing the pre-Daehan Empire Joseon royal system) and Citation 2 (quoting the Gukjo Oryeui on the crown prince's 8-ryu crown) support that the crown prince (왕세자) during the Joseon kingdom period wore an 8-ryu myeollyugwan. All dates, numbers, and actors match the cited sources."
+}

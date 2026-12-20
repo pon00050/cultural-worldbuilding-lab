@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "scope_overreach",
+      "detail": "The claim says the death entries of ALL kings from 효종 to 철종 were written '昇遐'. The nine citations each show 昇遐 in one death entry per king, which supports the list of nine kings. However, the claim's wording ('모든 왕의 사망 기사는 ~로 적혔다') generalizes into a uniform practice. The sources do not show that 昇遐 was the only term used, nor that other death-related records for these kings (e.g., 졸기 or other entries) used the same term. It is also not shown that this was a deliberate convention or that every entry was identical."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The sources do not discuss the recording convention itself. They only show 昇遐 in nine individual entries. Presenting this as a 'practice' (관행) or standard of the period is an inference beyond the texts. Also, the 숙종 and 경종 entries are given as 昇遐 in the narrative, but the 효종 article uses 昇遐 in the headline and then 'already 昇遐' later, which only confirms usage, not uniformity."
+    }
+  ],
+  "reasoning": "All nine citations are correct for the individual kings and years in the list: 효종 (1659), 현종 (1674), 숙종 (1720), 경종 (1724), 영조 (1776), 정조 (1800), 순조 (1834), 헌종 (1849), 철종 (1863). Each opening death entry contains 昇遐. The nine kings named match the sources, and the range 1659 to 1863 matches the first and last. Nothing in the dates, actors or places is wrong. The problem is scope: the claim states a general practice for all kings in the period, but the sources only give one 昇遐 entry per king and say nothing about the convention as such, so the general statement goes beyond the evidence. Thus partly supported.",
+  "usage": {
+    "input": 18530,
+    "output": 624
+  }
+}

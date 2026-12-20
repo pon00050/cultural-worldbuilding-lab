@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Citation 1 (sillokwiki) states that the 『대한예전』 of 1898 (광무 2) had the emperor use the 12-류 7-채 12-옥 면 and the crown prince the 9-류 5-채 9-옥 면. It also says the 왕세자 used the 8-류 면 (팔류면), and that this system lasted until the Korean Empire. Citation 2 (encykorea) quotes the 세자's 8류관 as having 8류. It also confirms the 대한예전 12류 for the emperor. The claim's wording '왕국 시기의 왕세자는 8류' matches these sources. Encykorea does not explicitly mention 황태자 9류 under the 대한예전, but sillokwiki does. No problems found.",
+  "usage": {
+    "input": 11212,
+    "output": 273
+  }
+}

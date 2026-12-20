@@ -1,0 +1,29 @@
+{
+  "item": "x022",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 3769,
+    "candidatesTokenCount": 193,
+    "totalTokenCount": 4527,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3769
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 193
+      }
+    ],
+    "thoughtsTokenCount": 565,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.02268,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The cited Sillokwiki article on 면류관(冕旒冠) explicitly states that during the Korean Empire period, the myeollyugwan system appears in the Daehan Yejeon (『대한예전』), compiled in 1898 (Gwangmu 2), where the emperor used the twelve-tassel crown (십이류면) with 12 tassels, 7 colors, and 12 jades (12류 7채 12옥), and the crown prince used the nine-tassel crown (구류면) with 9 tassels, 5 colors, and 9 jades (9류 5채 9옥). Every detail in the claim and its qualifier matches the source."
+}

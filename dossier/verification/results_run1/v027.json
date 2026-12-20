@@ -1,0 +1,22 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim that the 9-ryu (九旒) form 'continued until late Joseon' is a general statement about period continuity. The single source records only one event and does not show a long-term continuation."
+    },
+    {
+      "type": "date",
+      "detail": "The source article has no year. The claim's date of 1720 and the identification of the king as Gyeongjong are not in the passage. It names only 嗣王 (successor king), 金昌集, and 李觀命, and gives the place as 慶德宮. The 1720 date and Gyeongjong would need outside knowledge or the article's metadata."
+    },
+    {
+      "type": "scope_overreach",
+      "detail": "The source says 平天九旒冠 was worn with 黑冕服 at the accession (嗣王) ceremony. It gives no basis for treating this as evidence of a general rule or tradition."
+    }
+  ],
+  "reasoning": "The quoted passage supports the core fact: at the accession ceremony the successor king (嗣王) wore the 平天九旒冠 and the 黑冕服. The article text, however, gives no year and does not name the king. The 1720 date and the identification as Gyeongjong are therefore not verifiable from the passage itself. The opening sentence, that the 9-ryu form continued into late Joseon, is a broader inference that one instance cannot establish. The claim is therefore only partly supported.",
+  "usage": {
+    "input": 2273,
+    "output": 461
+  }
+}

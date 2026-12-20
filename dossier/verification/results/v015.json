@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The article, dated 정조 19년 윤2월 14일 (丙申), records the 양로연 at 洛南軒. It states 樂作《與民樂令》 at the start and again later, and 樂作《洛陽春曲》 during the elders' bows and at the end. So 《여민락령》 and 《낙양춘곡》 were both played as ritual music at this event. The date matches the claim's lunar date, 윤2월 14일, and 1795-04-03 is an accepted conversion. The claim says nothing that goes beyond the source.",
+  "usage": {
+    "input": 12283,
+    "output": 202
+  }
+}

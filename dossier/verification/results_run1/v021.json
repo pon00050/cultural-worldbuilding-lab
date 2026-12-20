@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source text says 《華城城役儀軌》成 and that the king told Hwaseong Yusu Jo Sim-tae, 此書刊行, 使擧世人, 曉然知城役本末, 可也 (publish this book so the whole world clearly knows the beginning and end of the fortress construction). The article ID wva_12011009_002 gives 정조 20년 11월 9일 (庚戌), and the stated conversion to 1796-12-07 is consistent. The claim's wording '원고가 완성' is a slight interpretive gloss of 成, but it is reasonable given that publication is ordered next. Nothing in the claim goes beyond the source.",
+  "usage": {
+    "input": 2096,
+    "output": 241
+  }
+}

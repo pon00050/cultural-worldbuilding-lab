@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "scope_overreach",
+      "detail": "The claim's qualifier gives \"1907/1910\", dates the source never states for the photograph. The source says only that Sunjong's photo in imperial myeonbok shows a 12-ryu myeon, with no year attached."
+    },
+    {
+      "type": "scope_overreach",
+      "detail": "The claim says that \"현재 남아 있는 면류관 유물은 없다\" (no myeollyugwan relics survive) without limits. The source says only that none are extant now, and that statement comes from a 2017 wiki entry. Taken alone, the claim holds up; the added dating qualifier is the part that goes beyond the source."
+    }
+  ],
+  "reasoning": "The source sentence says \"현재 면류관 유물은 남아 있지 않으나, 순종의 황제용 면복을 입은 사진에서 12류면을 사용하고 있는 모습을 확인할 수 있으며\". This matches both main statements of the claim: no relics survive, and Sunjong's photo shows a 12-ryu crown. The only part not backed by the source is the qualifier \"1907/1910\". The page gives no dates for the photo or for Sunjong's imperial reign (1907–1910), so that qualifier is outside the source, though it is a plausible reign span. The core content is supported, and the unsourced dating makes the verdict partial.",
+  "usage": {
+    "input": 5700,
+    "output": 461
+  }
+}

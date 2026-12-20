@@ -1,0 +1,617 @@
+{
+  "schema_version": "2.0.0",
+  "record_id": "cwl-con-geojunggi",
+  "kind": "concept",
+  "labels": {
+    "ko": "거중기",
+    "hanja": [
+      "擧重機",
+      "起重架"
+    ],
+    "rr": "geojunggi",
+    "en": "Geojunggi (pulley crane used at Hwaseong)"
+  },
+  "domains": [
+    "technology",
+    "architecture"
+  ],
+  "scope": {
+    "when": "1792/1796",
+    "where": "수원 화성",
+    "polity_status": "joseon_kingdom",
+    "note": "起重架 is the name in 정약용's 「起重圖說」 per EncyKorea; which form the 의궤 uses is unread (g001)."
+  },
+  "same_as": {
+    "encykorea": {
+      "id": "E0001891",
+      "url": "https://encykorea.aks.ac.kr/Article/E0001891",
+      "match": "exact",
+      "read_method": "full_text"
+    }
+  },
+  "summary": {
+    "lang": "ko",
+    "text": "도르래로 무거운 물체를 드는 기구로, 정조 때 수원성곽을 쌓는 데 쓰였고 정약용의 『기중도설』에 그림이 있다(c006, c005). 서양 기계서의 영향은 추정이다(c007). 실록에는 이름이 나오지 않는다(c004).",
+    "based_on_claims": [
+      "c006",
+      "c005",
+      "c007",
+      "c004"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "c001",
+      "field": "definition",
+      "statement": "거중기는 역학적 원리로 무거운 물체를 들어 올리는 데 쓰던 기구이다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "B",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-geojunggi",
+          "quote_original": "역학적인 원리를 이용하여 무거운 물체를 들어올리는 데 사용하던 기구.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 38
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "locator": "정의",
+          "locator_type": "section"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: the quoted sentence was re-found verbatim in the locally stripped page text. Same model and session; not independent verification."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c006 on 2026-12-07. Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1792/1796",
+        "polity_status": "joseon_kingdom"
+      }
+    },
+    {
+      "claim_id": "c002",
+      "field": "relation",
+      "statement": "거중기는 정조 때 수원성곽을 쌓는 데 쓰였고, 정약용의 『기중도설(起重圖說)』에 그림과 함께 설명되어 있다. 도르래로 물체를 들어 올리는 구조이다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "B",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-geojunggi",
+          "quote_original": "조선시대 정조 때에 수원성곽을 쌓는 데 사용되었으며, 정약용(丁若鏞)의 ≪기중도설 起重圖說≫에는 그림과 함께 설명되어 있는데 도르래를 이용하여 물체를 들어올리게끔 되어 있다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 97
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "locator": "내용",
+          "locator_type": "section"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: the quoted sentence was re-found verbatim in the locally stripped page text. Same model and session; not independent verification."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c005 on 2026-12-07. Medium because the 의궤 figures (起重全圖/分圖) and its usage record were not read (gap g001)."
+      },
+      "qualifiers": {
+        "when": "1794/1796",
+        "polity_status": "joseon_kingdom"
+      }
+    },
+    {
+      "claim_id": "c003",
+      "field": "historiography",
+      "statement": "백과사전은 거중기가 테렌츠(鄧玉函)의 『기기도설』과 왕징의 『제기도설』의 영향을 받아 만들어진 것으로 '생각된다'고 쓴다. 영향 관계는 추정으로 표시되어 있다.",
+      "statement_lang": "ko",
+      "status": "interpretation",
+      "evidence_grade": "B",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-geojunggi",
+          "quote_original": "≪기기도설 奇器圖說≫과 명나라의 왕징(王徵)이 저술한 ≪제기도설 諸器圖說≫에 영향을 받아 제작된 것으로 생각된다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 63
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "locator": "내용",
+          "locator_type": "section"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: the quoted sentence was re-found verbatim in the locally stripped page text. Same model and session; not independent verification."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c007 on 2026-12-07. Drafted in P2; awaiting owner review."
+      },
+      "reasoning": "The encyclopedia itself hedges ('생각된다'); the record keeps the hedge rather than stating influence as fact.",
+      "qualifiers": {
+        "when": "1792/1796",
+        "polity_status": "joseon_kingdom"
+      }
+    },
+    {
+      "claim_id": "c004",
+      "field": "terminology",
+      "statement": "조선왕조실록(태조–철종)에는 擧重機·起重架·擧重架·起重機라는 말이 한 번도 나오지 않는다. 실록만으로는 거중기의 이름도 사용도 확인할 수 없다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "D",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Drafted in P2; awaiting owner review."
+      },
+      "reasoning": "A measured absence: four name forms, 0 articles each, with a known-answer control (華城, 225 articles) and a nonsense control (XQZJ, 0). The schema cannot grade an absence above D because grade C+ needs a supporting citation.",
+      "attestation": {
+        "status": "not_attested_in_searched_corpus",
+        "search_log": [
+          {
+            "corpus": "조선왕조실록 원문 bulk XML (태조–철종), 380,974 level5 articles",
+            "source_id": "src-sillok-wonmun",
+            "query": "擧重機",
+            "match_rule": "substring in the article's 한문 paragraph text (원주 included), headlines excluded; one article counted once",
+            "hit_count": 0,
+            "run_on": "2026-12-04",
+            "run_id": "20261204-p2-dossier",
+            "known_answer_control": {
+              "query": "華城 (expected 338 occurrences / 225 articles, as in the failure test)",
+              "hit_count": 225
+            },
+            "nonsense_control": {
+              "query": "XQZJ",
+              "hit_count": 0
+            }
+          },
+          {
+            "corpus": "조선왕조실록 원문 bulk XML (태조–철종), 380,974 level5 articles",
+            "source_id": "src-sillok-wonmun",
+            "query": "起重架",
+            "match_rule": "substring in the article's 한문 paragraph text (원주 included), headlines excluded; one article counted once",
+            "hit_count": 0,
+            "run_on": "2026-12-04",
+            "run_id": "20261204-p2-dossier",
+            "known_answer_control": {
+              "query": "華城 (expected 338 occurrences / 225 articles, as in the failure test)",
+              "hit_count": 225
+            },
+            "nonsense_control": {
+              "query": "XQZJ",
+              "hit_count": 0
+            }
+          },
+          {
+            "corpus": "조선왕조실록 원문 bulk XML (태조–철종), 380,974 level5 articles",
+            "source_id": "src-sillok-wonmun",
+            "query": "擧重架",
+            "match_rule": "substring in the article's 한문 paragraph text (원주 included), headlines excluded; one article counted once",
+            "hit_count": 0,
+            "run_on": "2026-12-04",
+            "run_id": "20261204-p2-dossier",
+            "known_answer_control": {
+              "query": "華城 (expected 338 occurrences / 225 articles, as in the failure test)",
+              "hit_count": 225
+            },
+            "nonsense_control": {
+              "query": "XQZJ",
+              "hit_count": 0
+            }
+          },
+          {
+            "corpus": "조선왕조실록 원문 bulk XML (태조–철종), 380,974 level5 articles",
+            "source_id": "src-sillok-wonmun",
+            "query": "起重機",
+            "match_rule": "substring in the article's 한문 paragraph text (원주 included), headlines excluded; one article counted once",
+            "hit_count": 0,
+            "run_on": "2026-12-04",
+            "run_id": "20261204-p2-dossier",
+            "known_answer_control": {
+              "query": "華城 (expected 338 occurrences / 225 articles, as in the failure test)",
+              "hit_count": 225
+            },
+            "nonsense_control": {
+              "query": "XQZJ",
+              "hit_count": 0
+            }
+          }
+        ]
+      },
+      "corpus_counts": [
+        {
+          "term": "擧重機",
+          "corpus": "조선왕조실록 원문 bulk XML (태조–철종), 380,974 level5 articles",
+          "source_id": "src-sillok-wonmun",
+          "count_articles": 0,
+          "count_occurrences": 0,
+          "by_reign": {},
+          "match_rule": "substring in the article's 한문 paragraph text (원주 included), headlines excluded; one article counted once. Reign codes: waa 태조, wba 정종, wca 태종, wda 세종, wea 문종, wfa 단종, wga 세조, wha 예종, wia 성종, wja 연산군, wka 중종, wla 인종, wma 명종, wna 선조, wnb 선조수정, woa 광해군(중초), wob 광해군(정초), wpa 인조, wqa 효종, wra 현종, wrb 현종개수, wsa 숙종, wsb 숙종보궐정오, wta 경종, wtb 경종수정, wua 영조, wva 정조, wwa 순조, wxa 헌종, wya 철종",
+          "run_on": "2026-12-04",
+          "run_id": "20261204-p2-dossier"
+        },
+        {
+          "term": "起重架",
+          "corpus": "조선왕조실록 원문 bulk XML (태조–철종), 380,974 level5 articles",
+          "source_id": "src-sillok-wonmun",
+          "count_articles": 0,
+          "count_occurrences": 0,
+          "by_reign": {},
+          "match_rule": "substring in the article's 한문 paragraph text (원주 included), headlines excluded; one article counted once. Reign codes: waa 태조, wba 정종, wca 태종, wda 세종, wea 문종, wfa 단종, wga 세조, wha 예종, wia 성종, wja 연산군, wka 중종, wla 인종, wma 명종, wna 선조, wnb 선조수정, woa 광해군(중초), wob 광해군(정초), wpa 인조, wqa 효종, wra 현종, wrb 현종개수, wsa 숙종, wsb 숙종보궐정오, wta 경종, wtb 경종수정, wua 영조, wva 정조, wwa 순조, wxa 헌종, wya 철종",
+          "run_on": "2026-12-04",
+          "run_id": "20261204-p2-dossier"
+        }
+      ],
+      "qualifiers": {
+        "when": "1392/1863",
+        "polity_status": "joseon_kingdom"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c005",
+      "field": "relation",
+      "statement": "거중기는 정조 때 수원성곽을 쌓는 데 쓰였고, 정약용의 『기중도설(起重圖說)』에 그림과 함께 설명되어 있다. 도르래로 물체를 들어 올리는 구조이다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "B",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-geojunggi",
+          "quote_original": "조선시대 정조 때에 수원성곽을 쌓는 데 사용되었으며, 정약용(丁若鏞)의 ≪기중도설 起重圖說≫에는 그림과 함께 설명되어 있는데 도르래를 이용하여 물체를 들어올리게끔 되어 있다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 97
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "locator": "내용",
+          "locator_type": "section"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-07",
+        "run_id": "20261207-opus-check",
+        "independent_of": {
+          "extraction_run_id": "20261207-triage-corrections",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_triage_corrections_2026-12-07.py, and the claim was checked against the source by claude-opus-5-5 (dossier/verification/triage_corrections_2026-12-07/). The drafter was claude-sonnet-5-5, a different model, but the same family: errors both would make the same way can pass. Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-07"
+        },
+        "run_id": "20261207-triage-corrections",
+        "created_at": "2026-12-07T12:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c002. c002's qualifier gave 1794/1796, but the cited EncyKorea entry says only 'during 정조's reign' (정조 때). The new claim keeps the statement and the citation and states the period the source gives (independent check). Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1776/1800",
+        "polity_status": "joseon_kingdom"
+      },
+      "supersedes": {
+        "claim_ref": "c002",
+        "reason": "c002's qualifier gave 1794/1796, but the cited EncyKorea entry says only 'during 정조's reign' (정조 때). The new claim keeps the statement and the citation and states the period the source gives (independent check).",
+        "actor": "20261207-triage-corrections",
+        "date": "2026-12-07"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c006",
+      "field": "definition",
+      "statement": "거중기는 역학적 원리로 무거운 물체를 들어 올리는 데 쓰던 기구이다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "B",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-geojunggi",
+          "quote_original": "역학적인 원리를 이용하여 무거운 물체를 들어올리는 데 사용하던 기구.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 38
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "locator": "정의",
+          "locator_type": "section"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-07",
+        "run_id": "20261207-opus-check",
+        "independent_of": {
+          "extraction_run_id": "20261207-triage-corrections",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_triage_corrections_2026-12-07.py, and the claim was checked against the source by claude-opus-5-5 (dossier/verification/triage_corrections_2026-12-07/). The drafter was claude-sonnet-5-5, a different model, but the same family: errors both would make the same way can pass. Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-07"
+        },
+        "run_id": "20261207-triage-corrections",
+        "created_at": "2026-12-07T12:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c001. The qualifier gave 1792/1796, but the cited EncyKorea entry states no years (it says only that the 거중기 was used in 정조's time). The new claim keeps the statement and the citation and states the period the source gives. Chosen by the owner during review. Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1776/1800",
+        "polity_status": "joseon_kingdom"
+      },
+      "supersedes": {
+        "claim_ref": "c001",
+        "reason": "The qualifier gave 1792/1796, but the cited EncyKorea entry states no years (it says only that the 거중기 was used in 정조's time). The new claim keeps the statement and the citation and states the period the source gives. Chosen by the owner during review.",
+        "actor": "20261207-triage-corrections",
+        "date": "2026-12-07"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c007",
+      "field": "historiography",
+      "statement": "백과사전은 거중기가 테렌츠(鄧玉函)의 『기기도설』과 왕징의 『제기도설』의 영향을 받아 만들어진 것으로 '생각된다'고 쓴다. 영향 관계는 추정으로 표시되어 있다.",
+      "statement_lang": "ko",
+      "status": "interpretation",
+      "evidence_grade": "B",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-geojunggi",
+          "quote_original": "≪기기도설 奇器圖說≫과 명나라의 왕징(王徵)이 저술한 ≪제기도설 諸器圖說≫에 영향을 받아 제작된 것으로 생각된다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 63
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "locator": "내용",
+          "locator_type": "section"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-07",
+        "run_id": "20261207-opus-check",
+        "independent_of": {
+          "extraction_run_id": "20261207-triage-corrections",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_triage_corrections_2026-12-07.py, and the claim was checked against the source by claude-opus-5-5 (dossier/verification/triage_corrections_2026-12-07/). The drafter was claude-sonnet-5-5, a different model, but the same family: errors both would make the same way can pass. Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-07"
+        },
+        "run_id": "20261207-triage-corrections",
+        "created_at": "2026-12-07T12:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c003. The qualifier gave 1792/1796, but the cited EncyKorea entry states no years (it says only that the 거중기 was used in 정조's time). The new claim keeps the statement and the citation and states the period the source gives. Chosen by the owner during review. Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1776/1800",
+        "polity_status": "joseon_kingdom"
+      },
+      "supersedes": {
+        "claim_ref": "c003",
+        "reason": "The qualifier gave 1792/1796, but the cited EncyKorea entry states no years (it says only that the 거중기 was used in 정조's time). The new claim keeps the statement and the citation and states the period the source gives. Chosen by the owner during review.",
+        "actor": "20261207-triage-corrections",
+        "date": "2026-12-07"
+      },
+      "reasoning": "The encyclopedia itself hedges ('생각된다'); the record keeps the hedge rather than stating influence as fact.",
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "gap_id": "g001",
+      "question": "What does the 화성성역의궤 권수 show and say about the crane (起重全圖, 起重分圖), which name does it use, and does it record how many were made and used?",
+      "why_it_matters": "Every statement about use at Hwaseong rests on the encyclopedia; the 실록 is silent (c004).",
+      "candidate_sources": [
+        "화성성역의궤 권수 도설 (print translation)",
+        "NMK 신수20000 images"
+      ],
+      "needs_physical_access": true,
+      "status": "open",
+      "note": "Library visit P6."
+    },
+    {
+      "gap_id": "g002",
+      "question": "Is the often-repeated saving of 4만 냥 from the crane attested, and where (정약용 「自撰墓誌銘」)?",
+      "why_it_matters": "A cost claim without a located source should not be repeated.",
+      "candidate_sources": [
+        "여유당전서 (ITKC is robots-disallowed: owner decision C4)",
+        "print 여유당전서"
+      ],
+      "needs_physical_access": true,
+      "status": "open",
+      "note": "Not stated as fact anywhere in this record."
+    }
+  ],
+  "visual_references": [
+    {
+      "label": "화성성역의궤 (보물)",
+      "holder": "국립중앙박물관",
+      "object_number": "신수20000",
+      "page_url": "https://www.museum.go.kr/site/main/relic/search/view?relicId=2489",
+      "iiif_manifest": null,
+      "depicts_claims": [
+        "c002"
+      ],
+      "read_method": "not_read",
+      "rights": {
+        "kogl_type": 1,
+        "republish_mode": "link_only",
+        "attribution_text": null,
+        "rights_evidence": "S",
+        "note": "URL discovered by the pilot-sources run (research/pilot_sources/pilot_sources_url_log_2026-12-04.md); 공공누리 Type 1 reported there [V by that run]. Not re-opened in P2, nothing downloaded."
+      },
+      "caution": "The 의궤 contains crane diagrams per secondary sources; not checked in P2."
+    }
+  ],
+  "release": {
+    "release_doi": "10.5281/zenodo.24916323"
+  },
+  "review": {
+    "status": "human_reviewed",
+    "date": "2026-12-07",
+    "notes": "P2 demo dossier v0.1 draft. Every claim was drafted by an AI model; none is human-reviewed. Owner review is next (dossier/review_checklist.md). Owner approved on 2026-12-07. Owner note: Reviewed 2026-12-07 in chat walk-through; c001, c002, c003 replaced by c006, c005, c007 (qualifier 1776/1800) at the owner's choice; grade B kept; c004 kept at D with logged controls; g002 (4만 냥) stays open and out of the record."
+  },
+  "record_provenance": {
+    "agent_role": "extraction",
+    "agent_type": "software",
+    "generated_by": {
+      "model": "claude-opus-5-5",
+      "provider": "Anthropic",
+      "date": "2026-12-04"
+    },
+    "run_id": "20261204-p2-dossier",
+    "created_at": "2026-12-04T20:10:00+09:00"
+  }
+}

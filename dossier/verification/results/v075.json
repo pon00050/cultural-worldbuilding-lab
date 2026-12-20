@@ -1,0 +1,22 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim says 정조 \"placed a chair in front of his seat and stood up\" (자리 앞에 의자를 놓고 일어섰다). The source says 設座榻於幄次之前: a 座榻 (seat/couch) was set up in front of the 幄次 (royal tent/temporary rest area). It does not say a chair was placed in front of the king's seat, and it does not say the king himself did this."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim collapses two separate moments. The remark 予當爲群老興 and the setting up of the 座榻 come first, as a preparation. The standing happens afterward, when the 通禮 kneels and asks the king to stand for the elders, and 上興立於榻上 (the king stood on the 榻). The claim says nothing of the 通禮's request or of the king standing on the 榻, and presents the standing as simultaneous with the remark."
+    },
+    {
+      "type": "mistranslation",
+      "detail": "The 座榻 is a low seat or couch, and the king stood on top of it (榻上). \"의자\" (chair) misrepresents the object, and the claim has the king standing in front of it, not on it."
+    }
+  ],
+  "reasoning": "The quotation 予當爲群老興 (\"내가 노인들을 위해 일어서겠다\") is accurately reflected, and the date (윤2월 14일 = 1795-04-03) is consistent with the header. The physical description is the problem. The source has a 座榻 placed before the 幄次, and the king later stands upon the 榻 and then sits back down. The claim's \"의자를 놓고 일어섰다\" turns the 榻 into a chair, changes where it was placed, and merges the king's remark, the preparation and the standing into one action. The gist matches (the king honored the elders by standing), but the details differ.",
+  "usage": {
+    "input": 6822,
+    "output": 624
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-con-geojunggi#c006",
+  "statement": "거중기는 역학적 원리로 무거운 물체를 들어 올리는 데 쓰던 기구이다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The 한국민족문화대백과사전 entry for 거중기 defines it as '역학적인 원리를 이용하여 무거운 물체를 들어올리는 데 사용하던 기구', which matches the claim almost word for word. The time qualifier (1776/1800, 정조's reign) is consistent with the entry's statement that it was used under 정조 to build the 수원 fortress walls.",
+  "usage": {
+    "input": 4454,
+    "output": 269
+  },
+  "served_by": "claude-opus-5-5"
+}

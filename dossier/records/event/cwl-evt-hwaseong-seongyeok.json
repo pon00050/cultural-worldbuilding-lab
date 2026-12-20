@@ -1,0 +1,1517 @@
+{
+  "schema_version": "2.0.0",
+  "record_id": "cwl-evt-hwaseong-seongyeok",
+  "kind": "event",
+  "labels": {
+    "ko": "화성 성역",
+    "hanja": [
+      "華城城役"
+    ],
+    "rr": "hwaseong-seongyeok",
+    "en": "Construction of the Hwaseong fortress (1794–1796)",
+    "alt": [
+      "수원 화성 축성",
+      "화성 축조"
+    ]
+  },
+  "domains": [
+    "architecture",
+    "military",
+    "economy",
+    "events"
+  ],
+  "scope": {
+    "when": "1793/1796",
+    "where": "수원 화성",
+    "polity_status": "joseon_kingdom",
+    "note": "From the 1793 renaming to the 1796 의궤 manuscript. Lunar originals carry the leap flag; Gregorian dates by KASI."
+  },
+  "same_as": {
+    "other": [
+      {
+        "id": "src-sillokwiki-hwaseong",
+        "url": "https://dh.aks.ac.kr/sillokwiki/index.php/화성(華城)",
+        "match": "close",
+        "read_method": "full_text"
+      }
+    ]
+  },
+  "summary": {
+    "lang": "ko",
+    "text": "1793년 수원부가 화성으로 개명되고(c011), 1794년 1월 15일 정조는 팔달산에서 성 터를 살피며 성 이름 華城의 뜻을 설명했는데 그 뜻은 전날 이미 영부사에게 일러 두었다고 했다(c012). 착공일은 자료마다 다르다(c013). 1796년 8월 장수(匠手) 호궤(c016), 9월 10일 상전(c014), 11월 9일 의궤 원고 완성(c007). 정조는 비용을 '거의 80만'이라 했고(c008), 김균태(2009)는 예산 873,517냥, 실입 약 804.963냥(원문 표기), 부편3 약 55,734냥을 전한다(c015).",
+    "based_on_claims": [
+      "c011",
+      "c012",
+      "c013",
+      "c016",
+      "c014",
+      "c007",
+      "c008",
+      "c015"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "c001",
+      "field": "definition",
+      "statement": "화성 성역(華城城役)은 정조가 수원에 성곽 도시 화성을 쌓은 공사이다. 1796년 10월 22일 정조는 '화성 성역이 3년 만에 이루어졌다'고 말하였다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_12010022_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "華城城役, 三年告成",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 10
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "화성 성역이 3년 만에 완성되었다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1794/1796",
+        "polity_status": "joseon_kingdom"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c002",
+      "field": "terminology",
+      "statement": "1793년 1월 12일(양력 1793-02-22) 수원부의 이름을 화성(華城)으로 바꾸고, 부사를 유수로 올려 장용외사와 행궁정리사를 겸하게 했다. 성을 쌓기 1년 전에 고을 이름이 먼저 바뀌었다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11701012_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "改號水原府爲華城, 御筆揭額于壯南軒。 陞府使爲留守, 兼壯勇外使、行宮整理使",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 39
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "수원부의 이름을 화성으로 고치고 … 부사를 유수로 올려 장용외사·행궁정리사를 겸하게 하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c011 on 2026-12-07. Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1793-02-22",
+        "polity_status": "joseon_kingdom",
+        "when_original": {
+          "start": {
+            "text": "정조 17년 1월 12일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 17",
+            "year": 1793,
+            "month": 1,
+            "day": 12,
+            "leap_month": false,
+            "day_ganji": "丙午",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_11701012_002",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1793-02-22",
+              "julian": "1793-02-11",
+              "ganji_returned": "병오(丙午)",
+              "run_id": "20261204-p2-dossier"
+            },
+            "note": "day 干支 as printed in the 실록 XML day header (and, for the day's first article, at the head of its text)."
+          }
+        }
+      }
+    },
+    {
+      "claim_id": "c003",
+      "field": "sub_event",
+      "statement": "1794년 1월 15일(양력 1794-02-14) 정조는 팔달산에 올라 성 쌓을 터를 둘러보고, 이 성을 '華城'이라 이름하였다(花와 華가 통한다는 뜻).",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11801015_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "仍登八達山, 周覽築城基址。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 14
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "이어 팔달산에 올라 성 쌓을 터를 두루 살폈다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11801015_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "名此城曰華城, 花與華通。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 13
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "이 성을 화성이라 이름하니, 花와 華는 통한다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c012 on 2026-12-07. Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1794-02-14",
+        "polity_status": "joseon_kingdom",
+        "when_original": {
+          "start": {
+            "text": "정조 18년 1월 15일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 18",
+            "year": 1794,
+            "month": 1,
+            "day": 15,
+            "leap_month": false,
+            "day_ganji": "癸卯",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_11801015_001",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1794-02-14",
+              "julian": "1794-02-03",
+              "ganji_returned": "계묘(癸卯)",
+              "run_id": "20261204-p2-dossier"
+            },
+            "note": "day 干支 as printed in the 실록 XML day header (and, for the day's first article, at the head of its text)."
+          }
+        },
+        "where": "팔달산(八達山)"
+      }
+    },
+    {
+      "claim_id": "c004",
+      "field": "date",
+      "statement": "공사 시작일은 자료마다 다르다. 실록위키는 1794년 2월 28일 착공으로 쓰고, 한국민족문화대백과(화성성역의궤 항목)는 1794년 1월부터로 쓴다. 실록에는 착공이나 개기(開基) 기사가 없다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "B",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillokwiki-hwaseong",
+          "quote_original": "1794년(정조 18) 2월 28일부터 착공하여 1796년 9월 10일에 완공한 성이다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 49
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "locator": "개설",
+          "locator_type": "section"
+        },
+        {
+          "source_id": "src-encykorea-hwaseong-seongyeok-uigwe",
+          "quote_original": "정조 18년(1794) 1월부터 정조 20년(1796) 8월에 걸친 화성성곽의 축조는",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 47
+          },
+          "read_method": "relayed",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B2/B3"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c013 on 2026-12-07. The two dates may describe different things (start of all works vs 開基 of the gates; reconciliation B3). Settle from the 의궤 「時日」 (gap g001)."
+      },
+      "qualifiers": {
+        "when": "1794",
+        "polity_status": "joseon_kingdom"
+      }
+    },
+    {
+      "claim_id": "c005",
+      "field": "sub_event",
+      "statement": "1796년 8월 18일 화성 공사의 장인과 일꾼들에게 음식을 내려 위로하고 승지를 보내 노고를 물었다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_12008018_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○庚寅/犒饋華城役匠手, 遣承旨勞問。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 19
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "화성 공역의 장인과 일꾼들을 호궤하고 승지를 보내 위문하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c016 on 2026-12-10. Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1796",
+        "polity_status": "joseon_kingdom",
+        "when_original": {
+          "start": {
+            "text": "정조 20년 8월 18일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 20",
+            "year": 1796,
+            "month": 8,
+            "day": 18,
+            "leap_month": false,
+            "day_ganji": "庚寅",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_12008018_001",
+            "note": "day 干支 as printed in the 실록 XML day header (and, for the day's first article, at the head of its text)."
+          }
+        }
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c006",
+      "field": "sub_event",
+      "statement": "1796년 9월 10일(양력 1796-10-10) 화성 성역의 상전(賞典)을 베풀어 총리대신 채제공 등에게 상을 주었다. 실록은 이 날을 '완공'이라 부르지 않는다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_12009010_003",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○施華城城役賞典。 摠理大臣右議政蔡濟恭大虎皮一令",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 25
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "화성 성역의 상전을 시행하다. 총리대신 우의정 채제공에게 큰 범가죽 1령",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c014 on 2026-12-07. Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1796-10-10",
+        "polity_status": "joseon_kingdom",
+        "when_original": {
+          "start": {
+            "text": "정조 20년 9월 10일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 20",
+            "year": 1796,
+            "month": 9,
+            "day": 10,
+            "leap_month": false,
+            "day_ganji": "壬子",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_12009010_003",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1796-10-10",
+              "julian": "1796-09-29",
+              "ganji_returned": "임자(壬子)",
+              "run_id": "20261204-p2-dossier"
+            },
+            "note": "day 干支 as printed in the 실록 XML day header (and, for the day's first article, at the head of its text)."
+          }
+        }
+      }
+    },
+    {
+      "claim_id": "c007",
+      "field": "documentation",
+      "statement": "1796년 11월 9일(양력 1796-12-07) 『화성성역의궤』 원고가 완성되었고, 정조는 이 책을 간행해 온 세상이 성역의 본말을 알게 하라고 하였다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_12011009_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○《華城城役儀軌》成。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 11
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "《화성성역의궤》가 이루어지다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_12011009_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "此書刊行, 使擧世人, 曉然知城役本末, 可也。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 24
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "이 책을 간행하여 온 세상 사람들이 성역의 본말을 환히 알게 하라",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1796-12-07",
+        "polity_status": "joseon_kingdom",
+        "when_original": {
+          "start": {
+            "text": "정조 20년 11월 9일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 20",
+            "year": 1796,
+            "month": 11,
+            "day": 9,
+            "leap_month": false,
+            "day_ganji": "庚戌",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_12011009_002",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1796-12-07",
+              "julian": "1796-11-26",
+              "ganji_returned": "경술(庚戌)",
+              "run_id": "20261204-p2-dossier"
+            },
+            "note": "day 干支 as printed in the 실록 XML day header (and, for the day's first article, at the head of its text)."
+          }
+        }
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c008",
+      "field": "cost",
+      "statement": "같은 날 정조는 성역에 든 비용이 '거의 80만에 가깝다'고 말했다. 이 문장에는 단위(냥)가 적혀 있지 않다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_12011009_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "城役所費, 幾近八十萬。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 12
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "성역에 든 비용이 거의 80만에 가깝다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Drafted in P2; awaiting owner review."
+      },
+      "value": {
+        "type": "quantity",
+        "amount": 800000,
+        "unit": "(unit not written; 냥 by context)"
+      },
+      "qualifiers": {
+        "when": "1796",
+        "polity_status": "joseon_kingdom"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c009",
+      "field": "cost",
+      "statement": "화성성역의궤에 근거한 연구(김균태 2009)에 따르면 예산은 873,517냥(처음 831,705냥 + 추가 41,812냥)이고, 실제 지출(實入)은 약 804,963냥, 부편3의 비용이 약 55,734냥으로 합계 약 860,679냥이다. '87만 냥'은 예산이지 지출이 아니다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-kim-2009-hwaseong-materials",
+          "quote_original": "화성성역을 처음 시작할 때 세운 예산은 831,705냥이고 뒤에 추가된 예산은 41,812냥으로서 도합 873,517냥에 이른다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 72
+          },
+          "read_method": "relayed",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B8"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c015 on 2026-12-07. Relayed from the reconciliation's pdftotext read; not re-read in P2, so grade C. The 의궤 財用 table itself is unread (gap g002)."
+      },
+      "qualifiers": {
+        "when": "1796",
+        "polity_status": "joseon_kingdom"
+      }
+    },
+    {
+      "claim_id": "c010",
+      "field": "cost",
+      "statement": "정조는 1796년 10월 22일, 화성 성역이 민력을 번거롭게 하지 않고 정규 경비를 쓰지 않았으며, 그 비용 가운데 40만은 금위군 10여 초의 10년 정번(停番)으로 마련한 것이라고 말했다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_12010022_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "不煩民力, 不費經用者, 雖緣內帑之從前儲蓄, 而其中四十萬, 卽禁衛軍十餘哨之限十年停番之效也。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 49
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "민력을 번거롭게 하지 않고 경비를 쓰지 않은 것은 내탕의 저축 덕분이기도 하지만, 그 가운데 40만은 금위군 10여 초를 10년 기한으로 정번한 효과이다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "This is the king's own account of funding; whether it matches the 의궤 accounts is unchecked."
+      },
+      "qualifiers": {
+        "when": "1796",
+        "polity_status": "joseon_kingdom"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c011",
+      "field": "terminology",
+      "statement": "1793년 1월 12일(양력 1793-02-22) 수원부의 이름을 화성(華城)으로 바꾸고, 부사를 유수로 올려 장용외사와 행궁정리사를 겸하게 하고 판관 1명을 두어 돕게 했다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11701012_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "改號水原府爲華城, 御筆揭額于壯南軒。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 19
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "수원부의 이름을 화성으로 고치고 어필로 장남헌에 편액을 걸다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11701012_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "陞府使爲留守, 兼壯勇外使、行宮整理使, 置判官一員佐之。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 29
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "부사를 유수로 올려 장용외사·행궁정리사를 겸하게 하고 판관 1명을 두어 돕게 하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-07",
+        "run_id": "20261207-opus-check",
+        "independent_of": {
+          "extraction_run_id": "20261207-triage-corrections",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_triage_corrections_2026-12-07.py, and the claim was checked against the source by claude-opus-5-5 (dossier/verification/triage_corrections_2026-12-07/). The drafter was claude-sonnet-5-5, a different model, but the same family: errors both would make the same way can pass. Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-07"
+        },
+        "run_id": "20261207-triage-corrections",
+        "created_at": "2026-12-07T12:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c002. c002 added 'the name changed one year before the wall was built', which the article does not say, and left out the 판관. The new claim states what the 원문 says. Chosen during review (owner: proceed per Claude's recommendations). Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1793-02-22",
+        "polity_status": "joseon_kingdom",
+        "when_original": {
+          "start": {
+            "text": "정조 17년 1월 12일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 17",
+            "year": 1793,
+            "month": 1,
+            "day": 12,
+            "leap_month": false,
+            "day_ganji": "丙午",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_11701012_002",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1793-02-22",
+              "julian": "1793-02-11",
+              "ganji_returned": "병오(丙午)",
+              "run_id": "20261204-p2-dossier"
+            },
+            "note": "day 干支 as printed in the 실록 XML day header (and, for the day's first article, at the head of its text)."
+          }
+        }
+      },
+      "reasoning": "Interpretation, not in the article: the town was renamed before the wall was built. The article says nothing about when the wall began (the start date itself is disputed, c004).",
+      "supersedes": {
+        "claim_ref": "c002",
+        "reason": "c002 added 'the name changed one year before the wall was built', which the article does not say, and left out the 판관. The new claim states what the 원문 says. Chosen during review (owner: proceed per Claude's recommendations).",
+        "actor": "20261207-triage-corrections",
+        "date": "2026-12-07"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c012",
+      "field": "sub_event",
+      "statement": "1794년 1월 15일(양력 1794-02-14) 정조는 팔달산에 올라 성 쌓을 터를 두루 살폈다. 같은 기사에서 정조는 '華人이 성인을 축원하는 뜻을 취해 이 성을 華城이라 이름한다(花與華通)'고 말하면서, '어제 華城·柳川의 뜻을 이미 領府事에게 일러 두었다'고도 말한다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11801015_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "仍登八達山, 周覽築城基址。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 14
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "이어 팔달산에 올라 성 쌓을 터를 두루 살폈다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11801015_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "取華人祝聖之意, 名此城曰華城, 花與華通。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 22
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "화인이 성인을 축원하는 뜻을 취해 이 성을 화성이라 이름하니, 花와 華는 통한다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11801015_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "昨以華城、柳川之義, 已有諭及於領府事者",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 20
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "어제 화성·유천의 뜻으로 이미 영부사에게 일러 둔 바가 있는데",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-07",
+        "run_id": "20261207-opus-check",
+        "independent_of": {
+          "extraction_run_id": "20261207-triage-corrections",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_triage_corrections_2026-12-07.py, and the claim was checked against the source by claude-opus-5-5 (dossier/verification/triage_corrections_2026-12-07/). The drafter was claude-sonnet-5-5, a different model, but the same family: errors both would make the same way can pass. Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-07"
+        },
+        "run_id": "20261207-triage-corrections",
+        "created_at": "2026-12-07T12:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c003. c003 said the king 'named the fortress 華城 on this day', but the same article has him say he had explained 華城 and 柳川 to the 領府事 the day before. The new claim states both sentences and does not date the naming. Chosen during review (owner: proceed per Claude's recommendations). Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1794-02-14",
+        "polity_status": "joseon_kingdom",
+        "when_original": {
+          "start": {
+            "text": "정조 18년 1월 15일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 18",
+            "year": 1794,
+            "month": 1,
+            "day": 15,
+            "leap_month": false,
+            "day_ganji": "癸卯",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_11801015_001",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1794-02-14",
+              "julian": "1794-02-03",
+              "ganji_returned": "계묘(癸卯)",
+              "run_id": "20261204-p2-dossier"
+            },
+            "note": "day 干支 as printed in the 실록 XML day header (and, for the day's first article, at the head of its text)."
+          }
+        },
+        "where": "팔달산(八達山)"
+      },
+      "reasoning": "Interpretation, not stated: the name was already settled before 1794-01-15, so this article does not date the naming. The article gives the king's explanation of the name and says he had told the 領府事 the day before.",
+      "supersedes": {
+        "claim_ref": "c003",
+        "reason": "c003 said the king 'named the fortress 華城 on this day', but the same article has him say he had explained 華城 and 柳川 to the 領府事 the day before. The new claim states both sentences and does not date the naming. Chosen during review (owner: proceed per Claude's recommendations).",
+        "actor": "20261207-triage-corrections",
+        "date": "2026-12-07"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c013",
+      "field": "date",
+      "statement": "공사 시작일은 자료마다 다르다. 실록위키는 1794년 2월 28일 착공으로 쓰고, 한국민족문화대백과(화성성역의궤 항목)는 1794년 1월부터로 쓴다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "B",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillokwiki-hwaseong",
+          "quote_original": "1794년(정조 18) 2월 28일부터 착공하여 1796년 9월 10일에 완공한 성이다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 49
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "locator": "개설",
+          "locator_type": "section"
+        },
+        {
+          "source_id": "src-encykorea-hwaseong-seongyeok-uigwe",
+          "quote_original": "정조 18년(1794) 1월부터 정조 20년(1796) 8월에 걸친 화성성곽의 축조는",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 47
+          },
+          "read_method": "relayed",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B2/B3"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-07",
+        "run_id": "20261207-opus-check",
+        "independent_of": {
+          "extraction_run_id": "20261207-triage-corrections",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_triage_corrections_2026-12-07.py, and the claim was checked against the source by claude-opus-5-5 (dossier/verification/triage_corrections_2026-12-07/). The drafter was claude-sonnet-5-5, a different model, but the same family: errors both would make the same way can pass. Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-07"
+        },
+        "run_id": "20261207-triage-corrections",
+        "created_at": "2026-12-07T12:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c004. c004 ended with 'the 실록 has no 착공 or 開基 article', which neither cited source says (실록위키 only lists a few related articles). The new claim keeps the two sources' dates. Chosen during review (owner: proceed per Claude's recommendations). Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1794",
+        "polity_status": "joseon_kingdom"
+      },
+      "supersedes": {
+        "claim_ref": "c004",
+        "reason": "c004 ended with 'the 실록 has no 착공 or 開基 article', which neither cited source says (실록위키 only lists a few related articles). The new claim keeps the two sources' dates. Chosen during review (owner: proceed per Claude's recommendations).",
+        "actor": "20261207-triage-corrections",
+        "date": "2026-12-07"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c014",
+      "field": "sub_event",
+      "statement": "1796년 9월 10일(양력 1796-10-10) 화성 성역의 상전(賞典)을 베풀어 총리대신 채제공 등에게 상을 주었다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_12009010_003",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○施華城城役賞典。 摠理大臣右議政蔡濟恭大虎皮一令",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 25
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "화성 성역의 상전을 시행하다. 총리대신 우의정 채제공에게 큰 범가죽 1령",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-07",
+        "run_id": "20261207-opus-check",
+        "independent_of": {
+          "extraction_run_id": "20261207-triage-corrections",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_triage_corrections_2026-12-07.py, and the claim was checked against the source by claude-opus-5-5 (dossier/verification/triage_corrections_2026-12-07/). The drafter was claude-sonnet-5-5, a different model, but the same family: errors both would make the same way can pass. Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-07"
+        },
+        "run_id": "20261207-triage-corrections",
+        "created_at": "2026-12-07T12:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c006. c006 ended with 'the 실록 does not call this day 완공', which one article cannot show. The new claim keeps what the article reports. m001's text now rests on c014, c005 and c001. Chosen during review (owner: proceed per Claude's recommendations). Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1796-10-10",
+        "polity_status": "joseon_kingdom",
+        "when_original": {
+          "start": {
+            "text": "정조 20년 9월 10일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 20",
+            "year": 1796,
+            "month": 9,
+            "day": 10,
+            "leap_month": false,
+            "day_ganji": "壬子",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_12009010_003",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1796-10-10",
+              "julian": "1796-09-29",
+              "ganji_returned": "임자(壬子)",
+              "run_id": "20261204-p2-dossier"
+            },
+            "note": "day 干支 as printed in the 실록 XML day header (and, for the day's first article, at the head of its text)."
+          }
+        }
+      },
+      "supersedes": {
+        "claim_ref": "c006",
+        "reason": "c006 ended with 'the 실록 does not call this day 완공', which one article cannot show. The new claim keeps what the article reports. m001's text now rests on c014, c005 and c001. Chosen during review (owner: proceed per Claude's recommendations).",
+        "actor": "20261207-triage-corrections",
+        "date": "2026-12-07"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c015",
+      "field": "cost",
+      "statement": "김균태(2009)는 화성성역의궤에 근거해 처음 세운 예산이 831,705냥, 추가된 예산이 41,812냥으로 도합 873,517냥이라고 쓰고, 실제 지출인 '실입'의 총계는 약 '804.963냥'(원문 표기)이라 하며, 부편3에 따로 기록된 비용이 약 55,734냥이고 이를 합하면 약 860,679냥이라고 쓴다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "B",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-kim-2009-hwaseong-materials",
+          "locator": "§2.2 화성성역의 개황, p.184",
+          "locator_type": "page",
+          "quote_original": "화성성역을 처음 시작할 때 세운 예산은 831,705냥이고 뒤에 추가된 예산은 41,812냥으로서 도합 873,517냥에 이른다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 72
+          },
+          "read_method": "ocr",
+          "supports": "supports",
+          "accessed": "2026-12-07"
+        },
+        {
+          "source_id": "src-kim-2009-hwaseong-materials",
+          "locator": "§2.2 화성성역의 개황, p.184",
+          "locator_type": "page",
+          "quote_original": "이러한 실입의 총계는 약 804.963냥으로 예산보다 지출이 다소 작은 것으로 나타났다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 49
+          },
+          "read_method": "ocr",
+          "supports": "supports",
+          "accessed": "2026-12-07"
+        },
+        {
+          "source_id": "src-kim-2009-hwaseong-materials",
+          "locator": "§2.2 화성성역의 개황, p.184",
+          "locator_type": "page",
+          "quote_original": "그러나 부편3에 행궁, 공해, 단묘, 정자와 보의 건설에 투입된 비용이 따로 기록되어있는데, 그 금액이 약 55,734냥이다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 70
+          },
+          "read_method": "ocr",
+          "supports": "supports",
+          "accessed": "2026-12-07"
+        },
+        {
+          "source_id": "src-kim-2009-hwaseong-materials",
+          "locator": "§2.2 화성성역의 개황, p.184",
+          "locator_type": "page",
+          "quote_original": "따라서 실입비용과 이 비용을 합하면 약 860,679냥 정도가 소요된 것이다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 43
+          },
+          "read_method": "ocr",
+          "supports": "supports",
+          "accessed": "2026-12-07"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-07",
+        "run_id": "20261207-opus-check",
+        "independent_of": {
+          "extraction_run_id": "20261207-triage-corrections",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_triage_corrections_2026-12-07.py, and the claim was checked against the source by claude-opus-5-5 (dossier/verification/triage_corrections_2026-12-07/). The drafter was claude-sonnet-5-5, a different model, but the same family: errors both would make the same way can pass. The source is a PDF whose Korean text does not machine-extract: the quotes were transcribed from a rendered image of page 184, and the Opus check was given that page image. Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-07"
+        },
+        "run_id": "20261207-triage-corrections",
+        "created_at": "2026-12-07T12:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c009. c009 rested on a relayed note and gave 804,963 and 860,679 as if they agreed. Kim 2009 was read directly (page image, 2026-12-07): it prints '804.963', and its figures do not add up (804,963 + 55,734 = 860,697, not 860,679). The new claim quotes the paper as printed. Chosen during review (owner: proceed per Claude's recommendations). Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1796",
+        "polity_status": "joseon_kingdom"
+      },
+      "reasoning": "Interpretation, not stated in the paper: the figure printed '804.963' is read as 804,963 냥 (a period for a thousands separator). 804,963 + 55,734 = 860,697, not the paper's 860,679, so the paper's three figures differ by 18 냥 (a misprint in one of them). The paper is a secondary source relaying the 의궤; the 財用/實入 tables themselves are not read (gap g002).",
+      "supersedes": {
+        "claim_ref": "c009",
+        "reason": "c009 rested on a relayed note and gave 804,963 and 860,679 as if they agreed. Kim 2009 was read directly (page image, 2026-12-07): it prints '804.963', and its figures do not add up (804,963 + 55,734 = 860,697, not 860,679). The new claim quotes the paper as printed. Chosen during review (owner: proceed per Claude's recommendations).",
+        "actor": "20261207-triage-corrections",
+        "date": "2026-12-07"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c016",
+      "field": "sub_event",
+      "statement": "1796년 8월 18일 화성 성역의 장수(匠手), 곧 기술을 가진 장인들에게 음식을 내려 위로하고 승지를 보내 노고를 물었다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_12008018_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○庚寅/犒饋華城役匠手, 遣承旨勞問。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 19
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-10",
+          "quote_translation": "화성 성역의 장수(匠手)들에게 호궤하고 승지를 보내어 위문하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-10",
+        "run_id": "20261210-gemini-flag-check",
+        "independent_of": {
+          "extraction_run_id": "20261210-gemini-flag-corrections",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the cached 실록 text by dossier/tools/apply_gemini_flag_corrections_2026-12-10.py, and the claim was checked against the source by gemini-4-neon (Google), a different model family from the drafter claude-opus-5-5 (dossier/verification/gemini_flag_corrections_2026-12-10/). Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-10"
+        },
+        "run_id": "20261210-gemini-flag-corrections",
+        "created_at": "2026-12-10T15:00:00+09:00"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "Supersedes c005. Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1796",
+        "polity_status": "joseon_kingdom",
+        "when_original": {
+          "start": {
+            "text": "정조 20년 8월 18일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 20",
+            "year": 1796,
+            "month": 8,
+            "day": 18,
+            "leap_month": false,
+            "day_ganji": "庚寅",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_12008018_001",
+            "note": "day 干支 as printed in the 실록 XML day header (and, for the day's first article, at the head of its text)."
+          }
+        }
+      },
+      "supersedes": {
+        "claim_ref": "c005",
+        "reason": "Gemini (2026-12-10) flagged that c005 rendered 匠手 as '장인과 일꾼들', adding labourers the text does not name. Confirmed against the 국역 ('장수(匠手)들'); the new claim keeps to skilled artisans.",
+        "actor": "20261210-gemini-flag-corrections",
+        "date": "2026-12-10"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "gap_id": "g001",
+      "question": "What day did the works start: 1794-01 (EncyKorea) or 1794-02-28 (실록위키), and is 2월 28일 the 開基 of the gates?",
+      "why_it_matters": "The two dates are both repeated online; the 실록 records neither.",
+      "candidate_sources": [
+        "화성성역의궤 권1 「時日」 (print translation, 수원시 1996–97)",
+        "NLK reading room"
+      ],
+      "needs_physical_access": true,
+      "status": "open",
+      "note": "Library visit P6."
+    },
+    {
+      "gap_id": "g002",
+      "question": "Do the 화성성역의궤 財用 / 實入 tables give 873,517냥 budget and about 804,963냥 spent, as Kim 2009 reports?",
+      "why_it_matters": "The cost figures in c009 rest on one paper relayed from a reconciliation note.",
+      "candidate_sources": [
+        "화성성역의궤 권5·6 財用, 부편3 (print translation)"
+      ],
+      "needs_physical_access": true,
+      "status": "open",
+      "note": "Library visit P6."
+    },
+    {
+      "gap_id": "g003",
+      "question": "On what day was the 낙성연 held in 1796-10?",
+      "why_it_matters": "The day 10월 16일 was seen only in a student report; the 실록 1795–1797 has no 落成 article.",
+      "candidate_sources": [
+        "화성성역의궤 낙성연도 and its 의주"
+      ],
+      "needs_physical_access": true,
+      "status": "open",
+      "note": "Library visit P6."
+    }
+  ],
+  "common_misconceptions": [
+    {
+      "misconception_id": "m001",
+      "popular_claim": "화성은 1796년 9월 10일에 완공되었다.",
+      "where_seen": [
+        "https://dh.aks.ac.kr/sillokwiki/index.php/화성(華城) (read 2026-12-04)"
+      ],
+      "verdict": "oversimplified",
+      "why": "The 실록 article of 9월 10일 reports the 賞典 (awards) (c014); the builders were feasted on 8월 18일 (c005); and on 10월 22일 the king says the 화성 성역 was completed 'in three years' (c001). EncyKorea ends the works in 8월. Reading '완공일' as the awards day is a later label (interpretation).",
+      "corrected_by_claims": [
+        "c016",
+        "c014"
+      ]
+    },
+    {
+      "misconception_id": "m002",
+      "popular_claim": "화성 축성에 87만 냥이 들었다.",
+      "where_seen": [
+        "This project's own earlier drafts (research/reviews/reconciliation_history_2026-12-04.md B8). Spread outside the project not observed in P2."
+      ],
+      "verdict": "oversimplified",
+      "why": "873,517냥 is the budget (c015). Kim 2009 reports actual spending (실입) of about '804.963냥' as printed, plus about 55,734냥 for 부편3, and the king himself said 'nearly 80만' (c008). Kim's own three figures differ by 18냥 (804,963 + 55,734 = 860,697, not 860,679).",
+      "corrected_by_claims": [
+        "c008",
+        "c015"
+      ]
+    }
+  ],
+  "visual_references": [
+    {
+      "label": "화성성역의궤 (보물)",
+      "holder": "국립중앙박물관",
+      "object_number": "신수20000",
+      "page_url": "https://www.museum.go.kr/site/main/relic/search/view?relicId=2489",
+      "iiif_manifest": null,
+      "depicts_claims": [
+        "c007"
+      ],
+      "read_method": "not_read",
+      "rights": {
+        "kogl_type": 1,
+        "republish_mode": "link_only",
+        "attribution_text": null,
+        "rights_evidence": "S",
+        "note": "URL discovered by the pilot-sources run (research/pilot_sources/pilot_sources_url_log_2026-12-04.md); 공공누리 Type 1 reported there [V by that run]. Not re-opened in P2, nothing downloaded."
+      },
+      "caution": "The printed 의궤 (1801), not the 1796 manuscript."
+    }
+  ],
+  "worldbuilding": [
+    {
+      "item_id": "w001",
+      "type": "anachronism_warning",
+      "text": "A scene set at Hwaseong during the 1795 procession should show a city still under construction: the works ran until 1796.",
+      "status": "interpretation",
+      "based_on_claims": [
+        "c001",
+        "c016",
+        "c014"
+      ],
+      "inherited_grade": "A"
+    }
+  ],
+  "release": {
+    "release_doi": "10.5281/zenodo.24916323"
+  },
+  "review": {
+    "status": "human_reviewed",
+    "date": "2026-12-07",
+    "notes": "P2 demo dossier v0.1 draft. Every claim was drafted by an AI model; none is human-reviewed. Owner review is next (dossier/review_checklist.md). Owner approved on 2026-12-07. Owner note: Reviewed 2026-12-07 (owner: proceed per Claude's recommendations). c002, c003, c004, c006, c009 replaced by c011-c015: c003 no longer dates the naming to 1794-01-15 (the same article has the king say he had explained the name the day before); the unsupported absence sentences in c004 and c006 are dropped; c015 quotes Kim 2009 as printed ('804.963', and its three figures differ by 18냥). g001-g003 need the library visit."
+  },
+  "record_provenance": {
+    "agent_role": "extraction",
+    "agent_type": "software",
+    "generated_by": {
+      "model": "claude-opus-5-5",
+      "provider": "Anthropic",
+      "date": "2026-12-04"
+    },
+    "run_id": "20261204-p2-dossier",
+    "created_at": "2026-12-04T20:10:00+09:00"
+  }
+}

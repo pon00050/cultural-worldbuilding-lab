@@ -1,0 +1,22 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim says 18th-century officials \"recognized 萬歲 as a Chinese anecdote (고사)\". The source never says this. The officials only say that in the past (古/예전) 萬歲 was called in the hall. 古 is not specified as Chinese, and the 고사 reference in the note 001 is an editor's gloss on 呼嵩 (Emperor Wu of Han), not the ministers' own view."
+    },
+    {
+      "type": "other",
+      "detail": "The claim leaves out the context. The ministers first led the calling of 千歲 (not 萬歲), and the king objected to that. The ministers' answer was a defense of precedent for 萬歲, so the claim's framing of 'they answered that all called 萬歲 in the old days' is incomplete and slightly shifts the focus."
+    },
+    {
+      "type": "date",
+      "detail": "The source passage itself carries no explicit year. The year 1774 is not stated in the quoted text, although the article ID and the 영의정 김상복 mention are consistent with the Yeongjo period. The year is only inferable."
+    }
+  ],
+  "reasoning": "The quoted exchange is accurate. Yeongjo asks \"殿上豈有呼嵩之事?\" and the ministers answer that in the past (古) they all called 萬歲 in the hall. The interpretive sentence goes beyond the source, however. The source shows only that the ministers appealed to past precedent. It does not show that they regarded 萬歲 as a Chinese anecdote. The 呼嵩 origin in the Han Wudi story appears only in the editor's note. So the quotation is supported but the historiographical conclusion is not.",
+  "usage": {
+    "input": 1901,
+    "output": 562
+  }
+}

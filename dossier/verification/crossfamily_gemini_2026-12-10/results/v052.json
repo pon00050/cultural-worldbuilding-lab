@@ -1,0 +1,29 @@
+{
+  "item": "v052",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 4958,
+    "candidatesTokenCount": 209,
+    "totalTokenCount": 6740,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4958
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 209
+      }
+    ],
+    "thoughtsTokenCount": 1573,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.0416,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "All four citations directly support the claim and its 1408/1468 timeframe. Each classical Chinese original records the death of the retired king with the character 薨: Taejo in 1408 (Taejong 8) as '太上王薨于別殿', Jeongjong in 1419 (Sejong 1) as '老上王薨於仁德宮之正寢', Taejong in 1422 (Sejong 4) as '太上王薨于新宮', and Sejo in 1468 (Sejo 14) as '太上王薨于壽康宮之正寢'. The identities, years, and quoted phrases ('太上王薨' and '老上王薨') all match the source texts."
+}

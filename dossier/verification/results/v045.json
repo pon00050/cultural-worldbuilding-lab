@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The sillokwiki 면류관 entry says almost exactly this: 『국조오례서례』 mentions two purple cords (紫組) tied under the chin, while 『태종실록』 and 『상방정례』 do not show a purple cord. This is a conflict among sources, which the claim describes correctly. The qualifier \"1392/1897\" is a broad period marker and does not contradict anything in the source. The claim's wording that the wiki \"짚는다\" (points out) the conflict is a fair reading of the passage. The claim does not add details such as the number of cords, but that omission is not an error.",
+  "usage": {
+    "input": 5831,
+    "output": 219
+  }
+}

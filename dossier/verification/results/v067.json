@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The 순조실록 article is dated 순조 2년 1월 20일 (1802). It opens with 命罷壯勇營 and continues 領議政沈煥之啓言, so the order to abolish 장용영 and 영의정 심환지's report (啓) are both stated. The claim's '1802년 1월 20일' matches the lunar date in the header, so I treat it as the lunar date rather than a Gregorian conversion and found nothing to flag. Nothing in the claim goes beyond the source.",
+  "usage": {
+    "input": 6568,
+    "output": 690
+  }
+}

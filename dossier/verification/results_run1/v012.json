@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Both sources support the claim. EncyKorea says that in 1793 Jangyongyeong was expanded into a full military command and \"크게 내영과 외영으로 나누어졌다\", with the naeyoung centered on the capital and the oeyoung on Suwon Hwaseong. Urihistory says \"1793년(정조 17) 내영과 외영을 두면서\", that the naeyoung was set up in Hanseong-bu, and that the oeyoung was set up around Suwon-bu. Urihistory also says the division took place in 1788, which is inconsistent with the 1793 date. Its detailed account of the 1793 setup, however, matches EncyKorea, and the claim's 1793 date is directly stated in both sources. Hanseong is the capital, so \"한성의 내영\" is accurate. Suwon for the oeyoung is also accurate.",
+  "usage": {
+    "input": 11478,
+    "output": 310
+  }
+}

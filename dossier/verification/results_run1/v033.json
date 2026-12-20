@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "person_or_actor",
+      "detail": "The claim says Sim Hwan-ji was 좌의정 (Left State Councillor). The source says 領議政 沈煥之 (Chief State Councillor), and the Left State Councillor was 李時秀. Sim only submitted the 계 as 영의정."
+    },
+    {
+      "type": "date",
+      "detail": "The source article gives no explicit lunar or Gregorian date in the text (the ID wwa_10201020 suggests 순조 2년 1월 20일 only indirectly). The claim's date of 1802-01-20 cannot be confirmed from the passage itself. The ID encodes it as 1802.01.20, so the date is consistent but not stated."
+    }
+  ],
+  "reasoning": "The source confirms that an order to abolish the 장용영 was issued (命罷壯勇營) and that Sim Hwan-ji submitted the 계 (啓言). It gives his office as 領議政, not 左議政. The claim's title is therefore wrong, and 좌의정 was 이시수, who only agreed with Sim's proposal. The date is not given in the passage text and can only be inferred from the article ID, though it matches the claimed 1802-01-20 and 순조 2. The core event is supported, but the actor's title is a clear error.",
+  "usage": {
+    "input": 6313,
+    "output": 434
+  }
+}

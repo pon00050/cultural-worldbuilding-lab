@@ -1,0 +1,34 @@
+{
+  "item": "v032",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 17642,
+    "candidatesTokenCount": 471,
+    "totalTokenCount": 21500,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 17642
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 471
+      }
+    ],
+    "thoughtsTokenCount": 3387,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.1108,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "scope_overreach",
+      "detail": "The claim extends the stated practice through Seonjo (1608) and sets the qualifier to 1450/1608, asserting that all kings who died while reigning during that span had their death entries written as '上薨'. However, no source is cited for Seonjo or the year 1608 (nor is Seonjo even included in the claim's own list of kings); the cited sources only cover the seven kings from Sejong (1450) through Myeongjong (1567) and do not establish what was recorded for Seonjo in 1608 or verify completeness across the entire 1450–1608 span."
+    }
+  ],
+  "reasoning": "The seven cited Sillok articles directly support the second sentence and the core wording for the seven listed kings: Sejong (1450, '上薨于永膺大君第東別宮'), Munjong (1452, '上薨于康寧殿'), Yejong (1469, '辰時, 上薨于紫薇堂'), Seongjong (1494, '上薨于大造殿'), Jungjong (1544, '上薨于歡慶殿小寢'), Injong (1545, '上薨于淸讌樓下小寢'), and Myeongjong (1567, '上薨于景福宮養心堂'). Each date header confirms the death occurred during that king's reign. However, the first sentence and qualifier ('1450/1608') assert that this practice held from Sejong (1450) through Seonjo (1608) for kings who died while reigning, yet no source for Seonjo (1608) is provided and the evidence stops at Myeongjong in 1567. Because the claim overreaches the temporal and universal scope supported by the cited texts, the verdict is partly_supported."
+}

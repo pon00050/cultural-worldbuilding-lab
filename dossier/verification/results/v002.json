@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source text reads 賜饌, 群老皆起舞, 呼千歲 under the date 정조 19년 윤2월 14일 (丙申), which matches the claimed date and Gregorian 1795-04-03. The claim says that when food was bestowed, the elders all rose, danced and shouted '千歲', and the original supports each part. The Korean translation renders 千歲 as 만세, but the claim keeps the original wording, so there is no problem. One small nuance: 賜饌 is a bare verb phrase with no stated subject, and the claim's passive-style '음식을 내리자' fits it.",
+  "usage": {
+    "input": 6765,
+    "output": 223
+  }
+}

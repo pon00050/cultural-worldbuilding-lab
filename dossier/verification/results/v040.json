@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The article is dated 세종 즉위년 11월 7일 (1418) and gives the 예조's 의주 for the 상왕 봉숭 (태종 as 상왕). In it the 통찬 directs the officials, who then 山呼千歲, 山呼千歲, 再山呼千千歲, so the officials do shout '千歲, 千歲, 千千歲'. The claim says this is Joseon's own court congratulation ritual and the 1418 상왕 봉숭 의주 is an example. That follows directly from the text, with no discrepancy in date, actors or scope. The word 山呼 is simply omitted in the claim's shorthand, which is not a substantive problem.",
+  "usage": {
+    "input": 14184,
+    "output": 249
+  }
+}

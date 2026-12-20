@@ -1,0 +1,49 @@
+name: site
+# Checks every record, then builds the pages from the records and deploys them to GitHub Pages.
+# Nothing is published unless the leak scan, the validator and the negative controls all pass.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install the validator's one dependency
+        run: pip install jsonschema==4.23.0
+      - name: Leak scan (controls first)
+        run: |
+          python -B dossier/tools/leak_scan.py --control
+          python -B dossier/tools/leak_scan.py .
+      - name: Validate every record
+        run: |
+          set -o pipefail
+          python -B schema/validate.py dossier/records/*/*.json | tee validate.txt
+          grep -qE '^[1-9][0-9]* record\(s\), .*: 0 error\(s\)' validate.txt
+      - name: Negative controls
+        run: python -B schema/negative_controls_v2.py
+      - name: Build the site
+        run: python -B dossier/tools/build_site.py _site --released-only
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

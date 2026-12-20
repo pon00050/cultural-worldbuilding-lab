@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-con-hung-seungha#c011",
+  "statement": "효종(1659)부터 철종(1863)까지 아홉 왕 전원의 사망 기사에 '昇遐'가 쓰였다: 효종·현종·숙종·경종·영조·정조·순조·헌종·철종(왕마다 사망을 기록한 기사 1건씩 확인). 같은 기사 안의 다른 표현이나 졸기·애책문 등 다른 기사는 이 주장에서 확인하지 않았다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Each cited article is the death entry of one king, and each original text uses 昇遐: 효종 10년 5월 4일 (1659) '上昇遐于大造殿'; 현종 15년 8월 18일 (1674) '昇遐于昌德宮齋廬'; 숙종 46년 6월 8일 (1720) '上昇遐'; 경종 4년 8월 25일 (1724) '上昇遐于環翠亭'; 영조 52년 3월 5일 (1776) '上昇遐于慶熙宮集慶堂'; 정조 24년 6월 28일 (1800) '上昇遐于昌慶宮之迎春軒'; 순조 34년 11월 13일 (1834) '上昇遐于慶熙宮之會祥殿'; 헌종 15년 6월 6일 (1849) '上昇遐于昌德宮之重熙堂'; 철종 14년 12월 8일 (1863) '上昇遐于昌德宮之大造殿'. These nine are every king in succession from 효종 to 철종, so '전원' holds. The claim names one article per king, which matches the citations. 철종's lunar date falls in early 1864 by the Gregorian calendar, but the header assigns it to 1863 (철종 14년), so the 1863 endpoint is acceptable. The claim explicitly limits its scope to these death entries.",
+  "usage": {
+    "input": 18610,
+    "output": 808
+  },
+  "served_by": "claude-opus-5-5"
+}

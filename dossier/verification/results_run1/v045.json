@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The sillokwiki entry says almost exactly what the claim says: 『국조오례서례』 mentions two purple cords (紫組) tied under the chin, while 『태종실록』, 『상방정례』 and similar records do not show a purple cord. The claim's wording, 'the 실록위키 points out a conflict between texts', fits this passage. The quoted span matches the source. The qualifier 'when: 1392/1897' is a loose period label (Joseon to the eve of the Korean Empire) and does not contradict anything. The claim adds nothing beyond the source, though it omits the further point that Ikjong's portrait also shows only a red cord.",
+  "usage": {
+    "input": 5727,
+    "output": 237
+  }
+}

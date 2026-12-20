@@ -1,0 +1,29 @@
+{
+  "schema_version": "2.0.0",
+  "source_id": "src-incheon-museum-hopae",
+  "title": "인천시립박물관 호패 소개 페이지",
+  "source_type": "tertiary",
+  "language": [
+    "ko"
+  ],
+  "url": "https://www.incheon.go.kr/museum/MU010308/3036956",
+  "archived_url": null,
+  "publisher_or_holder": "인천광역시 시립박물관",
+  "source_db": "museum",
+  "rights": [
+    {
+      "content_layer": "secondary_text",
+      "rights_basis": "unknown",
+      "kogl_type": null,
+      "republish_mode": "excerpt",
+      "attribution_text": null,
+      "rights_evidence": "Q",
+      "note": "Seen as a search snippet only; no terms read."
+    }
+  ],
+  "registry_provenance": {
+    "run_id": "20261204-schema_v2-port",
+    "created_at": "2026-12-04T23:00:00+09:00",
+    "ported_from": "research/data_model/example_record_hopae_2026-12-04.json"
+  }
+}

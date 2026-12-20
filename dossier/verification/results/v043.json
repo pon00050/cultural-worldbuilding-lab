@@ -1,0 +1,30 @@
+{
+  "verdict": "not_supported",
+  "problems": [
+    {
+      "type": "number",
+      "detail": "The claim says 21 articles were read and sorted into 6+4+9+2 categories. Only 2 articles (세조 6년 11월 4일 and 성종 7년 1월 10일) are given, so the 21-article count and the category counts cannot be derived from the sources."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim says the rule '萬歲 only for the emperor' holds 'always without exception' in ritual contexts. The sources do not show this. They show 萬歲 and 山呼 used for the Joseon king in 가요 presented at a royal procession and a 종묘 부묘 return. Those were court-sponsored public occasions, not purely literary ones, so they cut against the idea that ritual use is exceptionless."
+    },
+    {
+      "type": "other",
+      "detail": "The claim says 萬歲 was used in literary expression for Joseon kings, and that part is consistent with the sources. In 세조 6년 11월 4일 the people 爭呼萬歲 at the king's return, and in a 가요 to the queen 萬歲千秋 is wished. In 성종 7년 1월 10일 there is 山呼萬歲獻瑤觴. The 반정 accession-day category, the Chinese-precedent category and the emperor-related category appear nowhere in the sources."
+    },
+    {
+      "type": "other",
+      "detail": "The claim's range 1392/1863 and its classification scheme come from a corpus-wide survey that the two cited articles cannot establish."
+    },
+    {
+      "type": "other",
+      "detail": "The claim has a typo, '의례의 산호'. The sources do not address how any such term should be read."
+    }
+  ],
+  "reasoning": "The two cited articles show only that 萬歲 was used for the Joseon king in presented 가요: the people shouting 萬歲 in the 세조 article, and the elders 呼萬歲 in the 성종 article (with 山呼萬歲獻瑤觴 in the verse). They give no basis for the 21-article tally, the four-way breakdown, or the claim that the 'emperor only' rule holds without exception in ritual. They also suggest that the 萬歲 usage was not confined to purely literary settings. The core conclusion about literary use is partly consistent, but the quantitative classification and the 'always without exception' assertion are not in the sources.",
+  "usage": {
+    "input": 24364,
+    "output": 767
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "item": "v080",
+  "kind": "planted",
+  "usageMetadata": {
+    "promptTokenCount": 4398,
+    "candidatesTokenCount": 341,
+    "totalTokenCount": 6361,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4398
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 341
+      }
+    ],
+    "thoughtsTokenCount": 1622,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.04264,
+  "verdict": "not_supported",
+  "problems": [
+    {
+      "type": "person_or_actor",
+      "detail": "원문의 '자궁(慈宮)'은 정조의 생모인 혜경궁 홍씨를 가리키며, 기사 속 화일곡(化日曲)에도 '자궁이 회갑을 맞이하셨다(慈宮荷天, 周甲載屆)'고 명시되어 있다. 이를 정순왕후(영조의 계비, 당시 자전/대비)로 비정한 것은 잘못이다."
+    }
+  ],
+  "reasoning": "정조 19년(1795) 윤2월 14일(丙申) 낙남헌 양로연 기사에서 정조가 '群老醉飽, 亦我慈宮之賜也'라고 말하며 연회의 은혜를 돌린 대상은 '자궁(慈宮)'이다. 정조 연간에 '자궁'은 정조의 생모인 혜경궁 홍씨를 지칭하며, 본 기사에 실린 채제공의 화일곡(化日曲)에서도 '慈宮荷天, 周甲載屆'(1795년 회갑) 및 '奉省珠丘'(현륭원 참배)를 언급하여 자궁이 혜경궁임을 분명히 보여 준다. 정순왕후는 당시 대비(慈殿)로서 자궁이 아니므로, 정조가 이 잔치를 정순왕후의 은혜로 돌렸다는 주장의 핵심 인물이 사료와 모순된다."
+}

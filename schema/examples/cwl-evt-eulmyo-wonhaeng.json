@@ -1,0 +1,813 @@
+{
+  "schema_version": "2.0.0",
+  "record_id": "cwl-evt-eulmyo-wonhaeng",
+  "kind": "event",
+  "labels": {
+    "ko": "을묘원행",
+    "hanja": [
+      "乙卯園幸"
+    ],
+    "rr": "eulmyo-wonhaeng",
+    "en": "1795 royal procession to Hwaseong and Hyeollyungwon",
+    "alt": [
+      "원행을묘",
+      "1795년 화성 행차"
+    ]
+  },
+  "domains": [
+    "events",
+    "government",
+    "military"
+  ],
+  "scope": {
+    "when": "1795",
+    "where": "한양(Seoul) - 수원 화성, 현륭원",
+    "note": "Lunar dates are kept in date_original with the leap flag; EDTF values are Gregorian (KASI conversions).",
+    "polity_status": "joseon_kingdom"
+  },
+  "same_as": {
+    "encykorea": {
+      "id": "E0040890",
+      "url": "https://encykorea.aks.ac.kr/Article/E0040890",
+      "match": "related",
+      "read_method": "model_summary"
+    }
+  },
+  "summary": {
+    "lang": "en",
+    "text": "In the intercalary second month of 1795 (정조 19; 윤2월 9–16일 = 1795-03-29 to 04-05) King Jeongjo took his mother Lady Hyegyeong to his father's tomb Hyeollyungwon and to Hwaseong Haenggung. Two 회갑 진찬 for her were held that year: at 봉수당 on 윤2월 13일 (1795-04-02), during the procession, and the formal birthday 진찬 in 창경궁 on 6월 18일 (1795-08-02). The best-documented source is the 원행을묘정리의궤, printed 1797.",
+    "based_on_claims": [
+      "c001",
+      "c002",
+      "c003",
+      "c006",
+      "c010",
+      "c011",
+      "c012"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "c001",
+      "field": "definition",
+      "statement": "1795년(정조 19) 윤2월 9일부터 16일까지 8일간 정조가 혜경궁 홍씨를 모시고 현륭원과 화성행궁을 방문한 행차.",
+      "statement_lang": "ko",
+      "value": {
+        "type": "date",
+        "date": "1795"
+      },
+      "qualifiers": {
+        "when": "1795"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-wonhaeng-uigwe",
+          "locator": "핵심 정보 / 시기, 행차 경로",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-evt",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_eulmyo_wonhaeng.json#c001"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c002",
+      "field": "participants",
+      "statement": "정조는 혜경궁 홍씨를 모시고 사도세자의 묘 현륭원과 화성행궁을 방문했다.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "where": "현륭원, 화성행궁",
+        "place_certainty": "certain"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-wonhaeng-uigwe",
+          "locator": "행차 경로",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-evt",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_eulmyo_wonhaeng.json#c002"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c003",
+      "field": "cause",
+      "statement": "1795년은 정조 재위 20주년이자 사도세자와 혜경궁 홍씨의 회갑이 되는 해였다.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1795"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-wonhaeng-uigwe",
+          "locator": "행차 경로 (context)",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-evt",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_eulmyo_wonhaeng.json#c003"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c004",
+      "field": "organiser",
+      "statement": "행차를 준비하는 정리소는 1794년 장용영 조방에 설치되었다.",
+      "statement_lang": "ko",
+      "value": {
+        "type": "record_ref",
+        "record_ref": "cwl-grp-jangyongyeong"
+      },
+      "qualifiers": {
+        "when": "1794"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-wonhaeng-uigwe",
+          "locator": "기관",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-evt",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_eulmyo_wonhaeng.json#c004"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c005",
+      "field": "organiser",
+      "statement": "총리대신은 우의정 채제공이었고, 정리사는 심이지, 서유방, 이시수, 서유대였다.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1795"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-wonhaeng-uigwe",
+          "locator": "주요 인물",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-evt",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_eulmyo_wonhaeng.json#c005"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c006",
+      "field": "documentation",
+      "statement": "이 행차는 1797년 정리소가 간행한 『원행을묘정리의궤』(10권 8책, 금속활자본)에 날짜별로 정리되어 있다.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1797"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-wonhaeng-uigwe",
+          "locator": "정의, 구성",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-evt",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_eulmyo_wonhaeng.json#c006"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c007",
+      "field": "sub_event",
+      "statement": "혜경궁 홍씨의 회갑연은 1795년 6월 18일 연희당에서 열렸다고 이 항목의 부편 설명에 적혀 있다.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1795"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "low",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-wonhaeng-uigwe",
+          "locator": "부편(4편)",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-evt",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_eulmyo_wonhaeng.json#c007"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c008",
+      "field": "sub_event",
+      "statement": "『원행을묘정리의궤』는 현륭원과 화성행궁에서 진연이 베풀어졌다고 기록한다.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "where": "화성행궁"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "low",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-wonhaeng-uigwe",
+          "locator": "search-result summary of the entry; not read in full",
+          "locator_type": "encykorea_section",
+          "read_method": "snippet",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-evt",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_eulmyo_wonhaeng.json#c008"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c009",
+      "field": "organiser",
+      "statement": "장용영이 정리소를 설치했으므로 행차의 실무 조직은 장용영과 연결되어 있었을 것이다.",
+      "statement_lang": "ko",
+      "status": "interpretation",
+      "evidence_grade": "D",
+      "confidence": "low",
+      "rank": "normal",
+      "citations": [],
+      "reasoning": "Claim c004 places the 정리소 inside 장용영 조방; the wider logistics role of 장용영 (escort, funds) was not read in any source.",
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-evt",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_eulmyo_wonhaeng.json#c009"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c010",
+      "field": "sub_event",
+      "statement": "1795년 윤2월 13일(양력 1795-04-02) 화성행궁 봉수당에서 혜경궁에게 진찬을 올렸다. 원행 중의 회갑 진찬으로, 윤2월 1일 기사에 이미 화성행궁 진찬 계획이 보인다.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1795-04-02",
+        "when_original": {
+          "start": {
+            "text": "정조 19년 윤2월 13일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 19",
+            "year": 1795,
+            "month": 2,
+            "day": 13,
+            "leap_month": true,
+            "day_ganji": "乙未",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_11902113_001",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1795-04-02",
+              "ganji_returned": "을미(乙未)",
+              "run_id": "20261204-schema_v2-port",
+              "julian": "1795-03-22"
+            }
+          }
+        },
+        "where": [
+          "봉수당(奉壽堂)",
+          "화성행궁"
+        ],
+        "polity_status": "joseon_kingdom"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902113_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○乙未/御奉壽堂, 進饌于惠慶宮。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 17
+          },
+          "read_method": "relayed",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B6",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902101_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "初九日陪慈宮 … 至華城行宮, 進饌于慈宮",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 21
+          },
+          "read_method": "relayed",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B6",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "schema_port",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-schema_v2-port",
+        "created_at": "2026-12-04T23:00:00+09:00"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "Added at the v2 port from the reconciliation; the 실록 quotes are relayed, not re-read in this run, so the grade stays C until a full-text re-read."
+      }
+    },
+    {
+      "claim_id": "c011",
+      "field": "sub_event",
+      "statement": "1795년 6월 18일(양력 1795-08-02), 혜경궁의 생일에 정조는 창경궁 명정전에 나아갔다가 내전에서 혜경궁에게 진찬을 올렸다. 백과사전은 이를 연희당에서 연 '정식 회갑연'이라 하며, 연희당이라는 이름은 의궤에서 온다(실록 기사에는 內殿만 있다).",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1795-08-02",
+        "when_original": {
+          "start": {
+            "text": "정조 19년 6월 18일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 19",
+            "year": 1795,
+            "month": 6,
+            "day": 18,
+            "leap_month": false,
+            "day_ganji": "丁酉",
+            "day_ganji_from": "source_text",
+            "sillok_article_id": "wva_11906018_001",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1795-08-02",
+              "ganji_returned": "정유(丁酉)",
+              "run_id": "20261204-schema_v2-port",
+              "julian": "1795-07-22"
+            }
+          }
+        },
+        "where": [
+          "창경궁 명정전",
+          "창경궁 내전 (연희당 per the 의궤)"
+        ],
+        "polity_status": "joseon_kingdom"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11906018_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○丁酉/御明政殿, 親傳致詞、箋文、表裏, 詣內殿, 行親上禮, 進饌于慈宮。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 39
+          },
+          "read_method": "relayed",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B6",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        },
+        {
+          "source_id": "src-encykorea-wonhaeng-uigwe",
+          "locator": "E0040890 부편1",
+          "locator_type": "encykorea_section",
+          "quote_original": "부편1 ‘탄진경하(誕辰慶賀)’는 1795년 6월 18일 서울 연희당에서 혜경궁 홍씨의 정식 회갑연을 열었던 기록이다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 65
+          },
+          "read_method": "relayed",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B6",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "schema_port",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-schema_v2-port",
+        "created_at": "2026-12-04T23:00:00+09:00"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "Added at the v2 port from the reconciliation; the 실록 quotes are relayed, not re-read in this run, so the grade stays C until a full-text re-read."
+      }
+    },
+    {
+      "claim_id": "c012",
+      "field": "date",
+      "statement": "원행 기간 윤2월 9일~16일은 양력 1795-03-29~1795-04-05이다 (KASI 변환, 윤달 적용).",
+      "statement_lang": "ko",
+      "value": {
+        "type": "date",
+        "date": "1795-03-29/1795-04-05",
+        "date_original": {
+          "start": {
+            "text": "정조 19년 윤2월 9일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 19",
+            "year": 1795,
+            "month": 2,
+            "day": 9,
+            "leap_month": true,
+            "day_ganji": "辛卯",
+            "day_ganji_from": "kasi",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1795-03-29",
+              "ganji_returned": "신묘(辛卯)",
+              "run_id": "20261204-schema_v2-port",
+              "julian": "1795-03-18"
+            }
+          },
+          "end": {
+            "text": "정조 19년 윤2월 16일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 19",
+            "year": 1795,
+            "month": 2,
+            "day": 16,
+            "leap_month": true,
+            "day_ganji": "戊戌",
+            "day_ganji_from": "kasi",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1795-04-05",
+              "ganji_returned": "무술(戊戌)",
+              "run_id": "20261204-schema_v2-port",
+              "julian": "1795-03-25"
+            }
+          }
+        }
+      },
+      "qualifiers": {
+        "when": "1795-03-29/1795-04-05",
+        "when_original": {
+          "start": {
+            "text": "정조 19년 윤2월 9일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 19",
+            "year": 1795,
+            "month": 2,
+            "day": 9,
+            "leap_month": true,
+            "day_ganji": "辛卯",
+            "day_ganji_from": "kasi",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1795-03-29",
+              "ganji_returned": "신묘(辛卯)",
+              "run_id": "20261204-schema_v2-port",
+              "julian": "1795-03-18"
+            }
+          },
+          "end": {
+            "text": "정조 19년 윤2월 16일",
+            "calendar": "lunisolar_joseon",
+            "precision": "day",
+            "reign": "정조 19",
+            "year": 1795,
+            "month": 2,
+            "day": 16,
+            "leap_month": true,
+            "day_ganji": "戊戌",
+            "day_ganji_from": "kasi",
+            "conversion": {
+              "method": "KASI",
+              "service_url": "https://astro.kasi.re.kr/life/lunc",
+              "converted_on": "2026-12-04",
+              "gregorian": "1795-04-05",
+              "ganji_returned": "무술(戊戌)",
+              "run_id": "20261204-schema_v2-port",
+              "julian": "1795-03-25"
+            }
+          }
+        },
+        "polity_status": "joseon_kingdom"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-wonhaeng-uigwe",
+          "locator": "핵심 정보 / 시기",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "schema_port",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-schema_v2-port",
+        "created_at": "2026-12-04T23:00:00+09:00",
+        "derived_from_claims": [
+          "c001"
+        ]
+      },
+      "review": {
+        "status": "draft",
+        "notes": "Added at the v2 port. Both ends were queried directly from KASI in this run (the reconciliation had derived 04-05 by adding 3 days). The day 干支 is KASI's only; no 실록 day check yet."
+      }
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_id": "x001",
+      "claim_ids": [
+        "c007",
+        "c008",
+        "c010",
+        "c011"
+      ],
+      "nature": "date",
+      "description": "Entry summary puts the 회갑연 on 1795-06-18 at 연희당; the search summary says a 진연 was held at 화성행궁 during the 윤2월 trip.",
+      "resolution": "reconciled",
+      "independent_sources": false,
+      "resolution_note": "Two separate banquets (reconciliation B6, from the 실록): 윤2월 13일 at 봉수당 during the 원행 (c010) and the formal birthday 진찬 on 6월 18일 in 창경궁 (c011). Never write 'the 회갑연' in the singular."
+    }
+  ],
+  "gaps": [
+    {
+      "gap_id": "g001",
+      "question": "What are the Gregorian dates of 정조 19년 윤2월 9~16일 and how should the lunar original be stored?",
+      "why_it_matters": "EDTF cannot hold a lunar or intercalary date.",
+      "candidate_sources": [
+        "한국천문연구원 음양력 변환",
+        "한국사데이터베이스 연표"
+      ],
+      "status": "closed",
+      "closed_by_claims": [
+        "c012"
+      ],
+      "note": "Lunar originals are stored in date_original with the leap flag; Gregorian dates via KASI."
+    },
+    {
+      "gap_id": "g002",
+      "question": "What do the primary records (정조실록, 일성록, 원행을묘정리의궤 text) say about the daily itinerary and banquet places and dates?",
+      "candidate_sources": [
+        "db.history.go.kr 조선왕조실록",
+        "itkc.or.kr 일성록",
+        "e-kyujanggak.snu.ac.kr"
+      ],
+      "needs_physical_access": false,
+      "status": "open",
+      "note": "The 실록 banquet articles are now cited (c010, c011). The 의궤 and 일성록 daily itinerary are still unread."
+    }
+  ],
+  "common_misconceptions": [
+    {
+      "misconception_id": "m001",
+      "popular_claim": "혜경궁 홍씨의 회갑연은 1795년에 한 번 열렸다 ('the 회갑연', singular).",
+      "where_seen": [
+        "This project's own drafts: fact-check row 1.12 and fill-test claim c007 each named only one banquet (research/reviews/reconciliation_history_2026-12-04.md B6). Spread outside the project not yet observed."
+      ],
+      "verdict": "oversimplified",
+      "why": "The 실록 records two 진찬 for her in 1795: 윤2월 13일 at 봉수당 during the procession, and 6월 18일 in 창경궁, which the encyclopedia calls the formal 회갑연.",
+      "corrected_by_claims": [
+        "c010",
+        "c011"
+      ]
+    }
+  ],
+  "release": {
+    "release_doi": null
+  },
+  "review": {
+    "status": "draft",
+    "notes": "All web pages were read through a summarising fetch tool, so every citation is seen_as S and every grade is C or D. Ported to schema v2 by run 20261204-schema_v2-port (2026-12-04): sources moved to schema/sources/, read_method recorded per citation, reconciliation corrections applied as new or superseding claims."
+  },
+  "record_provenance": {
+    "agent_role": "extraction",
+    "agent_type": "software",
+    "run_id": "20261204-filltest-evt",
+    "created_at": "2026-12-04T18:50:00+09:00",
+    "generated_by": {
+      "model": "claude-sonnet-5-5",
+      "provider": "Anthropic",
+      "date": "2026-12-04"
+    },
+    "ported_from": "research/data_model/fill_test/record_eulmyo_wonhaeng.json"
+  }
+}

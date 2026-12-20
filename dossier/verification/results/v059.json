@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Citation 1 (Encyclopedia of Korean Culture) says almost word for word that 정조 founded the 장용위, a dedicated royal bodyguard unit, in 1785 for the new 금위체제, and that under the 장용영병방 he placed elite 금군 from the military examination (무과 출신 정예 금군). Citation 2 (우리역사넷) agrees on the 1785 founding: in the 9th month of 1785 (정조 9) 정조 selected 20 more men and created the 장용위 as his bodyguard unit. The two sources differ slightly on who staffed it, since Citation 2 mentions 무예출신 and 무예별감 personnel. This does not contradict the claim, because Citation 1 states the 무과 출신 금군 detail directly. Every part of the claim (date, actor, unit, composition) is supported.",
+  "usage": {
+    "input": 11598,
+    "output": 305
+  }
+}

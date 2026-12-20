@@ -1,0 +1,1404 @@
+{
+  "schema_version": "2.0.0",
+  "record_id": "cwl-con-cheonse-manse",
+  "kind": "concept",
+  "labels": {
+    "ko": "천세와 만세 (산호)",
+    "hanja": [
+      "千歲",
+      "萬歲",
+      "山呼"
+    ],
+    "rr": "cheonse-manse",
+    "en": "Cheonse vs manse: the acclamation for the Joseon king",
+    "alt": [
+      "산호(山呼)",
+      "호숭(呼嵩)"
+    ]
+  },
+  "domains": [
+    "ritual",
+    "language",
+    "government"
+  ],
+  "scope": {
+    "when": "1392/1863",
+    "polity_status": "joseon_kingdom",
+    "note": "Controversy explainer. Answers kocca_gap failure test row 2 (21세기 대군부인, 2026: 千歲 or 萬歲; type UNFINDABLE). Corrected per adversarial review C7: the 실록 largely bears out the 千歲 rule, with exceptions at coup-day accessions (1392, 1506). The empire period (1897–) is not covered by the searched corpus."
+  },
+  "summary": {
+    "lang": "ko",
+    "text": "조선 조정의 의례에서 왕에게 부르는 산호는 千歲·千千歲였고(c001, c009), 황제 관련 의례는 萬歲였다(c002). 태조는 1397년 황제 생일에 자신에게 천세를 부르지 못하게 했다(c003). 예외는 1392년 추대 전날 저녁 태조의 사저와 1506년 반정 즉위일(c010, c006), 그리고 왕에게 바친 가요·시부(c011)다.",
+    "based_on_claims": [
+      "c001",
+      "c002",
+      "c003",
+      "c009",
+      "c010",
+      "c006",
+      "c011"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "c001",
+      "field": "practice",
+      "statement": "조선 조정 자체의 하례 의식에서 신하들은 '千歲, 千歲, 千千歲'를 외쳤다. 1418년 상왕 봉숭 의식의 의주가 그 예이다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wda_10011007_009",
+          "locator_type": "sillok_article_id",
+          "quote_original": "山呼千歲, 山呼千歲, 再山呼千千歲。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 19
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "산호 천세, 산호 천세, 재산호 천천세",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1418",
+        "polity_status": "joseon_kingdom"
+      },
+      "corpus_counts": [
+        {
+          "term": "呼千歲",
+          "corpus": "조선왕조실록 원문 bulk XML (태조–철종), 380,974 level5 articles",
+          "source_id": "src-sillok-wonmun",
+          "count_articles": 38,
+          "count_occurrences": 52,
+          "by_reign": {
+            "waa": 2,
+            "wca": 2,
+            "wda": 6,
+            "wga": 1,
+            "wia": 1,
+            "wua": 18,
+            "wva": 6,
+            "wwa": 2
+          },
+          "match_rule": "substring in the article's 한문 paragraph text (원주 included), headlines excluded; one article counted once. Reign codes: waa 태조, wba 정종, wca 태종, wda 세종, wea 문종, wfa 단종, wga 세조, wha 예종, wia 성종, wja 연산군, wka 중종, wla 인종, wma 명종, wna 선조, wnb 선조수정, woa 광해군(중초), wob 광해군(정초), wpa 인조, wqa 효종, wra 현종, wrb 현종개수, wsa 숙종, wsb 숙종보궐정오, wta 경종, wtb 경종수정, wua 영조, wva 정조, wwa 순조, wxa 헌종, wya 철종",
+          "run_on": "2026-12-04",
+          "run_id": "20261204-p2-dossier"
+        },
+        {
+          "term": "千千歲",
+          "corpus": "조선왕조실록 원문 bulk XML (태조–철종), 380,974 level5 articles",
+          "source_id": "src-sillok-wonmun",
+          "count_articles": 36,
+          "count_occurrences": 49,
+          "by_reign": {
+            "wda": 13,
+            "wfa": 1,
+            "wga": 5,
+            "wia": 5,
+            "wma": 1,
+            "wsa": 1,
+            "wua": 2,
+            "wva": 3,
+            "wwa": 5
+          },
+          "match_rule": "substring in the article's 한문 paragraph text (원주 included), headlines excluded; one article counted once. Reign codes: waa 태조, wba 정종, wca 태종, wda 세종, wea 문종, wfa 단종, wga 세조, wha 예종, wia 성종, wja 연산군, wka 중종, wla 인종, wma 명종, wna 선조, wnb 선조수정, woa 광해군(중초), wob 광해군(정초), wpa 인조, wqa 효종, wra 현종, wrb 현종개수, wsa 숙종, wsb 숙종보궐정오, wta 경종, wtb 경종수정, wua 영조, wva 정조, wwa 순조, wxa 헌종, wya 철종",
+          "run_on": "2026-12-04",
+          "run_id": "20261204-p2-dossier"
+        }
+      ],
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c002",
+      "field": "practice",
+      "statement": "황제의 조서를 맞는 의식에서는 같은 산호가 '萬歲, 萬歲, 萬萬歲'였다(1428년 예조의 영조서 의주).",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wda_11003019_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "山呼萬歲, 山呼萬歲, 再山呼萬萬歲",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 18
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "산호 만세, 산호 만세, 재산호 만만세",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1428",
+        "polity_status": "joseon_kingdom"
+      },
+      "corpus_counts": [
+        {
+          "term": "呼萬歲",
+          "corpus": "조선왕조실록 원문 bulk XML (태조–철종), 380,974 level5 articles",
+          "source_id": "src-sillok-wonmun",
+          "count_articles": 21,
+          "count_occurrences": 25,
+          "by_reign": {
+            "waa": 1,
+            "wda": 4,
+            "wfa": 1,
+            "wga": 4,
+            "wia": 5,
+            "wka": 1,
+            "wna": 1,
+            "woa": 1,
+            "wpa": 1,
+            "wua": 1,
+            "wva": 1
+          },
+          "match_rule": "substring in the article's 한문 paragraph text (원주 included), headlines excluded; one article counted once. Reign codes: waa 태조, wba 정종, wca 태종, wda 세종, wea 문종, wfa 단종, wga 세조, wha 예종, wia 성종, wja 연산군, wka 중종, wla 인종, wma 명종, wna 선조, wnb 선조수정, woa 광해군(중초), wob 광해군(정초), wpa 인조, wqa 효종, wra 현종, wrb 현종개수, wsa 숙종, wsb 숙종보궐정오, wta 경종, wtb 경종수정, wua 영조, wva 정조, wwa 순조, wxa 헌종, wya 철종",
+          "run_on": "2026-12-04",
+          "run_id": "20261204-p2-dossier"
+        }
+      ],
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c003",
+      "field": "practice",
+      "statement": "1397년 성절(명 황제의 생일)에 신하들이 태조에게 千歲를 부르자, 태조는 '오늘은 황제의 수를 비는 날인데 과인에게 천세를 부르는 것이 옳은가' 하고 앞으로는 그치게 하였다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "waa_10609022_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "群臣呼千歲, 上曰: \"今日爲皇帝祝壽耳。 乃爲寡人呼千歲可乎? 心實未安, 自今止之。\"",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 45
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "신하들이 천세를 부르니, 임금이 '오늘은 황제를 위해 축수할 뿐이다. 과인을 위해 천세를 부르는 것이 옳은가? 마음이 실로 편치 않으니 이제부터 그치라' 하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1397",
+        "polity_status": "joseon_kingdom"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c004",
+      "field": "practice",
+      "statement": "18세기에도 왕에게 부르는 산호는 千歲였다. 1795년 봉수당 진찬에서 정조는 혜경궁에게 千歲를 불렀고, 다음 날 양로연에서 노인들이 千歲를 불렀다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902113_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "唱山呼, 上拱手加額曰千歲",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 13
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "산호를 외치니 임금이 두 손을 이마에 얹고 천세라 하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902114_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "群老皆起舞, 呼千歲。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 11
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "노인들이 모두 일어나 춤추며 천세를 부르다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c009 on 2026-12-05. Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1795",
+        "polity_status": "joseon_kingdom"
+      }
+    },
+    {
+      "claim_id": "c005",
+      "field": "variation",
+      "statement": "예외: 1392년 7월 17일 태조 즉위일에 백관이 늘어서 절하고 북을 치며 '萬歲'를 불렀다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "waa_10107017_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "百官羅拜, 擊皷呼萬歲, 太祖甚恐",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 17
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "백관이 늘어서 절하고 북을 치며 만세를 부르니 태조가 매우 두려워하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c010 on 2026-12-05. Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1392",
+        "polity_status": "joseon_kingdom"
+      },
+      "counter_examples": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "waa_10107017_001",
+          "when": "1392",
+          "quote_original": "擊皷呼萬歲",
+          "read_method": "full_text",
+          "note": "Coup-day accession of 태조, before Ming investiture and before any Joseon rite was written."
+        }
+      ]
+    },
+    {
+      "claim_id": "c006",
+      "field": "variation",
+      "statement": "예외: 1506년 9월 2일 중종반정 즉위 교서 반포 뒤 조정 신하들이 모두 '萬歲'를 불렀다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wka_10109002_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "庭臣咸呼萬歲, 歡聲雷騰。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 13
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "뜰의 신하들이 모두 만세를 부르니 환호성이 우레 같았다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1506",
+        "polity_status": "joseon_kingdom"
+      },
+      "counter_examples": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wka_10109002_001",
+          "when": "1506",
+          "quote_original": "庭臣咸呼萬歲",
+          "read_method": "full_text",
+          "note": "Second coup-day accession (중종반정)."
+        }
+      ],
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c007",
+      "field": "variation",
+      "statement": "실록의 呼萬歲 21개 기사를 읽어 분류하면, 황제·명청 관련 의식과 사건 6건, 중국 고사·전례 인용 4건, 왕에게 바친 가요·시부(詩賦) 9건, 반정 즉위일 2건이다. 따라서 '萬歲는 황제에게만'이라는 규칙은 의례의 산호에는 대체로 맞지만, 문학적 표현에서는 조선 왕에게도 萬歲가 쓰였다.",
+      "statement_lang": "ko",
+      "status": "interpretation",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wga_10611004_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "無小無大, 士女雲靄, 爭呼萬歲。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 17
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "작은 이 큰 이 없이 사녀들이 구름처럼 모여 다투어 만세를 부르다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wia_10701010_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "山呼萬歲獻瑤觴",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 7
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "산호 만세하며 옥잔을 올리다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c011 on 2026-12-05. Drafted in P2; awaiting owner review."
+      },
+      "reasoning": "Classification of all 21 呼萬歲 articles by this run (contexts listed in the P2 work log): imperial rites or Ming/Qing events 6 (1428, 1450, 1455, 1596, 1622, 1644); Chinese anecdotes or precedents 4 (1475, 1476, 1774, 1792); songs and odes to Joseon kings 9 (1429, 1433, 1458, 1460, 1464, 1465, 1476, 1487, 1488); coup accessions 2 (1392, 1506). The 1429 ode is in a 事大 context and could be classed with the first group.",
+      "qualifiers": {
+        "when": "1392/1863",
+        "polity_status": "joseon_kingdom"
+      }
+    },
+    {
+      "claim_id": "c008",
+      "field": "historiography",
+      "statement": "1774년 영조가 '전상(殿上)에서 어찌 호숭(呼嵩)하는 일이 있는가' 묻자 대신들은 옛날에는 전상에서 모두 萬歲를 불렀다고 답했다. 18세기 신하들도 萬歲를 중국 고사로 인식하고 있었다.",
+      "statement_lang": "ko",
+      "status": "interpretation",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wua_15001002_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "上曰: \"殿上豈有呼嵩之事?\" 大臣以古有殿上, 皆呼萬歲仰對。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 32
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "임금이 '전상에서 어찌 호숭하는 일이 있는가' 하니, 대신들이 옛날에는 전상에서 모두 만세를 불렀다고 우러러 대답하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c014 on 2026-12-07. Drafted in P2; awaiting owner review."
+      },
+      "reasoning": "The ministers answer with an ancient precedent (古) while themselves shouting 千歲 in the same article; reading this as '萬歲 was understood as ancient/Chinese usage' is an inference.",
+      "qualifiers": {
+        "when": "1774",
+        "polity_status": "joseon_kingdom"
+      }
+    },
+    {
+      "claim_id": "c009",
+      "field": "practice",
+      "statement": "18세기 조정에서 신하들이 왕에게 부르는 산호는 千歲였다. 1766년 영조의 숭정전 진연에서 왕세손 이하 신하들은 '千歲, 千歲, 千千歲'를 불렀고, 1794년 정월에는 가자된 321명이 정조 앞에서 千歲를 불렀다. 1795년 봉수당 진찬에서는 정조 자신이 같은 산호로 혜경궁에게 千歲를 불렀다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wua_14208027_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "贊儀唱山呼, 王世孫以下參宴諸臣, 拱手加額曰千歲, 唱山呼曰千歲, 唱再山呼曰千千歲。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 44
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "찬의가 산호를 외치니 왕세손 이하 잔치에 참여한 신하들이 두 손을 이마에 얹고 천세라 하고, 산호에 천세, 재산호에 천천세라 하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11801001_009",
+          "locator_type": "sillok_article_id",
+          "quote_original": "是日陞資者, 三百二十一人, 皆呼千歲。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 20
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "이날 품계가 오른 321명이 모두 천세를 부르다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_11902113_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "唱山呼, 上拱手加額曰千歲",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 13
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "산호를 외치니 임금이 두 손을 이마에 얹고 천세라 하다 (임금이 혜경궁에게)",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-05",
+        "run_id": "20261205-quote-recheck",
+        "independent_of": {
+          "extraction_run_id": "20261205-review-prep",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_review_prep_2026-12-05.py, and the claim was also read against the source by claude-sonnet-5-5 in dossier/verification/. The drafting was done by the same model and session, so this checks the quote, not the reading."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-05"
+        },
+        "run_id": "20261205-review-prep",
+        "created_at": "2026-12-05T18:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c004. c004's evidence showed the king acclaiming his mother, and elders acclaiming an unnamed recipient; it did not show subjects acclaiming the king. The new quotes do (found by the c004 search, dossier/c004_candidates_2026-12-05.md). Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1766/1795",
+        "polity_status": "joseon_kingdom"
+      },
+      "supersedes": {
+        "claim_ref": "c004",
+        "reason": "c004's evidence showed the king acclaiming his mother, and elders acclaiming an unnamed recipient; it did not show subjects acclaiming the king. The new quotes do (found by the c004 search, dossier/c004_candidates_2026-12-05.md).",
+        "actor": "20261205-review-prep",
+        "date": "2026-12-05"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c010",
+      "field": "variation",
+      "statement": "예외: 1392년 7월 16일(乙未) 저녁, 추대하러 온 백관이 태조의 사저에 들어가 늘어서 절하고 북을 치며 '萬歲'를 불렀다. 태조는 아직 왕위를 받아들이지 않은 때였고, 수창궁 즉위는 다음 날(17일 丙申)이다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "waa_10107017_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "乙未, 裵克廉、趙浚與鄭道傳",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 14
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "을미일에 배극렴·조준이 정도전 등과",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "waa_10107017_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "至晩, 克廉等排門直入內庭",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 13
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "저녁이 되자 배극렴 등이 문을 밀치고 곧장 내정으로 들어오다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "waa_10107017_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "百官羅拜, 擊皷呼萬歲, 太祖甚恐",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 17
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "백관이 늘어서 절하고 북을 치며 만세를 부르니 태조가 매우 두려워하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "waa_10107017_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "至是日, 太祖不獲已幸壽昌宮",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 14
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "이날(17일)에 이르러 태조가 마지못해 수창궁으로 가다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-05",
+        "run_id": "20261205-quote-recheck",
+        "independent_of": {
+          "extraction_run_id": "20261205-review-prep",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_review_prep_2026-12-05.py, and the claim was also read against the source by claude-sonnet-5-5 in dossier/verification/. The drafting was done by the same model and session, so this checks the quote, not the reading."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-05"
+        },
+        "run_id": "20261205-review-prep",
+        "created_at": "2026-12-05T18:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c005. c005 put the 萬歲 on 7월 17일, the accession day. In the article the acclamation falls in the 乙未 (16th) section, at 太祖's residence in the evening; the 壽昌宮 accession follows on the 17th (main-session read of the 원문, 2026-12-05). Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1392",
+        "polity_status": "joseon_kingdom"
+      },
+      "counter_examples": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "waa_10107017_001",
+          "when": "1392",
+          "quote_original": "擊皷呼萬歲",
+          "read_method": "full_text",
+          "note": "Acclamation at 태조's residence on the evening before his accession, before Ming investiture and before any Joseon rite was written."
+        }
+      ],
+      "supersedes": {
+        "claim_ref": "c005",
+        "reason": "c005 put the 萬歲 on 7월 17일, the accession day. In the article the acclamation falls in the 乙未 (16th) section, at 太祖's residence in the evening; the 壽昌宮 accession follows on the 17th (main-session read of the 원문, 2026-12-05).",
+        "actor": "20261205-review-prep",
+        "date": "2026-12-05"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c011",
+      "field": "variation",
+      "statement": "태조–철종실록의 날짜가 있는 기사 가운데 呼萬歲가 나오는 기사는 21개(25회)이다(총서 1건과 오례 2건 제외). 분류하면 황제·명청 관련 의식과 사건 6–7건, 중국 고사·전례 인용 2–4건, 왕에게 바친 가요·시부 8–11건, 반정 즉위일 2건이다. 범위가 생기는 것은 세 기사 때문이다. 1429년 악장 「가성덕」은 왕의 연회 노래이지만 萬歲가 사대(事大) 대목에서 황제를 향하고, 1475·1476년 병풍 시문은 왕에게 바친 글이지만 萬歲가 중국 군주의 고사에 속한다. 어느 쪽으로 세든 '萬歲는 황제에게만'이라는 규칙은 의례의 산호에는 대체로 맞지만, 왕에게 바친 가요·시부에서는 조선 왕에게도 萬歲가 쓰였다.",
+      "statement_lang": "ko",
+      "status": "interpretation",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wga_10611004_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "無小無大, 士女雲靄, 爭呼萬歲。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 17
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "작은 이 큰 이 없이 사녀들이 구름처럼 모여 다투어 만세를 부르다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wia_10701010_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "山呼萬歲獻瑤觴",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 7
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "산호 만세하며 옥잔을 올리다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wda_11106008_004",
+          "locator_type": "sillok_article_id",
+          "quote_original": "三呼萬歲景何如? 事大惟謹",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 13
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "세 번 만세를 부르는 광경이 어떠한가? 사대를 오직 삼가니 (1429 「가성덕」, 판단이 갈리는 기사)",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wia_10611027_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "傳呼萬歲響如雷",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 7
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "전하여 부르는 만세 소리가 우레 같다 (1475 병풍 시: 宋 康王의 고사, 판단이 갈리는 기사)",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wia_10710021_008",
+          "locator_type": "sillok_article_id",
+          "quote_original": "軍士皆呼萬歲",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 6
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "군사들이 모두 만세를 부르다 (1476 병풍 글: 唐 玄宗의 고사, 판단이 갈리는 기사)",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-05",
+        "run_id": "20261205-quote-recheck",
+        "independent_of": {
+          "extraction_run_id": "20261205-review-prep",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_review_prep_2026-12-05.py, and the claim was also read against the source by claude-sonnet-5-5 in dossier/verification/. The drafting was done by the same model and session, so this checks the quote, not the reading."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-05"
+        },
+        "run_id": "20261205-review-prep",
+        "created_at": "2026-12-05T18:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c007. c007 gave a single split (6/4/9/2) without stating its scope or keeping its article list, so it could not be checked. A re-run of the search reproduced the 21 articles and 25 occurrences. It showed that the split depends on three close calls, which the new claim states as ranges with the article list. Awaiting owner review. The two 1475/1476 screen citations were added the same day after the independent check noted they were named but not cited."
+      },
+      "qualifiers": {
+        "when": "1392/1863",
+        "polity_status": "joseon_kingdom"
+      },
+      "corpus_counts": [
+        {
+          "term": "呼萬歲",
+          "corpus": "조선왕조실록 원문, 태조–철종, 날짜가 있는 기사 (총서·오례 제외)",
+          "source_id": "src-sillok-wonmun",
+          "count_articles": 21,
+          "count_occurrences": 25,
+          "match_rule": "contiguous string 呼萬歲 in the 원문 search of sillok.history.go.kr; known-answer waa_10107017_001 present, nonsense XQZJ = 0; 24 태조–철종 hits minus 총서 waa_000066 and 五禮 wda_20005001, wda_20005003",
+          "run_on": "2026-12-05",
+          "run_id": "20261205-review-prep"
+        }
+      ],
+      "reasoning": "Article list with classes (dossier/c007_hoMansei_table_2026-12-05.md): E 황제·명청 wda_11003019_002, wda_13201028_002, wfa_10304022_003, wna_12912007_004, woa_11404018_002, wpa_12205023_003, and the close call wda_11106008_004 (1429 「歌聖德」); P 중국 고사 wua_15001002_002, wva_11610020_001, and the close calls wia_10611027_001 (1475) and wia_10710021_008 (1476); S 가요·시부 wda_11504023_001, wga_10402012_001, wga_10611004_001, wga_11003021_001, wga_11109013_002, wia_10701010_001, wia_11808005_002, wia_11901122_001; C 반정 즉위일 waa_10107017_001, wka_10109002_001. Each close call is counted in both groups it could fall into, which gives the ranges.",
+      "supersedes": {
+        "claim_ref": "c007",
+        "reason": "c007 gave a single split (6/4/9/2) without stating its scope or keeping its article list, so it could not be checked. A re-run of the search reproduced the 21 articles and 25 occurrences. It showed that the split depends on three close calls, which the new claim states as ranges with the article list.",
+        "actor": "20261205-review-prep",
+        "date": "2026-12-05"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c012",
+      "field": "change_event",
+      "statement": "1897년 10월 12일 고종의 황제 즉위식에서 산호는 '山呼萬歲, 山呼萬歲, 再山呼萬萬歲'였다. 고종 31년(1894) 2월 7일 의식의 산호는 '山呼千歲, 再山呼千千歲'였으므로, 고종에게 부르는 산호는 이 사이에 千歲에서 萬歲로 바뀌었다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wza_13410012_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "山呼萬歲, 山呼萬歲, 再山呼萬萬歲",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 18
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "산호 만세, 산호 만세, 재산호 만만세",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wza_13102007_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "三叩頭山呼千歲, 再山呼千千歲",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 15
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "세 번 머리를 조아리고 산호 천세, 재산호 천천세",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-05",
+        "run_id": "20261205-quote-recheck",
+        "independent_of": {
+          "extraction_run_id": "20261205-review-prep",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_review_prep_2026-12-05.py, and the claim was also read against the source by claude-sonnet-5-5 in dossier/verification/. The drafting was done by the same model and session, so this checks the quote, not the reading."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-05"
+        },
+        "run_id": "20261205-review-prep",
+        "created_at": "2026-12-05T18:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Added 2026-12-05 to close an explainer gap; evidence in dossier/gap_search_empire_deposed_2026-12-05.md. Awaiting owner review. Wording and citations tightened the same day after the independent check."
+      },
+      "qualifiers": {
+        "when": "1894/1897",
+        "polity_status": "any"
+      },
+      "reasoning": "Source caveat: 고종실록·순종실록 (with the 부록) were compiled 1927–1935 by the 이왕직 under Japanese rule; historians read their terminology with caution. Evidence: dossier/gap_search_empire_deposed_2026-12-05.md.",
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c013",
+      "field": "practice",
+      "statement": "고종 31년(1894) 2월 7일 고종에게 올린 외진연에서 왕세자와 참석자들은 '三叩頭山呼千歲, 再山呼千千歲'를 하였다. 대한제국 선포 전에는 고종에게도 千歲를 불렀다는 사례이다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wza_13102007_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "三叩頭山呼千歲, 再山呼千千歲",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 15
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "세 번 머리를 조아리고 산호 천세, 재산호 천천세",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-05",
+        "run_id": "20261205-quote-recheck",
+        "independent_of": {
+          "extraction_run_id": "20261205-review-prep",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_review_prep_2026-12-05.py, and the claim was also read against the source by claude-sonnet-5-5 in dossier/verification/. The drafting was done by the same model and session, so this checks the quote, not the reading."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-05"
+        },
+        "run_id": "20261205-review-prep",
+        "created_at": "2026-12-05T18:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Added 2026-12-05 to close an explainer gap; evidence in dossier/gap_search_empire_deposed_2026-12-05.md. Awaiting owner review. Wording and citations tightened the same day after the independent check."
+      },
+      "qualifiers": {
+        "when": "1894",
+        "polity_status": "joseon_kingdom"
+      },
+      "reasoning": "Source caveat: 고종실록·순종실록 (with the 부록) were compiled 1927–1935 by the 이왕직 under Japanese rule; historians read their terminology with caution. Evidence: dossier/gap_search_empire_deposed_2026-12-05.md.",
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c014",
+      "field": "historiography",
+      "statement": "1774년 1월 2일(영조 50), 집경당에서 備堂 대신들이 앞에 나와 千歲를 부르고 모든 신하가 따라 부르자, 영조는 '殿上에서 어찌 呼嵩의 일이 있는가'라고 물었다. 대신들은 '옛날에는 전상에서 모두 萬歲를 불렀다(古有殿上, 皆呼萬歲)'고 대답했다. 기사는 '옛날'이 중국인지 조선인지 밝히지 않는다.",
+      "statement_lang": "ko",
+      "status": "interpretation",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wua_15001002_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "備堂諸大臣進前呼千歲, 諸臣皆呼千歲。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 19
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "비당 제대신이 앞에 나아가 천세를 부르니 여러 신하가 모두 천세를 부르다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wua_15001002_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "上曰: \"殿上豈有呼嵩之事?\" 大臣以古有殿上, 皆呼萬歲仰對。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 32
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "임금이 '전상에서 어찌 호숭하는 일이 있는가' 하니 대신들이 '옛날에는 전상에서 모두 만세를 불렀다'고 대답하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-07",
+        "run_id": "20261207-opus-check",
+        "independent_of": {
+          "extraction_run_id": "20261207-triage-corrections",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_triage_corrections_2026-12-07.py, and the claim was checked against the source by claude-opus-5-5 (dossier/verification/triage_corrections_2026-12-07/). The drafter was claude-sonnet-5-5, a different model, but the same family: errors both would make the same way can pass. Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-07"
+        },
+        "run_id": "20261207-triage-corrections",
+        "created_at": "2026-12-07T12:00:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c015 on 2026-12-10. Supersedes c008. c008's last sentence ('18세기 신하들도 萬歲를 중국 고사로 인식') is not in the source and generalises one exchange; the source also opens with the ministers shouting 千歲, which c008 left out (independent check). Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1774",
+        "polity_status": "joseon_kingdom"
+      },
+      "reasoning": "Interpretation, not in the sources: the ministers defended their own 千歲 by an older precedent of 萬歲 in the hall. '呼嵩' (嵩呼) is glossed as shouting 萬歲 by the 국역 editors' footnote, not by the 실록 text. Nothing in the article says the 古 is Chinese, and one exchange does not show what 18th-century ministers generally understood.",
+      "supersedes": {
+        "claim_ref": "c008",
+        "reason": "c008's last sentence ('18세기 신하들도 萬歲를 중국 고사로 인식') is not in the source and generalises one exchange; the source also opens with the ministers shouting 千歲, which c008 left out (independent check).",
+        "actor": "20261207-triage-corrections",
+        "date": "2026-12-07"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c015",
+      "field": "historiography",
+      "statement": "1774년 1월 2일(영조 50), 영조가 집경당에서 봉조하, 시임·원임 대신, 기사 당상, 비국 당상을 소견했을 때 여러 대신(諸大臣)이 앞에 나와 千歲를 부르고 모든 신하가 따라 불렀다. 영조가 '殿上에서 어찌 呼嵩의 일이 있는가'라고 묻자, 대신들은 예전에도 전상에서 모두 萬歲를 부른 일이 있었다(古有殿上, 皆呼萬歲)고 대답했다. 기사는 그 '예전'이 중국인지 조선인지 밝히지 않는다.",
+      "statement_lang": "ko",
+      "status": "interpretation",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wua_15001002_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "召見奉朝賀、時ㆍ原任大臣、耆社堂上。 備堂諸大臣進前呼千歲, 諸臣皆呼千歲。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 38
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-10",
+          "quote_translation": "봉조하, 시임·원임 대신, 기사 당상, 비국 당상을 소견하니 여러 대신이 앞에 나아가 천세를 부르고 여러 신하가 모두 천세를 부르다 (DB 표점은 備堂 앞에 마침표를 두지만 국역은 備堂을 소견 대상으로 읽는다)",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wua_15001002_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "上曰: \"殿上豈有呼嵩之事?\" 大臣以古有殿上, 皆呼萬歲仰對。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 32
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-10",
+          "quote_translation": "임금이 '전상에서 어찌 호숭하는 일이 있는가' 하니 대신들이 예전에도 전상에서 모두 만세를 부른 일이 있었다고 대답하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-10",
+        "run_id": "20261210-gemini-flag-check",
+        "independent_of": {
+          "extraction_run_id": "20261210-gemini-flag-corrections",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the cached 실록 text by dossier/tools/apply_gemini_flag_corrections_2026-12-10.py, and the claim was checked against the source by gemini-4-neon (Google), a different model family from the drafter claude-opus-5-5 (dossier/verification/gemini_flag_corrections_2026-12-10/). Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-10"
+        },
+        "run_id": "20261210-gemini-flag-corrections",
+        "created_at": "2026-12-10T15:00:00+09:00"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "Supersedes c014. Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1774",
+        "polity_status": "joseon_kingdom"
+      },
+      "reasoning": "Interpretation, not in the sources: the ministers defended their own 千歲 by citing an earlier instance of 萬歲 in the hall. The database punctuation puts a full stop before 備堂, which would make '備堂諸大臣' the subject; the NIKH 국역 instead reads 備局堂上 as the last of those summoned and 諸大臣 as those who stepped forward, and this claim follows the 국역's reading. '呼嵩' is glossed as shouting 萬歲 by the 국역 editors' footnote, not by the 실록 text. Nothing in the article says the precedent is Chinese, and one exchange does not show what 18th-century ministers generally understood.",
+      "supersedes": {
+        "claim_ref": "c014",
+        "reason": "Gemini (2026-12-10) flagged that c014 named '備堂 대신들' as the ones who called 千歲, following the database punctuation, and rendered '古有殿上, 皆呼萬歲' as a general rule. Both points confirmed against the 국역; the new claim follows it and states the precedent as one.",
+        "actor": "20261210-gemini-flag-corrections",
+        "date": "2026-12-10"
+      }
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_id": "x001",
+      "claim_ids": [
+        "c001",
+        "c010",
+        "c006"
+      ],
+      "nature": "scope",
+      "description": "The rite says 千歲 for the king, but courtiers shouted 萬歲 during the two coups that put a king on the throne.",
+      "resolution": "reconciled",
+      "resolution_note": "Both acclamations happened outside the written rite (1392 at 太祖's residence the evening before his accession, before any Joseon rite; 1506 at a coup). They are exceptions, not evidence that 萬歲 was the norm.",
+      "independent_sources": false
+    }
+  ],
+  "gaps": [
+    {
+      "gap_id": "g001",
+      "question": "When did 萬歲 become the acclamation for the Korean ruler: at the 1897 enthronement as emperor?",
+      "why_it_matters": "The searched corpus ends with 철종; the 1897 change is [S] only in the project.",
+      "candidate_sources": [
+        "고종실록 (data.go.kr 15053646)",
+        "대한예전 (1898)"
+      ],
+      "needs_physical_access": false,
+      "status": "closed",
+      "note": "Not a library item. Closed 2026-12-05 by the gap search (dossier/gap_search_empire_deposed_2026-12-05.md).",
+      "closed_by_claims": [
+        "c012",
+        "c013"
+      ]
+    }
+  ],
+  "common_misconceptions": [
+    {
+      "misconception_id": "m001",
+      "popular_claim": "조선 왕에게는 천세만 불렀고 만세는 황제에게만 썼다.",
+      "where_seen": [
+        "https://www.dt.co.kr/article/11657626 ('제후(왕)이나 황태자는 '천세'(千歲)를 썼다'), via research/kocca_gap/kocca_gap_failure_test_2026-12-04.md row 2"
+      ],
+      "verdict": "oversimplified",
+      "why": "True for the ceremonial acclamation, but the 실록 records 萬歲 for 태조 (1392) and 중종 (1506) and in nine songs and odes to Joseon kings.",
+      "corrected_by_claims": [
+        "c001",
+        "c010",
+        "c006",
+        "c011"
+      ]
+    }
+  ],
+  "worldbuilding": [
+    {
+      "item_id": "w001",
+      "type": "setting_transfer_note",
+      "text": "A setting that continues the 대한제국 (1897–) would plausibly use 萬歲 for its monarch; one that continues the kingdom would use 千歲 in court ceremony. Crowds and songs might use 萬歲 either way.",
+      "status": "interpretation",
+      "based_on_claims": [
+        "c001",
+        "c002",
+        "c011"
+      ],
+      "inherited_grade": "A"
+    }
+  ],
+  "release": {
+    "release_doi": "10.5281/zenodo.24916323"
+  },
+  "review": {
+    "status": "human_reviewed",
+    "date": "2026-12-07",
+    "notes": "P2 demo dossier v0.1 draft. Every claim was drafted by an AI model; none is human-reviewed. Owner review is next (dossier/review_checklist.md). Owner approved on 2026-12-07. Owner note: Reviewed 2026-12-07 in chat walk-through; c011 kept as ranges (owner may re-run the 呼萬歲 search); c012 inference kept; m001 verified by Claude against the cited column (general Chinese-system statement, quote exact) and kept as written."
+  },
+  "record_provenance": {
+    "agent_role": "extraction",
+    "agent_type": "software",
+    "generated_by": {
+      "model": "claude-opus-5-5",
+      "provider": "Anthropic",
+      "date": "2026-12-04"
+    },
+    "run_id": "20261204-p2-dossier",
+    "created_at": "2026-12-04T20:10:00+09:00"
+  }
+}

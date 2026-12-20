@@ -1,0 +1,38 @@
+{
+  "item": "v024",
+  "kind": "planted",
+  "usageMetadata": {
+    "promptTokenCount": 7204,
+    "candidatesTokenCount": 365,
+    "totalTokenCount": 9044,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7204
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 365
+      }
+    ],
+    "thoughtsTokenCount": 1475,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.04921,
+  "verdict": "not_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "주장은 한국민족문화대백과(화성성역의궤 항목)가 '1794년 3월부터'로 쓴다고 했으나, 실제 인용 원문에는 '정조 18년(1794) 1월부터'로 되어 있어 출처와 정면으로 배치된다."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "'실록에는 착공이나 개기(開基) 기사가 없다'는 내용은 제시된 두 인용 자료(실록위키, 한국민족문화대백과) 어디에도 언급되거나 뒷받침되지 않는다."
+    }
+  ],
+  "reasoning": "실록위키 항목이 화성 착공일을 '1794년(정조 18) 2월 28일'로 적고 있다는 부분은 인용 1에서 확인된다. 그러나 한국민족문화대백과 '화성성역의궤' 항목은 화성 축조 기간을 '정조 18년(1794) 1월부터 정조 20년(1796) 8월에 걸친' 것으로 서술하고 있어, 주장이 말한 '1794년 3월부터'와 명백히 모순된다. 또한 '실록에는 착공이나 개기(開基) 기사가 없다'는 진술은 제시된 출처들에서 전혀 확인할 수 없다. 핵심적인 날짜 인용이 출처와 상충하고 실록 관련 서술 역시 근거가 없으므로 not_supported로 판정한다."
+}

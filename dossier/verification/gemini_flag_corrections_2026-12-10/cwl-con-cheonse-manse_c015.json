@@ -1,0 +1,28 @@
+{
+  "ref": "cwl-con-cheonse-manse#c015",
+  "statement": "1774년 1월 2일(영조 50), 영조가 집경당에서 봉조하, 시임·원임 대신, 기사 당상, 비국 당상을 소견했을 때 여러 대신(諸大臣)이 앞에 나와 千歲를 부르고 모든 신하가 따라 불렀다. 영조가 '殿上에서 어찌 呼嵩의 일이 있는가'라고 묻자, 대신들은 예전에도 전상에서 모두 萬歲를 부른 일이 있었다(古有殿上, 皆呼萬歲)고 대답했다. 기사는 그 '예전'이 중국인지 조선인지 밝히지 않는다.",
+  "model": "gemini-4-neon",
+  "usageMetadata": {
+    "promptTokenCount": 2465,
+    "candidatesTokenCount": 271,
+    "totalTokenCount": 4203,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2465
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 271
+      }
+    ],
+    "thoughtsTokenCount": 1467,
+    "serviceTier": "standard"
+  },
+  "cost_usd": 0.03347,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "All elements of the claim are directly supported by the cited Yeongjo Sillok article (영조 50년 1월 2일, 1774). The date header confirms the date and that '上' refers to Yeongjo. The original text states that the king went to Jipgyeongdang (集慶堂) and summoned the Bongjoha, current and former chief state councilors, Gisa dangsang, and Biguk dangsang (reading 備堂 with the preceding list of summoned officials, as in the Korean translation, rather than following the database's misplaced period). It records that the state councilors (諸大臣) stepped forward and shouted Cheonse (千歲) and all the officials (諸臣) shouted Cheonse as well. Yeongjo asked '殿上豈有呼嵩之事?' and the councilor(s) replied with '古有殿上, 皆呼萬歲'. As the claim accurately notes, the full text of the article immediately moves on to an unrelated personnel matter and does not specify whether '古' refers to China or Joseon."
+}

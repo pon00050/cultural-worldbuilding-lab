@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The article is dated 태조 6년 9월 22일 (1397), 성절일. The source says the officials called out 千歲 (after the crown prince offered the wine cup), and the king said that today is for wishing the emperor long life, asked whether calling 千歲 for him was proper, said he was uneasy, and ordered it stopped from now on. The claim matches this. The glossing of 聖節 as the emperor's birthday is consistent with the text (為皇帝祝壽). The claim omits the crown prince's cup offering, but this does not distort anything.",
+  "usage": {
+    "input": 1738,
+    "output": 204
+  }
+}

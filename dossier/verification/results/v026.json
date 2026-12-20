@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Citation 1 is the 현종실록 entry for 현종 즉위년 5월 4일 (1659). Its original text reads \"孝宗宣文章武神聖顯仁大王 昇遐于 昌德宮 大造殿\", so the 현종실록 uses 昇遐 for 효종's death. Citation 2 is the 현종개수실록 entry for the same date. It reads \"孝宗大王 薨于 昌德宮 之 大造殿\", so the revised edition uses 薨 and the form 孝宗大王薨. Both entries date to 1659 and describe the same event, and the claim's point about differing terminology between the two editions is stated directly in the sources. One detail is worth noting. The Korean translation of citation 2 says 승하, but the Chinese original has 薨, and the original is authoritative. The claim's quoted forms match the originals.",
+  "usage": {
+    "input": 4361,
+    "output": 312
+  }
+}

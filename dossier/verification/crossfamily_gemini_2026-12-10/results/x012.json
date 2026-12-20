@@ -1,0 +1,29 @@
+{
+  "item": "x012",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 17671,
+    "candidatesTokenCount": 404,
+    "totalTokenCount": 20361,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 17671
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 404
+      }
+    ],
+    "thoughtsTokenCount": 2286,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.09336,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "인용된 7건의 실록 기사 원문과 날짜 표제부를 확인한 결과, 주장의 모든 내용이 근거와 정확히 일치한다. (1) 세종(1450년, 세종 32년 2월 17일): '上薨于永膺大君第東別宮', (2) 문종(1452년, 문종 2년 5월 14일): '上薨于康寧殿', (3) 예종(1469년, 예종 1년 11월 28일): '辰時, 上薨于紫薇堂', (4) 성종(1494년, 성종 25년 12월 24일): '上薨于大造殿', (5) 중종(1544년, 중종 39년 11월 15일): '上薨于歡慶殿小寢', (6) 인종(1545년, 인종 1년 7월 1일): '上薨于淸讌樓下小寢', (7) 명종(1567년, 명종 22년 6월 28일): '上薨于景福宮養心堂'. 일곱 왕 모두 각자의 실록 재위 연월에 '上'으로 지칭되어 재위 중 사망한 기사로 서술되어 있으며, 모두 '上薨' 표현을 사용한다. 기간(1450~1567년), 인원수(7명), 기사 수(왕마다 1건), 그리고 이 7건 외의 왕과 기사는 확인하지 않았다는 범위 한정까지 모두 정확하다."
+}

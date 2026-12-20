@@ -1,0 +1,14 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "person_or_actor",
+      "detail": "The source speaks only of '慈宮' and never names 정순왕후. The 화일곡 says '慈宮荷天, 周甲載屆' (the 자궁 has reached her 회갑), which does not fit 정순왕후 in 1795, so the identification is unsupported. The 자궁 is most likely 혜경궁 (the king's mother), though the passage does not say so explicitly."
+    }
+  ],
+  "reasoning": "The quoted words are in the source. 정조 says '壽考之化, 由於慈德。群老醉飽, 亦我慈宮之賜也。今日群老之稱觴上壽, 皆歸之慈宮也' (the Korean translation reads the same way). The event is the 양로연 at 낙남헌 on 윤2월 14일, and the date matches the lunar date given. The claim fails on whom the king credits. It names 정순왕후, but the source says only '자궁' and gives no name. The surrounding text, including the 회갑 reference, does not point to 정순왕후. The quotation and the event are supported; the named beneficiary is not.",
+  "usage": {
+    "input": 6524,
+    "output": 947
+  }
+}

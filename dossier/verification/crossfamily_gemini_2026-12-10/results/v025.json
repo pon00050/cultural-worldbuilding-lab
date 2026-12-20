@@ -1,0 +1,29 @@
+{
+  "item": "v025",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 4036,
+    "candidatesTokenCount": 139,
+    "totalTokenCount": 4588,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4036
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 139
+      }
+    ],
+    "thoughtsTokenCount": 413,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.02039,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The cited EncyKorea article on myeollyugwan explicitly states verbatim: '1897년 고종이 황제로 즉위하면서, 면류관도 천자의 면류관인 12류면으로 바뀌었다.' Every element of the claim—the year 1897, King Gojong's enthronement as emperor, and the change of the myeollyugwan to the Son of Heaven's 12-tassel crown (12류면)—is directly supported by the source."
+}

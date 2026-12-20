@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source (Encyclopedia of Korean Culture, Jangyongyeong entry) says the 1793 reorganization split the unit into 내영 (the capital headquarters) and 외영 (Suwon/Hwaseong). It then states: \"그 규모는 종래의 마보군 3초에서 5사 25초로 확대되어\" in the context of the 내영 reorganization, with 내영 centered on 도성 (Hanyang). The claim's content (3 cho → 5 sa 25 cho), date (1793) and place (Hanyang/capital) all match. The sentence's subject is somewhat implicit, but it follows the passage on 내영 and its commander, so attributing the expansion to 내영 is a direct reading.",
+  "usage": {
+    "input": 6767,
+    "output": 266
+  }
+}

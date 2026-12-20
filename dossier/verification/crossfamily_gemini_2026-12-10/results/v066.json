@@ -1,0 +1,29 @@
+{
+  "item": "v066",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 2119,
+    "candidatesTokenCount": 254,
+    "totalTokenCount": 3717,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2119
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 254
+      }
+    ],
+    "thoughtsTokenCount": 1344,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.03033,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The cited Jeongjo Sillok entry from Jeongjo year 20 (1796), 10th month, 22nd day records King Jeongjo ('上') speaking to Yi Si-su. In the classical Chinese original, Jeongjo states that the Hwaseong fortress construction ('華城 城役') was accomplished without troubling the people's labor ('不煩民力') or expending regular state funds ('不費經用'), and that although this drew on prior savings of the inner treasury ('內帑之從前儲蓄'), 400,000 out of that amount ('其中四十萬') was the result of suspending the rotation of 10-odd cho of the Geumwigun for a 10-year term ('禁衛軍十餘哨之限十年停番之效也', reiterated immediately after as '十哨之十年停番, 能爲四十萬之剩'). Every element of the claim—actor, date, and content—is directly supported by the source."
+}

@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-grp-jangyongyeong#c017",
+  "statement": "우리역사넷에 따르면 장용위는 지속적인 병력 충원을 거쳐 1788년(정조 12) 장용영으로 바뀌었다. 오군영 등의 병력 이속은 그 뒤로도 이어져, 용호영은 1791년 감원한 100명을 장용영으로 이속했고 호위청은 1793년 장용영으로 이속되었다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The 우리역사넷 page says that 장용위, after continued recruitment (지속적인 병력 충원), became 장용영 in 1788 (정조 12). It also says 장용영's troops came from cuts to and transfers from 오군영 and other 군문. The same page gives both later transfers. 용호영 was reduced from 7번 to 6번 in 1791 (정조 15), and the 100 men cut were moved to 장용영. 호위청 was transferred to 장용영 in 1793 (정조 17). Both dates fall after 1788, so 'continued afterward' follows directly from the source. 'Five armies and others' (오군영 등) properly covers 호위청 and 용호영, which the source treats as 군문 whose personnel were moved. Every part of the claim is stated in the cited source.",
+  "usage": {
+    "input": 14958,
+    "output": 515
+  },
+  "served_by": "claude-opus-5-5"
+}

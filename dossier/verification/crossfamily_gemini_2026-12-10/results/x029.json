@@ -1,0 +1,29 @@
+{
+  "item": "x029",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 7188,
+    "candidatesTokenCount": 208,
+    "totalTokenCount": 8445,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7188
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 208
+      }
+    ],
+    "thoughtsTokenCount": 1049,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.04042,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Citation 1 (실록위키 '화성' 항목) explicitly states that Hwaseong began construction on 1794년(정조 18) 2월 28일 ('1794년(정조 18) 2월 28일부터 착공하여'). Citation 2 (한국민족문화대백과사전 '화성성역의궤' 항목) explicitly describes the construction of Hwaseong as starting from 1794년 1월 ('정조 18년(1794) 1월부터 정조 20년(1796) 8월에 걸친 화성성곽의 축조는'). Thus, the claim accurately reports both sources and the discrepancy between their stated start dates."
+}

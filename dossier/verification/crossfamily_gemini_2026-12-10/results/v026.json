@@ -1,0 +1,29 @@
+{
+  "item": "v026",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 2922,
+    "candidatesTokenCount": 185,
+    "totalTokenCount": 3762,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2922
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 185
+      }
+    ],
+    "thoughtsTokenCount": 655,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.02137,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "『현종실록』과 『현종개수실록』 모두 1659년(현종 즉위년) 5월 4일 갑자조에서 효종의 죽음을 기록하고 있으며, 원문을 대조하면 『현종실록』은 '孝宗宣文章武神聖顯仁大王昇遐于昌德宮大造殿'으로 '昇遐'를, 『현종개수실록』은 '孝宗大王薨于昌德宮之大造殿'으로 '孝宗大王薨'을 사용하여 서로 다르게 적었음이 확인된다. 연도(1659) 역시 두 기사의 날짜 정보와 일치한다."
+}

@@ -1,0 +1,38 @@
+{
+  "item": "v064",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 7647,
+    "candidatesTokenCount": 441,
+    "totalTokenCount": 14449,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7647
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 441
+      }
+    ],
+    "thoughtsTokenCount": 6361,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.12497,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The claim and its qualifier (when: 1788) attach the troop increase via transfers (이속) to 1788, whereas Citation 1 does not date any troop transfers to 1788; the dated transfers it cites occurred later—100 troops from 용호영 in 1791 (정조 15) and 호위청 in 1793 (정조 17)—while the transfers from 훈련도감 are undated."
+    },
+    {
+      "type": "date",
+      "detail": "Citation 2 (marked 'silent') actually conflicts with the 1788 date, stating that 장용위 (established in 1785) was expanded into the military camp 장용영 in 1793 (정조 17) rather than 1788."
+    }
+  ],
+  "reasoning": "Citation 1 explicitly supports that in 1788 (정조 12), 정조 expanded and reorganized 장용위 into 장용영, and it also states that 장용영's troops were built up through transfers (이속) from other military units (호위청, 용호영, 훈련도감). However, the claim groups both the reorganization and the transfer-driven troop increase under 1788 (with qualifier when: 1788), whereas Citation 1 dates the specified transfers to 1791 and 1793 and leaves the 훈련도감 transfers undated. Furthermore, Citation 2 is not merely silent on 1788; it dates the expansion of 장용위 into 장용영 to 1793 (정조 17), creating an unacknowledged date conflict between the cited sources. Therefore, the claim is only partly supported."
+}

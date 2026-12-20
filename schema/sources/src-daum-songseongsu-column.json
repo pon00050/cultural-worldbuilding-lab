@@ -1,0 +1,29 @@
+{
+  "schema_version": "2.0.0",
+  "source_id": "src-daum-songseongsu-column",
+  "title": "다산 정약용은 기술을 사랑한 융합의 대가 (송성수 칼럼)",
+  "source_type": "tertiary",
+  "language": [
+    "ko"
+  ],
+  "url": "https://v.daum.net/v/20231030004709607?f=p",
+  "archived_url": null,
+  "author": "송성수",
+  "source_db": "newspaper",
+  "rights": [
+    {
+      "content_layer": "secondary_text",
+      "rights_basis": "unknown",
+      "kogl_type": null,
+      "republish_mode": "excerpt",
+      "attribution_text": null,
+      "rights_evidence": "Q",
+      "note": "Search snippet only; no terms read."
+    }
+  ],
+  "registry_provenance": {
+    "run_id": "20261204-schema_v2-port",
+    "created_at": "2026-12-04T23:00:00+09:00",
+    "ported_from": "research/data_model/fill_test/record_jeong_yakyong.json"
+  }
+}

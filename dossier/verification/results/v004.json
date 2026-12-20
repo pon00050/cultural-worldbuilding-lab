@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The date header gives 중종 1년 9월 2일 (1506). The text says that after the accession edict of amnesty was proclaimed, \"庭臣咸呼萬歲, 歡聲雷騰\" (the court officials all shouted 萬歲 and the cheering rose like thunder). The claim's \"즉위 교서\" matches the 頒赦 edict that precedes the line. \"반정\" fits the article title, and 1506 is correct. The \"예외\" label is only a framing of the field. The Gregorian 9월 2일 is not checked beyond the lunar 9월 2일 in the header. Nothing in the claim goes beyond the source.",
+  "usage": {
+    "input": 11684,
+    "output": 243
+  }
+}

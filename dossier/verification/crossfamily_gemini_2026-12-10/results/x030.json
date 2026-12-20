@@ -1,0 +1,29 @@
+{
+  "item": "x030",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 1514,
+    "candidatesTokenCount": 197,
+    "totalTokenCount": 2430,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1514
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 197
+      }
+    ],
+    "thoughtsTokenCount": 719,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.01828,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "정조실록 45권 정조 20년(1796년) 9월 10일 임자(壬子) 기사의 원문 '施華城城役賞典。摠理大臣右議政蔡濟恭大虎皮一令, 水原留守趙心泰加正憲, 都廳李儒敬甲冑一令。…竝頒賞有差'는 화성 성역의 상전을 시행하여 총리대신 채제공을 비롯한 조심태·이유경·공장 등에게 차등 있게 상을 내렸음을 직접 보여 준다. 날짜와 사건 내용, 인물 모두 원문과 정확히 일치하며 제시된 양력 환산도 타당하다."
+}

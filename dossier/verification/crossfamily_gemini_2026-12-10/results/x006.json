@@ -1,0 +1,38 @@
+{
+  "item": "x006",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 2374,
+    "candidatesTokenCount": 457,
+    "totalTokenCount": 7894,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2374
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 457
+      }
+    ],
+    "thoughtsTokenCount": 5063,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.08992,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "person_or_actor",
+      "detail": "The claim states that '備堂 대신들' stepped forward to call out 千歲, following a modern punctuation error in the database text ('耆社堂上。 備堂諸大臣進前呼千歲'). In the classical Chinese original ('召見奉朝賀、時ㆍ原任大臣、耆社堂上、備堂。諸大臣進前呼千歲'), 備堂 (備局堂上) is the final item in the list of summoned officials (as reflected in the Korean translation), and it was 諸大臣 (the ministers) who stepped forward; moreover, 備堂 and 大臣 are distinct categories rather than '備堂 대신들'."
+    },
+    {
+      "type": "mistranslation",
+      "detail": "The claim renders '古有殿上, 皆呼萬歲' as '옛날에는 전상에서 모두 萬歲를 불렀다', omitting the sense of 有 ('there was an instance/precedent in antiquity of all calling out 萬歲 in the hall', as in '예전에도 전상에서 모두 만세를 부른 일이 있었다'), which makes a cited precedent sound like a general practice of antiquity."
+    }
+  ],
+  "reasoning": "The date (Yeongjo 50, 1st month, 2nd day, 1774), place (집경당), Yeongjo's question ('殿上豈有呼嵩之事?'), the fact that all officials joined in calling out 千歲, and the observation that the article does not specify whether '古' refers to China or Joseon are all supported by the source. However, the claim misidentifies the actors who stepped forward as '備堂 대신들' due to a mispunctuated sentence break in the database text between 耆社堂上 and 備堂, conflating 備堂 (part of the summoned group) with 諸大臣 (who actually stepped forward). It also slightly over-translates '古有殿上皆呼萬歲' by dropping the existential '有'."
+}

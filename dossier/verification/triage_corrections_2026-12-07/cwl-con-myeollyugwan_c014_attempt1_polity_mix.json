@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-con-myeollyugwan#c014",
+  "statement": "실록위키는 1898년(광무 2) 편찬된 『대한예전』에서 대한제국의 황제는 12류 7채 12옥의 십이류면을, 황태자는 9류 5채 9옥의 구류면을 사용했다고 쓴다. 한국민족문화대백과는 세자의 8류관에 대해 '면류는 8류로 유마다 8옥이 있어 주·백·황의 3채옥을 차례로 꿰었다'고 적는다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Citation 1 (실록위키) states that the 1898 (광무 2) 『대한예전』 gives the emperor a 12류 7채 12옥 십이류면 and the crown prince a 9류 5채 9옥 구류면, exactly as claimed. Citation 2 (한국민족문화대백과) contains the quoted sentence on the 세자's 8류관 verbatim ('면류는 8류로 유마다 8옥이 있어 주·백·황의 3채옥을 차례로 꿰었다'), quoting 국조오례의. The two sources disagree on the third colour (실록위키 has 주·백·창, the encyclopedia 주·백·황), but the claim attributes each reading to its own source, which fits a 'variation' field. Every part of the claim is borne out by the sources.",
+  "usage": {
+    "input": 10039,
+    "output": 523
+  },
+  "served_by": "claude-opus-5-5"
+}

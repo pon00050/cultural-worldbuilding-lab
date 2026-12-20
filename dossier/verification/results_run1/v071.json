@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source (Park Gwang-yong, Sinpyeon Hanguksa) says that Jangyongyeong, when first expanded, moved the finances and troops of other camps (Hullyeondogam, Geumwiyeong, Eoyeongcheong, etc.), which \"means the actual shrinking of the other 5 camps\". It cites 2,200+ men taken from Hullyeondogam, Suyeocheong damaged to the point of losing its meaning as a camp, and 400-500 cut from Eoyeongcheong and Geumwiyeong. It also describes the unification of military authority under the monarch and calls Jangyongyeong a royal guard camp for strengthening royal authority (\"군주권 강화를 위한 친위군영\"). The claim is framed as an 'assessment' (평가), which fits since the source is a scholar's view, and its content matches the source. The claim's mention of 5군영 is accurate, since the source lists those camps and speaks of 5군영 shrinkage. No overreach.",
+  "usage": {
+    "input": 7311,
+    "output": 360
+  }
+}

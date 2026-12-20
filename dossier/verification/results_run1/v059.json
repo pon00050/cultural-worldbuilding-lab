@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Citation 1 (Encyclopedia of Korean Culture) says almost verbatim that in 1785 Jeongjo created the Jangyongwi, a unit dedicated to guarding the king, and that under its head, the Jangyongyeong byeongbang, he placed elite Geumgun drawn from those who passed the military examination (무과 출신의 정예 금군). Citation 2 (Urihistory) confirms the 1785 (Jeongjo 9) founding of the Jangyongwi as his personal guard unit, with 20 more men added in September. It does not mention 무과 출신 금군, but the claim does not depend on it. It dates the elevation to Jangyongyeong to 1788, which does not contradict the 1785 claim about the Jangyongwi. Every part of the claim is stated in the sources.",
+  "usage": {
+    "input": 11494,
+    "output": 293
+  }
+}

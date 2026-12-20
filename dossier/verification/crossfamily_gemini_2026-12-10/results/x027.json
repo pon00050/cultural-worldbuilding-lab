@@ -1,0 +1,29 @@
+{
+  "item": "x027",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 5997,
+    "candidatesTokenCount": 217,
+    "totalTokenCount": 7053,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5997
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 217
+      }
+    ],
+    "thoughtsTokenCount": 839,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.03383,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The date header of 정조실록 권37 (wva_11701012_002) confirms the date as 정조 17년(1793년) 1월 12일 丙午, consistent with the stated Gregorian conversion 1793-02-22. The classical Chinese text directly states '改號水原府爲華城' (renamed Suwon-bu to Hwaseong) and '陞府使爲留守, 兼壯勇外使、行宮整理使, 置判官一員佐之' (elevated the Busa to Yusu, concurrently holding Jangyong-oesa and Haenggung-jeongnisa, and appointed one Pangwan to assist). Every part of the claim is directly supported by the cited source."
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source begins with 「命罷壯勇營。領議政 沈煥之 啓言」, which matches both parts of the claim. The order to abolish the Jangyongyeong was given, and the Yeonguijeong (Chief State Councillor) Sim Hwan-ji presented the proposal. The queen dowager and the king then approved it. The article ID (wwa_10201020_002) encodes Sunjo 2, month 1, day 20, so the claim's \"1월 20일 (순조 2)\" matches the lunar date. The cited text itself carries no date, and the claim's \"1802년\" is not a Gregorian conversion of that lunar date. I read it as the lunar month and day, not as an obviously inconsistent Gregorian date, so I do not count it as an error.",
+  "usage": {
+    "input": 6312,
+    "output": 856
+  }
+}

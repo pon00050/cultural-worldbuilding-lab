@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim says 우리역사넷 writes that the abolition came after a 1801 \"재정 삭감\" (fiscal cut). The source says only that when public slaves were emancipated in 1801, the resulting fiscal shortfall was made up by 장용영 payments. That is a shortfall covered by 장용영, not a cut to 장용영's finances. The claim reverses or distorts the direction of the fiscal link."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim says the abolition came \"by Sim Hwanji's proposal and Queen Jeongsun's order.\" The source adds that the 의정 (state councillors) agreed with Sim's argument before Jeongsun ordered abolition, and it also says the abolition was by Sim's faction opposed to Jeongjo's reforms. Neither is in the claim, though neither contradicts it. The claim is a simplification."
+    }
+  ],
+  "reasoning": "The core fact is supported. EncyKorea says 장용영 was abolished in 1802 (Sunjo 2) after Jeongjo died. 우리역사넷 gives the same year. It says Sim Hwanji raised the abolition and that Queen Dowager Jeongsun ordered it. The claim's description of the 1801 step is wrong, though. The source says the 1801 emancipation of public slaves left a fiscal gap that 장용영 was made to cover. It does not describe a \"재정 삭감\" of 장용영. The claim therefore garbles this attributed detail, so the verdict is partly supported.",
+  "usage": {
+    "input": 11531,
+    "output": 540
+  }
+}

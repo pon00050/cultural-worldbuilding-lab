@@ -1,0 +1,29 @@
+{
+  "item": "v037",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 12538,
+    "candidatesTokenCount": 315,
+    "totalTokenCount": 15518,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 12538
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 315
+      }
+    ],
+    "thoughtsTokenCount": 2665,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.08231,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "제시된 9건의 실록 사망 기사 원문을 모두 확인한 결과, 효종(1659년, 효종 10년 5월 4일 '上昇遐于大造殿')을 시작으로 현종(1674년, '昇遐于昌德宮齋廬'), 숙종(1720년, '上昇遐'), 경종(1724년, '上昇遐于環翠亭'), 영조(1776년, '上昇遐于慶熙宮集慶堂'), 정조(1800년, '上, 昇遐于昌慶宮之迎春軒'), 순조(1834년, '上昇遐于慶熙宮之會祥殿'), 헌종(1849년, '上昇遐于昌德宮之重熙堂'), 철종(1863년, 철종 14년 12월 8일 '上, 昇遐于昌德宮之大造殿')에 이르기까지 해당 기간의 연속된 아홉 국왕의 사망 기사가 모두 '昇遐'로 기록되어 있다. 연도 표기 역시 각 기사의 날짜 헤더(1659년, 1863년)와 일치하므로 주장은 전거에 의해 완전히 뒷받침된다."
+}

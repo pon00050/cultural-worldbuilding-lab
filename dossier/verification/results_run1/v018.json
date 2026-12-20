@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "The general claim that the acclamation addressed to the king was 千歲 does not follow from the sources. In the first source, Jeongjo himself calls 千歲 and 千千歲 to his mother Hyegyeonggung, so the king is the caller, not the recipient. In the second source, the elders call 千歲 after being granted food, and the text never says the call is addressed to the king. The 山呼 at the toasts to the king appears in the Korean translation as 만세; the original has only 山呼 there, with no stated words."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The wording '18세기에도' implies the 千歲 usage continued from earlier practice, but the sources contain nothing before 1795."
+    }
+  ],
+  "reasoning": "Both narrative facts hold. The 乙未 entry (the 13th of the intercalary 2nd month, 1795) at 奉壽堂 shows the king, directed by the 女執事, raising his hands to his forehead and calling 千歲, 千歲, 千千歲 toward Hyegyeonggung. The next-day 洛南軒 養老宴 entry says '賜饌, 群老皆起舞, 呼千歲', and the 昨日 reference confirms it was the following day. The Korean translation renders the elders' call as 만세, but the Chinese original says 千歲, so the claim follows the original correctly. The weak point is the framing sentence, which says the acclamation owed to a king was 千歲. The sources show 千歲 being given to the queen mother and called by the elders without a stated addressee. They do not show it being used for the king, nor a continuity with earlier times.",
+  "usage": {
+    "input": 20051,
+    "output": 1264
+  }
+}

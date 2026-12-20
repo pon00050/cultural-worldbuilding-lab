@@ -1,0 +1,34 @@
+{
+  "schema_version": "2.0.0",
+  "source_id": "src-sillokwiki-jipae",
+  "title": "지패(紙牌)",
+  "source_type": "secondary",
+  "language": [
+    "ko"
+  ],
+  "url": "https://dh.aks.ac.kr/sillokwiki/index.php/%EC%A7%80%ED%8C%A8(%E7%B4%99%E7%89%8C)",
+  "archived_url": null,
+  "author": "윤인숙",
+  "date": "2017-12-10 (last edit)",
+  "publisher_or_holder": "한국학중앙연구원, 조선왕조실록사전",
+  "source_db": "sillokwiki",
+  "derived_from": [
+    "src-sillok-wonmun"
+  ],
+  "rights": [
+    {
+      "content_layer": "secondary_text",
+      "rights_basis": "unknown",
+      "kogl_type": null,
+      "republish_mode": "excerpt",
+      "attribution_text": null,
+      "rights_evidence": "Q",
+      "note": "No licence shown on the page (seen through a model-summary fetch)."
+    }
+  ],
+  "registry_provenance": {
+    "run_id": "20261204-schema_v2-port",
+    "created_at": "2026-12-04T23:00:00+09:00",
+    "ported_from": "research/data_model/example_record_hopae_2026-12-04.json"
+  }
+}

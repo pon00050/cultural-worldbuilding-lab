@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Citation 1 (wra_10005004_001) records the death as '孝宗宣文章武神聖顯仁大王 昇遐于 昌德宮 大造殿'. Citation 2 (wrb_10005004_001) records the same event on the same day (初四日甲子) as '孝宗大王 薨于 昌德宮 之 大造殿'. So the two versions use 昇遐 and 薨 for the same death, as the claim says. The date 1659 matches, since the Korean translation of citation 2 gives 효종 10년 5월 4일. The excerpts do not name the two works. The wra/wrb prefixes and the volume numbers (36책 versus 37책) fit 『현종실록』 and 『현종개수실록』 respectively. That attribution relies on the standard ID convention rather than anything in the text, but nothing contradicts it.",
+  "usage": {
+    "input": 3921,
+    "output": 836
+  }
+}

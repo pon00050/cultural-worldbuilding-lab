@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source (신편 한국사, 박광용) says that when 장용영 expanded, it mainly moved finances and soldiers from other camps (훈련도감, 금위영, 어영청, 총융청, 수어청), which \"means the actual scale of the other 5군영 was reduced.\" About 2,200 men came from 훈련도감, and 수어청 lost its character as a camp. It also describes 장용영 as a 친위군영 for strengthening monarchical power, and says a gradual reduction of the 5군영 ran in parallel with its growth, aiming covertly at unifying military authority. The claim is phrased as an evaluation (\"평가가 있다\"), which matches the author's scholarly interpretation, so the claim follows directly from the source.",
+  "usage": {
+    "input": 7415,
+    "output": 272
+  }
+}

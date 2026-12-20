@@ -1,0 +1,29 @@
+{
+  "item": "v044",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 4722,
+    "candidatesTokenCount": 162,
+    "totalTokenCount": 5887,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4722
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 162
+      }
+    ],
+    "thoughtsTokenCount": 1003,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.03164,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The cited encyclopedia entry on 장용영 explicitly states that in 1793 장용영 was divided into 내영 (centered in 도성, i.e., 한양) and 외영 (centered in 수원 화성), and that the scale of 내영 was expanded from the previous 마보군 3초 to 5사 25초 ('그 규모는 종래의 마보군(馬步軍) 3초(哨)에서 5사(司) 25초로 확대되어'). All elements of the claim and its qualifiers ('1793', '한양') are supported by the source."
+}

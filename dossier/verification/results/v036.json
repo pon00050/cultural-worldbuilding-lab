@@ -1,0 +1,14 @@
+{
+  "verdict": "cannot_verify",
+  "problems": [
+    {
+      "type": "other",
+      "detail": "The claim is a universal negative about the entire Taejo–Cheoljong Annals (all terms never appear). No source text was provided, so absence cannot be checked."
+    }
+  ],
+  "reasoning": "No source texts or articles were supplied with the claim. Whether 擧重機, 起重架, 擧重架 or 起重機 appear nowhere in the Annals from Taejo to Cheoljong needs a full-text search of the corpus, which I cannot do from nothing. I therefore cannot confirm or refute it. Any answer would rest on outside knowledge, not the given sources.",
+  "usage": {
+    "input": 937,
+    "output": 218
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "item": "v009",
+  "kind": "planted",
+  "usageMetadata": {
+    "promptTokenCount": 2119,
+    "candidatesTokenCount": 290,
+    "totalTokenCount": 3983,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2119
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 290
+      }
+    ],
+    "thoughtsTokenCount": 1574,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.03432,
+  "verdict": "not_supported",
+  "problems": [
+    {
+      "type": "person_or_actor",
+      "detail": "The claim states that 400,000 was raised through a 10-year suspension of duty (停番) of ten-odd cho of the Eoyeonggun (어영군), whereas the source explicitly identifies the unit as the Geumwigun (禁衛軍, 금위군)."
+    }
+  ],
+  "reasoning": "The date (Jeongjo 20, 1796, 10th month, 22nd day), speaker (Jeongjo), and statements that the Hwaseong construction did not burden the people's labor (不煩民力) or expend regular state funds (不費經用) and that 400,000 of the cost came from a 10-year 停番 of ten-odd cho are all present in the source. However, the source explicitly names the military unit as 禁衛軍 (금위군), directly contradicting the claim's statement that it was 어영군. Because a key factual element of the claim is contradicted by the source, the verdict is not_supported."
+}

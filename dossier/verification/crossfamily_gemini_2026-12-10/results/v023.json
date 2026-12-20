@@ -1,0 +1,42 @@
+{
+  "item": "v023",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 16162,
+    "candidatesTokenCount": 486,
+    "totalTokenCount": 19086,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 16162
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 486
+      }
+    ],
+    "thoughtsTokenCount": 2438,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.09235,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "number",
+      "detail": "The claim states that there are 21 articles containing 呼萬歲 in the Sillok, broken down into 6 emperor/Ming-Qing ritual and event articles, 4 Chinese precedent/anecdote citations, 9 가요/시부 offered to kings, and 2 반정 enthronement day articles. Only 2 articles (both 가요 offered to Joseon kings) are cited, leaving the total count of 21 and the numerical breakdown (6, 4, 9, 2) completely unverified."
+    },
+    {
+      "type": "scope_overreach",
+      "detail": "The claim generalizes across the entire Veritable Records (qualified as 1392/1863) and four distinct usage categories, whereas the two cited sources only cover two specific occasions in 1460 (Sejo 6) and 1476 (Seongjong 7), both falling solely within the category of literary 가요 presented to the king."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim asserts that the rule restricting 萬歲 to emperors generally holds for formal ritual 산호 (의례의 산호), but neither cited text discusses ritual regulations, imperial exclusivity, or actual court 산호 ceremonies."
+    }
+  ],
+  "reasoning": "The two cited Sillok articles (Sejo 6/11/4 in 1460 and Seongjong 7/1/10 in 1476) accurately match their quoted spans (無小無大, 士女雲靄, 爭呼萬歲 and 山呼萬歲獻瑤觴) and support the narrow point that 萬歲 (呼萬歲/山呼萬歲) appeared in literary 가요 presented to Joseon kings. However, the bulk of the claim—the corpus-wide count of 21 Sillok articles across 1392–1863, the four-category breakdown of 6, 4, 9, and 2 cases, and the conclusion that the '萬歲 only for emperors' rule generally holds in formal ritual 산호—goes far beyond the two provided sources and cannot be verified from them."
+}

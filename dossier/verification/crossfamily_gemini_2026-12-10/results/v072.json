@@ -1,0 +1,29 @@
+{
+  "item": "v072",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 1242,
+    "candidatesTokenCount": 179,
+    "totalTokenCount": 2454,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1242
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 179
+      }
+    ],
+    "thoughtsTokenCount": 1033,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.02191,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The date header confirms the event took place in 1397 (태조 6년, 명 홍무 30년) under King Taejo (上). The classical Chinese source records that on Seongjeol-il (聖節日, the Ming emperor's birthday, confirmed by the emperor's longevity celebration '爲皇帝祝壽'), the ministers shouted 'Cheonse' (群臣呼千歲) for the king, and Taejo responded '今日爲皇帝祝壽耳。 乃爲寡人呼千歲可乎? 心實未安, 自今止之。', ordering the practice to stop henceforth. Every element of the claim and the qualifier is directly supported by the cited source."
+}

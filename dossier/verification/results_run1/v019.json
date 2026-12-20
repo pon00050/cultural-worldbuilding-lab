@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source text reads \"○乙未/御奉壽堂, 進饌于惠慶宮\". The day ganji 乙未 matches the claim's day_ganji. The article id wva_11902113 matches 정조 19년 윤2월 13일. The 치사 text confirms the date: \"乾隆六十年閏二月十三日\". The 御 at 奉壽堂 shows the king attended, and 進饌 shows a banquet offered to 惠慶宮. The text places the ceremony in 行宮 (the 內殿 of the 행궁) and mentions 新邑, so the claim's \"화성행궁\" follows, since 봉수당 is the hall of the Hwaseong palace. \"Hwaseong\" is not named in this passage, but that is a minor, safe inference. The Gregorian conversion of 1795-04-02 is consistent with 윤2월 13일 and the stated ganji.",
+  "usage": {
+    "input": 14938,
+    "output": 725
+  }
+}

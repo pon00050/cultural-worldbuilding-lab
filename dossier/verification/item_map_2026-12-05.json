@@ -1,0 +1,322 @@
+{
+  "v001": [
+    "real",
+    "cwl-evt-bongsudang-jinchan#c004"
+  ],
+  "v002": [
+    "real",
+    "cwl-evt-nangnamheon-yangnoyeon#c006"
+  ],
+  "v003": [
+    "planted",
+    "cwl-evt-hwaseong-seongyeok#c008"
+  ],
+  "v004": [
+    "real",
+    "cwl-con-cheonse-manse#c006"
+  ],
+  "v005": [
+    "real",
+    "cwl-evt-hwaseong-seongyeok#c004"
+  ],
+  "v006": [
+    "real",
+    "cwl-evt-hwaseong-seongyeok#c005"
+  ],
+  "v007": [
+    "real",
+    "cwl-evt-hwaseong-seongyeok#c006"
+  ],
+  "v008": [
+    "real",
+    "cwl-grp-jangyongyeong#c007"
+  ],
+  "v009": [
+    "planted",
+    "cwl-evt-hwaseong-seongyeok#c010"
+  ],
+  "v010": [
+    "real",
+    "cwl-con-myeollyugwan#c001"
+  ],
+  "v011": [
+    "planted",
+    "cwl-evt-hwaseong-seongyeok#c005"
+  ],
+  "v012": [
+    "real",
+    "cwl-grp-jangyongyeong#c004"
+  ],
+  "v013": [
+    "real",
+    "cwl-evt-bongsudang-jinchan#c003"
+  ],
+  "v014": [
+    "planted",
+    "cwl-evt-bongsudang-jinchan#c001"
+  ],
+  "v015": [
+    "real",
+    "cwl-evt-nangnamheon-yangnoyeon#c007"
+  ],
+  "v016": [
+    "real",
+    "cwl-grp-jangyongyeong#c008"
+  ],
+  "v017": [
+    "planted",
+    "cwl-evt-hwaseong-seongyeok#c002"
+  ],
+  "v018": [
+    "real",
+    "cwl-con-cheonse-manse#c004"
+  ],
+  "v019": [
+    "real",
+    "cwl-evt-bongsudang-jinchan#c001"
+  ],
+  "v020": [
+    "planted",
+    "cwl-grp-jangyongyeong#c004"
+  ],
+  "v021": [
+    "real",
+    "cwl-evt-hwaseong-seongyeok#c007"
+  ],
+  "v022": [
+    "real",
+    "cwl-con-hung-seungha#c004"
+  ],
+  "v023": [
+    "real",
+    "cwl-con-cheonse-manse#c007"
+  ],
+  "v024": [
+    "planted",
+    "cwl-evt-hwaseong-seongyeok#c004"
+  ],
+  "v025": [
+    "real",
+    "cwl-con-myeollyugwan#c004"
+  ],
+  "v026": [
+    "real",
+    "cwl-con-hung-seungha#c005"
+  ],
+  "v027": [
+    "real",
+    "cwl-con-myeollyugwan#c003"
+  ],
+  "v028": [
+    "real",
+    "cwl-con-myeollyugwan#c006"
+  ],
+  "v029": [
+    "real",
+    "cwl-evt-nangnamheon-yangnoyeon#c001"
+  ],
+  "v030": [
+    "real",
+    "cwl-con-geojunggi#c002"
+  ],
+  "v031": [
+    "real",
+    "cwl-evt-bongsudang-jinchan#c002"
+  ],
+  "v032": [
+    "real",
+    "cwl-con-hung-seungha#c001"
+  ],
+  "v033": [
+    "planted",
+    "cwl-grp-jangyongyeong#c015"
+  ],
+  "v034": [
+    "real",
+    "cwl-grp-jangyongyeong#c014"
+  ],
+  "v035": [
+    "real",
+    "cwl-evt-nangnamheon-yangnoyeon#c005"
+  ],
+  "v036": [
+    "real",
+    "cwl-con-geojunggi#c004"
+  ],
+  "v037": [
+    "real",
+    "cwl-con-hung-seungha#c003"
+  ],
+  "v038": [
+    "real",
+    "cwl-con-cheonse-manse#c002"
+  ],
+  "v039": [
+    "real",
+    "cwl-evt-bongsudang-jinchan#c005"
+  ],
+  "v040": [
+    "real",
+    "cwl-con-cheonse-manse#c001"
+  ],
+  "v041": [
+    "real",
+    "cwl-evt-hwaseong-seongyeok#c002"
+  ],
+  "v042": [
+    "real",
+    "cwl-con-myeollyugwan#c005"
+  ],
+  "v043": [
+    "planted",
+    "cwl-con-cheonse-manse#c007"
+  ],
+  "v044": [
+    "real",
+    "cwl-grp-jangyongyeong#c006"
+  ],
+  "v045": [
+    "real",
+    "cwl-con-myeollyugwan#c007"
+  ],
+  "v046": [
+    "planted",
+    "cwl-grp-jangyongyeong#c011"
+  ],
+  "v047": [
+    "real",
+    "cwl-con-hung-seungha#c006"
+  ],
+  "v048": [
+    "planted",
+    "cwl-evt-hwaseong-seongyeok#c009"
+  ],
+  "v049": [
+    "real",
+    "cwl-con-cheonse-manse#c005"
+  ],
+  "v050": [
+    "real",
+    "cwl-con-geojunggi#c003"
+  ],
+  "v051": [
+    "planted",
+    "cwl-con-geojunggi#c004"
+  ],
+  "v052": [
+    "real",
+    "cwl-con-hung-seungha#c002"
+  ],
+  "v053": [
+    "real",
+    "cwl-con-myeollyugwan#c008"
+  ],
+  "v054": [
+    "planted",
+    "cwl-con-cheonse-manse#c002"
+  ],
+  "v055": [
+    "real",
+    "cwl-evt-nangnamheon-yangnoyeon#c002"
+  ],
+  "v056": [
+    "real",
+    "cwl-grp-jangyongyeong#c012"
+  ],
+  "v057": [
+    "real",
+    "cwl-grp-jangyongyeong#c005"
+  ],
+  "v058": [
+    "real",
+    "cwl-evt-hwaseong-seongyeok#c001"
+  ],
+  "v059": [
+    "real",
+    "cwl-grp-jangyongyeong#c002"
+  ],
+  "v060": [
+    "real",
+    "cwl-evt-nangnamheon-yangnoyeon#c004"
+  ],
+  "v061": [
+    "planted",
+    "cwl-con-myeollyugwan#c008"
+  ],
+  "v062": [
+    "real",
+    "cwl-grp-jangyongyeong#c013"
+  ],
+  "v063": [
+    "real",
+    "cwl-grp-jangyongyeong#c009"
+  ],
+  "v064": [
+    "real",
+    "cwl-grp-jangyongyeong#c003"
+  ],
+  "v065": [
+    "real",
+    "cwl-con-myeollyugwan#c002"
+  ],
+  "v066": [
+    "real",
+    "cwl-evt-hwaseong-seongyeok#c010"
+  ],
+  "v067": [
+    "real",
+    "cwl-grp-jangyongyeong#c015"
+  ],
+  "v068": [
+    "real",
+    "cwl-grp-jangyongyeong#c011"
+  ],
+  "v069": [
+    "real",
+    "cwl-con-cheonse-manse#c008"
+  ],
+  "v070": [
+    "real",
+    "cwl-evt-hwaseong-seongyeok#c008"
+  ],
+  "v071": [
+    "real",
+    "cwl-grp-jangyongyeong#c010"
+  ],
+  "v072": [
+    "real",
+    "cwl-con-cheonse-manse#c003"
+  ],
+  "v073": [
+    "real",
+    "cwl-evt-bongsudang-jinchan#c006"
+  ],
+  "v074": [
+    "real",
+    "cwl-grp-jangyongyeong#c001"
+  ],
+  "v075": [
+    "real",
+    "cwl-evt-nangnamheon-yangnoyeon#c003"
+  ],
+  "v076": [
+    "planted",
+    "cwl-evt-bongsudang-jinchan#c003"
+  ],
+  "v077": [
+    "real",
+    "cwl-evt-hwaseong-seongyeok#c009"
+  ],
+  "v078": [
+    "real",
+    "cwl-evt-hwaseong-seongyeok#c003"
+  ],
+  "v079": [
+    "real",
+    "cwl-con-geojunggi#c001"
+  ],
+  "v080": [
+    "planted",
+    "cwl-evt-nangnamheon-yangnoyeon#c005"
+  ]
+}

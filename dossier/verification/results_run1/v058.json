@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "The definition (정조가 수원에 성곽 도시 화성을 쌓은 공사) and the start year 1794 in the qualifier are not stated in the cited passage. It only refers to 華城 城役 as completed in three years. Suwon, the walled-city character and 1794 come from outside knowledge."
+    },
+    {
+      "type": "date",
+      "detail": "The passage text carries no date. The 10월 22일 (1796) date can only be inferred from the article ID (wva_12010022, read as 정조 20년 10월 22일) and the volume position, not from the text itself."
+    }
+  ],
+  "reasoning": "The quoted span 華城 城役, 三年告成 appears in the original. The speaker is 上 (the king, 정조), speaking to 이시수, and he says the Hwaseong wall construction was finished in three years. The article ID points to 정조 20년 10월 22일, which matches 1796, so the quoted-statement part holds. The opening definition, with Suwon, a walled city, and Jeongjo as builder, goes beyond what this source says. The 1794 start year in the qualifier is also absent. Those parts are unsupported by this citation, so support is partial.",
+  "usage": {
+    "input": 2699,
+    "output": 1789
+  }
+}

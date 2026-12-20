@@ -1,0 +1,18 @@
+{
+  "verdict": "cannot_verify",
+  "problems": [
+    {
+      "type": "other",
+      "detail": "The source text is only a corrupted PDF binary dump (xref tables and garbled streams) with no readable content. The quoted span (831,705 + 41,812 = 873,517 냥) cannot be found in it."
+    },
+    {
+      "type": "other",
+      "detail": "Nothing in the source can be checked for the claim's other figures: actual expenditure of about 804,963 냥, 부편3 cost of about 55,734 냥, the total of about 860,679 냥, or the statement that '87만 냥' is a budget and not spending."
+    }
+  ],
+  "reasoning": "The cited source is unreadable PDF structure and binary noise, so none of the claim's figures can be checked against it. The quoted span is arithmetically consistent (831,705 + 41,812 = 873,517), but the source text does not contain it. The expenditure figures (804,963 + 55,734 = 860,697, not 860,679) are not in the source either. That sum also appears to be a digit transposition: 804,963 + 55,734 = 860,697, whereas the claim states 860,679. The needed source text is missing, so the claim cannot be verified from what was provided.",
+  "usage": {
+    "input": 6779,
+    "output": 390
+  }
+}

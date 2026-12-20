@@ -1,0 +1,26 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "number",
+      "detail": "The claim gives counts (21 articles; 6/4/9/2 split) and says all 21 were read and classified. The two cited sources are only two articles, both of the 'songs/poems offered to the king' type, so the counts and the other categories (imperial ritual, Chinese precedents, accession days) cannot be checked."
+    },
+    {
+      "type": "scope_overreach",
+      "detail": "The claim that the rule 'only the emperor gets 萬歲' holds 'always, without exception' in ritual is a universal statement. Nothing in the sources addresses ritual contexts, so it is not supported. Citation 2 even shows 萬歲/山呼 during a royal procession and a ritual return from the Jongmyo, though in a song offered afterward."
+    },
+    {
+      "type": "other",
+      "detail": "The claim says '산호' as one of the ritual categories, but the term is used in the sources only in poetic lines (山呼萬歲 in a poem). The text also contains a garbled phrase, '의례의 산호'."
+    },
+    {
+      "type": "other",
+      "detail": "The literary-expression half is supported: in Citation 1 (Sejo, 1460) the 歌謠 says 士女…爭呼萬歲 and 萬歲千秋 for the king, and Citation 2 has 共呼嵩/山呼萬歲 in a song offered to the king. Both are songs/poems presented to the king, which fits the claimed '왕에게 바친 가요·시부' category."
+    }
+  ],
+  "reasoning": "The two sources show that 萬歲 was used for the Joseon king in presented songs (Sejo's 1460 return from the western tour; Seongjong's? Jongmyo enshrinement of Hoegan), so the literary-use part holds. The numerical breakdown of 21 articles and the claim that the ritual rule has no exceptions cannot be derived from these two articles, so the claim goes beyond the sources.",
+  "usage": {
+    "input": 23938,
+    "output": 639
+  }
+}

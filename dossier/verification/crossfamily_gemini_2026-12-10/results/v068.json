@@ -1,0 +1,29 @@
+{
+  "item": "v068",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 9158,
+    "candidatesTokenCount": 247,
+    "totalTokenCount": 10336,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 9158
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 247
+      }
+    ],
+    "thoughtsTokenCount": 931,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.04514,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "정조실록 17년(1793) 1월 12일 '장용청 설치 연혁' 기사의 원문('先是壬寅, 命抄擇武藝出身及武藝別監之間經將校者三十人, 分番入直於明政殿南廊, 乙巳, 號壯勇衛, 仍增二十人, 此壯勇營設施之權輿也')에 임인년(1782) 무예출신과 장교를 지낸 무예별감 등 30명을 뽑아 명정전 남랑에 분번 입직하게 한 사실과, 을사년(1785) 장용위라 칭하고 20명을 늘려 장용영 설치의 시초가 되었다는 내용이 모두 정확히 확인된다. 연도 환산(壬寅=1782, 乙巳=1785) 및 기사 출처도 일치한다."
+}

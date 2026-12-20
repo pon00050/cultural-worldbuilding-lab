@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source is dated 정조 20년 10월 22일 (1796), and 上 refers to 정조. He says 華城 城役, 三年告成, i.e. the Hwaseong wall construction was completed in three years, which matches the claim. The definition, that it was Jeongjo's construction of the walled city Hwaseong at Suwon, is general background that the source does not contradict. The qualifier 1794/1796 is consistent with the construction period and the date of the statement. The source does not state the Suwon location or the start year, but these are not the core of the quoted statement.",
+  "usage": {
+    "input": 2977,
+    "output": 206
+  }
+}

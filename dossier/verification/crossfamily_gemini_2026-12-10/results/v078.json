@@ -1,0 +1,38 @@
+{
+  "item": "v078",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 7173,
+    "candidatesTokenCount": 478,
+    "totalTokenCount": 10790,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7173
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 478
+      }
+    ],
+    "thoughtsTokenCount": 3139,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.07577,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The claim presents Jeongjo as naming the fortress '華城' on 1794-01-15 after climbing Paldalsan, whereas in his speech on Paldalsan he is explaining the name and explicitly notes that he had already discussed the meaning of '華城' and '柳川' with the Chief of the Privy Council the previous day ('昨以華城、柳川之義, 已有諭及於領府事者'), indicating the name was already established before 1794-01-15."
+    },
+    {
+      "type": "mistranslation",
+      "detail": "The claim summarizes the rationale for the name as '(花와 華가 통한다는 뜻)', misconstruing '花與華通' as the meaning of the name and omitting the actual primary meaning stated immediately before it: '取華人祝聖之意' (taking the meaning of the man of Hua wishing blessings upon the sage), with '花與華通' added to explain the link to '花山' (the royal tomb site)."
+    }
+  ],
+  "reasoning": "The date (Jeongjo year 18, 1st lunar month, 15th day, 癸卯 / 1794), actor (Jeongjo), place (Paldalsan), and action of climbing Paldalsan to survey the fortress site ('仍登八達山, 周覽築城基址') are directly supported by the sillok entry. However, the claim misrepresents the naming of '華城' in two respects: first, Jeongjo's own remark '昨以華城、柳川之義, 已有諭及於領府事者' shows he was explaining an already-chosen name rather than newly naming the fortress on 1794-01-15; second, the parenthetical '(花와 華가 통한다는 뜻)' omits the stated etymological meaning ('取華人祝聖之意') and treats the orthographic/phonetic note connecting '華城' to '花山' ('花與華通') as the meaning of the name itself."
+}

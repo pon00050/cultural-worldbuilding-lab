@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source reads 隨駕老人領議政洪樂性等十五人、士庶老人三百七十四人以次入庭, which matches the claim. 隨駕老人 means the elders who accompanied the king, led by 영의정 홍낙성 and numbering 15, and 士庶老人 numbered 374. The total of 389 is a correct sum. The date header 정조 19년 윤2월 14일 matches the claim's date, and the 1795-04-03 conversion is consistent. The claim says they 참석 (attended), and the source says they entered the courtyard in order at the 양로연, so that follows directly.",
+  "usage": {
+    "input": 6844,
+    "output": 225
+  }
+}

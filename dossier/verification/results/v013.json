@@ -1,0 +1,22 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim says Jeongjo himself performed the 山呼 ('정조가 직접 산호를 하여'). In the source, the female attendant (女執事) calls out '唱山呼' and the king only responds with 千歲 and 千千歲 while raising his hands to his forehead. The shouting of 千歲 is the king's own act, but '산호를 하다' is not stated as such."
+    },
+    {
+      "type": "misquote",
+      "detail": "The claim says the king shouted '千歲, 千歲, 千千歲'. The source has three calls: 千歲, 千歲, 千千歲 (the third at 再山呼). This matches the claim and is not a real problem."
+    },
+    {
+      "type": "scope_overreach",
+      "detail": "The claim says 명부 and 여관 이하 joined voices 'at the places where they stood', which matches 皆於立位齊聲應之. However, the source says they responded each time 千歲 was called (凡呼千歲). It does not say they shouted in unison with the king. This is a minor nuance."
+    }
+  ],
+  "reasoning": "Both citations state the core facts: during the 進饌 banquet at 봉수당 (정조 19년 윤2월 13일), the king raised his joined hands to his forehead and said 千歲, 千歲, 千千歲. The 命婦 and 女官 以下 answered in unison from where they stood. The claim's participants, the 千歲 wording, and the standing-position detail all agree with the source. The one point beyond the source is the phrasing that the king 'did 山呼 himself'. In the source, the 女執事 gives the cue '唱山呼', and the king only answers with the 千歲 shouts. Calling this the king performing 山呼 is a modest overstatement, though the king did shout the 千歲 himself. The claim is mostly supported.",
+  "usage": {
+    "input": 29258,
+    "output": 616
+  }
+}

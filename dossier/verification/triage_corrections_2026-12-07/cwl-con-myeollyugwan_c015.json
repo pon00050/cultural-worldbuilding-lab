@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-con-myeollyugwan#c015",
+  "statement": "실록위키는 현재 면류관 유물은 남아 있지 않으나 순종의 황제용 면복을 입은 사진에서 12류면을 확인할 수 있다고 쓴다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The cited source is a 실록위키 page, so there is no classical Chinese text to check against. The page states: \"현재 면류관 유물은 남아 있지 않으나, 순종의 황제용 면복을 입은 사진에서 12류면을 사용하고 있는 모습을 확인할 수 있으며\". The claim paraphrases this sentence accurately: no 면류관 artifact survives, and the 12류면 can be seen in the photograph of 순종 wearing the imperial 면복. It also correctly attributes the statement to 실록위키.",
+  "usage": {
+    "input": 5703,
+    "output": 208
+  },
+  "served_by": "claude-opus-5-5"
+}

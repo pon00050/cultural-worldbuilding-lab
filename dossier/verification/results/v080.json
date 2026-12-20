@@ -1,0 +1,14 @@
+{
+  "verdict": "not_supported",
+  "problems": [
+    {
+      "type": "person_or_actor",
+      "detail": "The claim says the grace is attributed to 정순왕후, but 慈宮 here is 혜경궁 (the king's mother). The source ties 慈宮 to her 周甲 (회갑) in 1795 and to the king's visit to the tomb (奉省珠丘). 정순왕후 was the king's step-grandmother, not the one honored at this feast, and the source never mentions her."
+    }
+  ],
+  "reasoning": "The quoted sentence is accurate. In the 윤2월 14일 article, 정조 says 群老醉飽, 亦我慈宮之賜也, and also ascribes the elders' longevity to 慈宮's virtue. He says the elders' toasts should all be credited to 慈宮. The claim misidentifies who 慈宮 is. The surrounding 化日曲 says 慈宮荷天, 周甲載屆, which is the 회갑 of 혜경궁 in 1795, at the 화성 banquet. Naming 정순왕후 changes the key actor, so the claim is not supported.",
+  "usage": {
+    "input": 6791,
+    "output": 792
+  }
+}

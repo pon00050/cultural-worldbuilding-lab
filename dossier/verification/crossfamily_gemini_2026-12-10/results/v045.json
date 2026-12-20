@@ -1,0 +1,29 @@
+{
+  "item": "v045",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 3700,
+    "candidatesTokenCount": 149,
+    "totalTokenCount": 5411,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3700
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 149
+      }
+    ],
+    "thoughtsTokenCount": 1562,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.03676,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The cited Sillokwiki article on myeollyugwan explicitly states that 『국조오례서례』 mentions two purple cords (자색 끈[紫組]) tied under the chin, whereas 『태종실록』 and 『상방정례』 (among other records) do not show purple cords, contrasting this with the red cord (朱組/홍색 끈) used elsewhere. Every part of the claim accurately reflects the cited source, and the 1392/1897 qualifier corresponds to the Joseon period covered by those records prior to the Korean Empire."
+}

@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "number",
+      "detail": "The claim says 50 were added in 1785 (乙巳), but the source says 仍增二十人, an increase of 20. The glossed translation also says 20."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim says the 30 men were chosen as 무예출신 등 (무예출신 and others), but the source says they were 武藝出身 and 武藝別監 who had served as officers (經將校者). This is a minor simplification and not a real error."
+    }
+  ],
+  "reasoning": "The 1793 article (정조 17년 1월 12일) says that in 壬寅 (1782) 30 men were selected from 武藝出身 and 武藝別監 and posted in shifts at the south corridor of 明政殿. It then says that in 乙巳 (1785) the unit was named 壯勇衛 and 20 more were added, and that this was the origin of 壯勇營. The claim gets the dates, the 30 men, the place and the 'origin' framing right. It is wrong on the number added in 1785, giving 50 where the source says 20.",
+  "usage": {
+    "input": 13302,
+    "output": 366
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "misquote",
+      "detail": "The source has the king say '予當爲群老興' ('it is fitting that I rise for the elders'). It is the king's declaration of intent, not a promise to 'stand up for the elders' in the claim's sense. The Korean quotation '내가 노인들을 위해 일어서겠다' is a loose paraphrase."
+    },
+    {
+      "type": "other",
+      "detail": "The claim says the chair was placed 'in front of his seat' (자리 앞에). The source says the 座榻 (seat-platform/couch) was set 'in front of the 幄次' (the tent or temporary rest enclosure), not in front of his seat. 'Chair' (의자) is also not what 座榻 means; it is a platform or couch."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim has the king rise at the moment he speaks and places the seat. In the source, the king only speaks and orders the seat set up at that point. He actually rises later, after the 通禮 kneels and requests it, when he 'stood on the platform and then returned to his seat'. The claim also omits this sequence."
+    }
+  ],
+  "reasoning": "The source supports the core elements: the king said he ought to rise for the elders, a 座榻 was set up before the 幄次, and he later stood on the platform. The claim distorts the details. It turns 座榻 into a 'chair' and places it 'in front of his seat' rather than in front of the tent. It also compresses the order of events, since the standing happened after the 通禮's request and not when he first spoke. The core is supported, but these details are off, so the verdict is partly_supported.",
+  "usage": {
+    "input": 6555,
+    "output": 536
+  }
+}

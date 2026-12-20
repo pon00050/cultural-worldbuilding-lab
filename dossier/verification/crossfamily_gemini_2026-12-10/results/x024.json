@@ -1,0 +1,29 @@
+{
+  "item": "x024",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 17914,
+    "candidatesTokenCount": 261,
+    "totalTokenCount": 19740,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 17914
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 261
+      }
+    ],
+    "thoughtsTokenCount": 1565,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.08113,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "정조실록 42권 정조 19년 윤2월 13일(을미, 1795년) 첫 번째 기사는 봉수당에서 혜경궁을 위해 베푼 진찬(進饌)의 의절을 기록하고 있다. 원문에 '唱山呼, 上拱手加額曰千歲, 唱山呼, 曰千歲, 唱再山呼, 曰千千歲。 凡呼千歲, 命婦及女官以下, 皆於立位齊聲應之。'라고 명시되어 있어, 진찬 중 산호를 외치자 정조(上)가 두 손을 모아 이마에 대고 '千歲, 千歲, 千千歲'라 했으며 천세를 부를 때마다 명부와 여관 이하가 선 자리에서 일제히 소리 내어 호응했다는 주장의 모든 요소와 날짜 한정자(정조 19년 윤2월 13일 을미)가 원문에 의해 정확히 뒷받침된다."
+}

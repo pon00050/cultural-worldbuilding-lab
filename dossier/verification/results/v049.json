@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The article is dated 태조 1년 7월 17일 (1392), the day Taejo took the throne. It says that on this day (是日) the officials broke into the residence, and 百官羅拜, 擊皷呼萬歲, which means the officials bowed in rows, beat drums and shouted 'long live'. The claim's date, actors and actions all match. The source adds that Taejo was greatly frightened and then went to 壽昌宮 to take the throne. The claim leaves this out but does not contradict it. The '예외' label is a framing choice by the knowledge base and does not change any fact in the source.",
+  "usage": {
+    "input": 8757,
+    "output": 505
+  }
+}

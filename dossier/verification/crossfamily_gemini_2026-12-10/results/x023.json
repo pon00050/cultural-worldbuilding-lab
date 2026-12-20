@@ -1,0 +1,29 @@
+{
+  "item": "x023",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 3609,
+    "candidatesTokenCount": 98,
+    "totalTokenCount": 4087,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3609
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 98
+      }
+    ],
+    "thoughtsTokenCount": 380,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.018,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The cited Sillokwiki page (면류관) explicitly states: '현재 면류관 유물은 남아 있지 않으나, 순종의 황제용 면복을 입은 사진에서 12류면을 사용하고 있는 모습을 확인할 수 있으며'. Every part of the claim accurately reflects the source text."
+}

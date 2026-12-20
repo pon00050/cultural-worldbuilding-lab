@@ -1,0 +1,29 @@
+{
+  "item": "x005",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 3978,
+    "candidatesTokenCount": 207,
+    "totalTokenCount": 10811,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3978
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 207
+      }
+    ],
+    "thoughtsTokenCount": 6626,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.11443,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The date header confirms 고종 31년(1894) 2월 7일 (조선 개국 503년, prior to the proclamation of the Korean Empire). The source text records that Gojong (上) held an 외진연 (外進宴) at Gangnyeongjeon where the Crown Prince and officials offered cups to him, and explicitly states '王世子及在位者三叩頭山呼千歲, 再山呼千千歲' (the Crown Prince and those in attendance performed three kowtows and shouted 千歲, then shouted 千千歲 again). Every factual element, quote, and the characterization of this 1894 event as an example of calling 千歲 for Gojong before the proclamation of the Korean Empire directly follow from the cited article."
+}

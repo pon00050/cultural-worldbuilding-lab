@@ -1,0 +1,29 @@
+{
+  "item": "x028",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 10333,
+    "candidatesTokenCount": 284,
+    "totalTokenCount": 11827,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 10333
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 284
+      }
+    ],
+    "thoughtsTokenCount": 1210,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.05341,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "정조실록 39권, 정조 18년(1794년) 1월 15일 癸卯 1/2 기사(wva_11801015_001)의 원문에 '仍登八達山, 周覽築城基址'(팔달산에 올라 성 쌓을 터를 두루 살핌), '取華人祝聖之意, 名此城曰華城, 花與華通'(華人이 성인을 축원하는 뜻을 취해 이 성을 華城이라 이름하며 花와 華는 통함), '昨以華城、柳川之義, 已有諭及於領府事者'(어제 華城·柳川의 뜻으로 이미 領府事에게 일러 둔 바가 있음)라고 모두 명시되어 있다. 날짜(정조 18년 음력 1월 15일 계묘, 양력 1794-02-14), 행위자(정조), 장소(팔달산) 및 인용된 발언 내용이 모두 출처와 정확히 일치한다."
+}

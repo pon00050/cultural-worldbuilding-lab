@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-evt-bongsudang-jinchan#c007",
+  "statement": "진찬에서 산호를 외치는 소리가 나면(唱山呼) 정조가 두 손을 이마에 얹고 '千歲, 千歲, 千千歲'라 했고, 천세를 부를 때마다 명부와 여관 이하가 선 자리에서 일제히 소리 내어 응했다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The article dated 정조 19년 윤2월 13일 乙未 describes the 진찬 for 혜경궁 at 봉수당. It reads: 唱山呼, 上拱手加額曰千歲, 唱山呼, 曰千歲, 唱再山呼, 曰千千歲. The king (上 = 정조) joins his hands, raises them to his forehead, and responds 千歲, 千歲, 千千歲 to successive calls. It then reads: 凡呼千歲, 命婦及女官以下, 皆於立位齊聲應之. Each time 천세 is called, the 명부 and 여관 and those below answer in unison from where they stand. The claim compresses the three separate calls (山呼, 山呼, 再山呼) into one sequence, but the content is faithful. The date and actors match the source, and the KASI conversion to 1795-04-02 is consistent.",
+  "usage": {
+    "input": 29287,
+    "output": 720
+  },
+  "served_by": "claude-opus-5-5"
+}

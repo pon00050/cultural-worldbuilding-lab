@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-con-geojunggi#c007",
+  "statement": "백과사전은 거중기가 테렌츠(鄧玉函)의 『기기도설』과 왕징의 『제기도설』의 영향을 받아 만들어진 것으로 '생각된다'고 쓴다. 영향 관계는 추정으로 표시되어 있다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The Encyclopedia of Korean Culture entry on 거중기 says it was made under the influence of 테렌츠(鄧玉函)의 ≪기기도설≫ and 명나라 왕징(王徵)의 ≪제기도설≫, and frames this as '제작된 것으로 생각된다'. That matches the claim that the influence is stated only as a presumption. The entry also places the device in the 정조 period for the 수원성곽 construction, which fits the 1776–1800 qualifier. Every part of the claim is directly stated in the source.",
+  "usage": {
+    "input": 5425,
+    "output": 364
+  },
+  "served_by": "claude-opus-5-5"
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The cited EncyKorea entry states that 정리소 was the organ in charge of preparing for the procession (1795, 정조 19, 윤2월 9일 행차) and that it was set up in 1794 at the 장용영 조방 (\"정리소는 행차를 준비하는 주관 기관으로 1794년 장용영 조방(朝房)에 설치하였다\"). The claim's year, body, and location all match. 을묘원행 is the standard name for the 1795 (을묘) procession, so the identification is unambiguous. The claim says \"1794년 을묘원행을 준비하는\", which is slightly awkward phrasing, but it reads as the 1794 setting-up of the office, which the source states.",
+  "usage": {
+    "input": 7894,
+    "output": 260
+  }
+}

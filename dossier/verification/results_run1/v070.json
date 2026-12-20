@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source text reads '城役所費, 幾近八十萬', which the Korean translation renders as 'costs for building the fortress nearly 800,000'. The king (上) says this to Hwaseong magistrate Jo Sim-tae when the Hwaseong Seongyeok Uigwe is completed. The claim's 800,000 amount matches 八十萬 (80 man = 800,000). The claim that the unit is not written is accurate, since the sentence has no unit. 'Nearly' matches 幾近. The year 1796 is consistent with the article ID (wva_12011009, 정조 20, i.e. 1796, 10th month, 9th day). 'Same day' is plausible as the article's own date. The structured value of 800,000 is a reasonable reading of 'nearly 800,000', and the note that 냥 is inferred by context is acknowledged as an inference, not asserted as stated in the source.",
+  "usage": {
+    "input": 1329,
+    "output": 321
+  }
+}

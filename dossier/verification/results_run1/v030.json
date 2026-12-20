@@ -1,0 +1,14 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The claim's qualifier gives \"1794/1796\" (the years of the Suwon fortress construction), but the source says only \"정조 때\" (during Jeongjo's reign). It gives no year for the construction or for the use of the crane."
+    }
+  ],
+  "reasoning": "The claim's main statement matches the quoted span almost word for word. The geojunggi was used to build the Suwon fortress in Jeongjo's reign, Jeong Yagyong's 『기중도설』 explains it with illustrations, and it lifts objects with pulleys. The \"1794/1796\" qualifier does not come from the source, which names no years. The source also says the device was probably influenced by Western works, but the claim does not mention this, so that is not an error. The core content is supported, but the specific dates go beyond the source.",
+  "usage": {
+    "input": 5700,
+    "output": 286
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "scope_overreach",
+      "detail": "The claim says the form '上薨' applied from 세종 through 선조 (1450–1608), but no source concerns 선조, and 선조 is not among the listed kings. The 1608 end date comes from the claim's qualifier. In fact 선조's death occurred in 1608 but no citation covers it, so the stated range is not shown."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim generalizes that '재위 중 죽은 왕의 사망 기사는 上薨으로 적혔다'. Seven single-article examples show only the pattern for those seven kings. They do not show it was the standard form for every king who died in office in the period, and the sources do not say so."
+    },
+    {
+      "type": "other",
+      "detail": "Citation 3 (예종) has the header 'cited as 上薨于紫薇堂', which fits. Citation 5 (중종) and Citation 6 (인종) also use '上薨'. But the 성종 entry reads '上薨于大造殿' and the 인종 entry opens with '卯時, 上薨…', so all seven examples fit the pattern. The only gap is the 선조 range and the generalization."
+    }
+  ],
+  "reasoning": "All seven cited articles (세종 32.2.17, 문종 2.5.14, 예종 1.11.28, 성종 25.12.24, 중종 39.11.15, 인종 1.7.1, 명종 22.6.28) do record the king's death with '上薨' in the original text. That supports the seven named examples. However, the claim frames the practice as running from 세종 to 선조 and as a general rule, and no source covers 선조 or states a general convention. The claim therefore goes beyond what the sources show, so it is only partly supported.",
+  "usage": {
+    "input": 26617,
+    "output": 584
+  }
+}

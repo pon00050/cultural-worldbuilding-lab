@@ -1,0 +1,18 @@
+{
+  "verdict": "cannot_verify",
+  "problems": [
+    {
+      "type": "other",
+      "detail": "No source texts were provided with the claim, so the absence of 擧重機, 起重架, 擧重架 and 起重機 across the Annals (Taejo–Cheoljong) cannot be checked."
+    },
+    {
+      "type": "scope_overreach",
+      "detail": "The claim is a universal negative about the whole corpus (1392–1863). Even with a few passages, it could not be confirmed without a full-text search. The inference that the Annals cannot confirm the device's name or use also depends on the full corpus."
+    }
+  ],
+  "reasoning": "The task is to judge only from the supplied source texts, and none were given. A claim that a term never appears anywhere in the Annals can only be tested by searching the entire corpus. Nothing here lets me confirm or refute it, so I cannot verify it.",
+  "usage": {
+    "input": 833,
+    "output": 278
+  }
+}

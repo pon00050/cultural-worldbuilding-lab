@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-evt-hwaseong-seongyeok#c013",
+  "statement": "공사 시작일은 자료마다 다르다. 실록위키는 1794년 2월 28일 착공으로 쓰고, 한국민족문화대백과(화성성역의궤 항목)는 1794년 1월부터로 쓴다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Citation 1 (실록위키 화성 항목) states that 화성 was begun on 1794(정조 18) 2월 28일 and completed on 1796년 9월 10일. Citation 2 (한국민족문화대백과 화성성역의궤 항목) describes the construction as running from 정조 18년(1794) 1월 to 정조 20년(1796) 8월. The claim reports both dates as each source gives them, correctly identifies each source, and accurately notes that the two disagree. The claim does not say whether the dates are lunar or solar; it repeats the sources' wording, so this is not a problem.",
+  "usage": {
+    "input": 9235,
+    "output": 401
+  },
+  "served_by": "claude-opus-5-5"
+}

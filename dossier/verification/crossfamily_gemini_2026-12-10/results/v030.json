@@ -1,0 +1,34 @@
+{
+  "item": "v030",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 3986,
+    "candidatesTokenCount": 194,
+    "totalTokenCount": 6082,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3986
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 194
+      }
+    ],
+    "thoughtsTokenCount": 1902,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.0434,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The qualifier specifies the years '1794/1796', which do not appear in the cited source text; the source only states that the geojunggi was used during the reign of King Jeongjo ('조선시대 정조 때에')."
+    }
+  ],
+  "reasoning": "All statements in the claim text—that the geojunggi was used in building Suwon's fortress walls during Jeongjo's reign, is described with illustrations in Jeong Yakyong's Gijungdoseol (起重圖說), and uses pulleys to lift objects—are directly stated in the cited Encykorea entry. However, the qualifier date range '1794/1796' is not given in or directly derivable from the provided source text alone, making the claim only partly supported."
+}

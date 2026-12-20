@@ -1,0 +1,29 @@
+{
+  "item": "v067",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 4207,
+    "candidatesTokenCount": 169,
+    "totalTokenCount": 5273,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4207
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 169
+      }
+    ],
+    "thoughtsTokenCount": 897,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.02861,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The date header of Sunjo Sillok confirms the date as Sunjo 2 (1802), 1st lunar month, 20th day. The classical Chinese text opens with '命罷壯勇營' (ordered the abolition of Jangyongyeong) and records that Chief State Councillor Sim Hwan-ji (領議政 沈煥之) submitted the memorial (啓言) proposing the abolition of Jangyongyeong ('壯勇營持命撤罷'), which was approved by both the king ('依爲之') and the Grand Queen Dowager ('依大臣所奏擧行'). Every element of the claim and its qualifier is directly supported by the cited source."
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The article is dated 정조 20년 10월 22일, which is 1796, and 上 is 정조. In the source, 정조 says the 華城 城役 was completed in three years, 不煩民力, 不費經用, and that 40만 of it was the effect of 禁衛軍十餘哨之限十年停番. The claim matches this. Its wording '정규 경비를 쓰지 않았으며' renders 經用 acceptably. The source also says this was owing to the 내탕 savings, but the claim says nothing contrary to that, and the 40만 is correctly attributed to the 정번. The one nuance is '정번' for 停番 as a 10-year limited suspension, which is consistent with the source.",
+  "usage": {
+    "input": 3115,
+    "output": 254
+  }
+}

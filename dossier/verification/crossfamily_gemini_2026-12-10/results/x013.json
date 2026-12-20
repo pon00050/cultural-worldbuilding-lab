@@ -1,0 +1,29 @@
+{
+  "item": "x013",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 12576,
+    "candidatesTokenCount": 189,
+    "totalTokenCount": 14841,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 12576
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 189
+      }
+    ],
+    "thoughtsTokenCount": 2076,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.0717,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "All nine cited Sillok death-record articles—covering every consecutive king from Hyojong (1659) through Cheoljong (1863): Hyojong, Hyeonjong, Sukjong, Gyeongjong, Yeongjo, Jeongjo, Sunjo, Heonjong, and Cheoljong—explicitly use the classical Chinese term '昇遐' to record the king's death. The years 1659 and 1863 match the date headers of Hyojong 10/5/4 and Cheoljong 14/12/8 respectively, and the claim explicitly restricts its scope to one death-record article per king without making claims about other expressions or articles."
+}

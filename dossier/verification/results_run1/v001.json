@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The claim says the 하교 was issued on 윤2월 1일, but the source text gives no date for the issuance. The article ID (wva_11902101_002) hints at 1795 윤2월 1일, but the text itself does not state it."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim that the 진찬 was 'planned in advance as part of the 을묘원행 itinerary' is an inference. The source only mentions the plan to hold the 진찬 and 양로연 on and after the 9th, and never names 을묘원행 or the 1795 year."
+    }
+  ],
+  "reasoning": "The quoted span matches the 하교 closely. The source says that on the 9th the king would accompany 자궁 to 현륭원 for the visit, then go to the 화성 행궁 to hold the 진찬 for 자궁, followed by the 양로연. This fits the claim's description of the content. However, the passage has no date, so '윤2월 1일' is not stated in the source text. It could only be inferred from the article ID. The framing as part of the 을묘원행 is also not stated, although it is a reasonable reading of the planned excursion. The core content is supported, but the date and framing go beyond the text.",
+  "usage": {
+    "input": 1553,
+    "output": 416
+  }
+}

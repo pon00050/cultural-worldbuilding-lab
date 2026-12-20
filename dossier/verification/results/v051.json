@@ -1,0 +1,9 @@
+{
+  "verdict": "cannot_verify",
+  "problems": [],
+  "reasoning": "The claim is a universal negative about the entire Joseon Wangjo Sillok (Taejo through Gojong): that none of the terms 擧重機, 起重架, 擧重架, 起重機 ever appears, and that neither the name nor the use of the geojunggi can be confirmed from the Sillok. No source texts were supplied, so there is nothing to check this against. Verifying an absence across the whole corpus would require a full-text search of the Sillok, which cannot be done from the material provided. I therefore cannot confirm or refute the claim.",
+  "usage": {
+    "input": 937,
+    "output": 206
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source (Encyclopedia of Korean Culture, 면류관 entry) states verbatim: \"1897년 고종이 황제로 즉위하면서, 면류관도 천자의 면류관인 12류면으로 바뀌었다.\" It also notes that the Son of Heaven's crown has 12 strands (12류) and cites the 대한예전 description of a 12류 crown. The claim matches in date, actor, and content, with no overreach.",
+  "usage": {
+    "input": 5964,
+    "output": 174
+  }
+}

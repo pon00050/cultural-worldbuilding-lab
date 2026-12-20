@@ -1,0 +1,34 @@
+{
+  "item": "v029",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 4425,
+    "candidatesTokenCount": 372,
+    "totalTokenCount": 8525,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4425
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 372
+      }
+    ],
+    "thoughtsTokenCount": 3728,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.07477,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "주장의 '봉수당 진찬 다음 날이다'라는 부분은 인용된 사료(정조 19년 윤2월 14일 기사)만으로 뒷받침되지 않는다. 원문에는 화일곡(化日曲)의 '旣進寶饌'(이미 보찬을 올렸다)과 정조의 발언 '昨日雖皆簪花'(어제 모두 꽃을 꽂았으나)라는 간접적인 언급만 있을 뿐, '봉수당(奉壽堂)'이라는 장소명이나 전날(윤2월 13일) 행사가 진찬(進饌)이었다는 사실은 명시되어 있지 않다."
+    }
+  ],
+  "reasoning": "정조실록 42권 정조 19년(1795) 윤2월 14일(丙申) 2번째 기사에 '御洛南軒, 行養老宴' 및 '上詣洛南軒陞座'라 기록되어 있어, 1795년 윤2월 14일(양력 1795-04-03) 정조가 화성행궁(원문에는 '行宮') 낙남헌에서 양로연을 베풀었다는 핵심 내용은 사료로 확인된다. 그러나 두 번째 문장인 '봉수당 진찬 다음 날이다'는 이 기사에 '봉수당'이 전혀 언급되지 않고 전날의 행사가 진찬이었음도 직접 밝혀져 있지 않아 인용된 사료의 범위를 벗어나므로 'partly_supported'로 판정한다."
+}

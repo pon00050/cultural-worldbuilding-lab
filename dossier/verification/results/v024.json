@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The claim says 한국민족문화대백과 (화성성역의궤 entry) dates the start to 1794년 3월. The cited text says '정조 18년(1794) 1월부터 정조 20년(1796) 8월에 걸친 화성성곽의 축조', so the start month is 1월, not 3월."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "'실록에는 착공이나 개기(開基) 기사가 없다' is not stated in either source. The 실록위키 page only lists linked 실록 articles, and nothing in them says no 착공 or 개기 entry exists. A claim that something is absent from the whole 실록 cannot be drawn from these sources."
+    }
+  ],
+  "reasoning": "The 실록위키 part is accurate: it says the construction started on 1794년(정조 18) 2월 28일. The sources do differ on the start date, so the general point that the sources disagree holds. However, the encyclopedia gives 1월 as the start, not 3월, so the specific disagreement described in the claim is wrong. The final sentence, that the 실록 has no 착공 or 개기 entry, is an absence claim that neither source supports.",
+  "usage": {
+    "input": 10635,
+    "output": 742
+  }
+}

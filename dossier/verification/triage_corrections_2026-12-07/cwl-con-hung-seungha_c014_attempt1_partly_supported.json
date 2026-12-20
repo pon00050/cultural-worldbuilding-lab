@@ -1,0 +1,17 @@
+{
+  "ref": "cwl-con-hung-seungha#c014",
+  "statement": "고종(1919년 1월 21일)과 순종(1926년 4월 25일)의 죽음은 순종실록부록의 날짜 기사에서 '薨'으로 적혔고, 고종의 애책문에는 '昇遐'가 쓰였다. 한국민족문화대백과사전에 따르면 고종실록과 순종실록은 1927년 4월부터 1935년 3월까지 이왕직의 주관으로 편찬되었고, 일제강점기에 일본인의 간여 아래 이루어져 '사실이 왜곡되었을 위험이 있다'.",
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "scope_overreach",
+      "detail": "The encyclopedia's assessment that Japanese involvement during the colonial period means '사실이 왜곡되었을 위험이 있다' appears in the 순종실록 entry and refers to '이 실록' (순종실록). The claim attributes this quoted judgment to both 고종실록 and 순종실록. The source says the two were compiled together, but it does not make this evaluative statement about 고종실록."
+    }
+  ],
+  "reasoning": "Citation 1 (순종실록부록 10권, 순종 12년 1월 21일, 1919, solar date) reads '太王殿下薨于德壽宮之咸寧殿', so 고종's death on 1919-01-21 is recorded with 薨. Citation 2 (순종실록부록 17권, 순종 19년 4월 25일, 1926) reads '薨于昌德宮之大造殿', which records 순종's death on 1926-04-25 with 薨. Citation 3, 고종's 애책문 (순종 12년 3월 4일), reads '…大王, 昇遐于慶運宮之咸寧殿', so 昇遐 is used there. Citation 4 states that 순종실록 was compiled and published together with 고종실록 from 1927-04-01 to 1935-03-31 under 이왕직, which supports the compilation dates and body for both. Citation 5's warning about distortion risk from Japanese involvement is phrased about '이 실록' in the 순종실록 entry. Applying the quoted judgment to both 실록 goes slightly beyond the source, so the claim is partly supported.",
+  "usage": {
+    "input": 15543,
+    "output": 1315
+  },
+  "served_by": "claude-opus-5-5"
+}

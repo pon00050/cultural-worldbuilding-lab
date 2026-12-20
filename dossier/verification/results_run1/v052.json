@@ -1,0 +1,26 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "other",
+      "detail": "Citation 1 (Taejo, 1408) gives the text '太上王薨于別殿', but the Korean translation renders it '승하(昇遐)', not '훙(薨)'. The claim that it was written as 薨 is supported only by the original Chinese text, not by the translation."
+    },
+    {
+      "type": "date",
+      "detail": "The source texts give no regnal year or Gregorian date for any of the four deaths. The years 1408, 1422, 1468 and 1419 cannot be checked from the passages. Taejo's death on 5/24 is inferable only from the Yejo memorial, with no year. The article IDs (wca_10805, wda_10109, wda_10405, wga_11409) hint at Taejo 1408, Jeongjong Sejong 1 (1419), Sejong 4 (1422) and Sejo 14 (1468) but are not explicit statements."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim generalizes that 'the death of a retired king was also written as 薨' and presents this as a practice. Four instances are given, with no source statement of a rule. The 'also' contrast with other deaths is not shown in the sources."
+    },
+    {
+      "type": "person_or_actor",
+      "detail": "The sources do not name the kings. Citation 3 (Taejong) and Citation 4 (Sejo) only say 太上王, and 老上王 is not identified as Jeongjong. The Taejong identification rests on contextual hints such as 元敬王太后's funeral and 健元陵/齊陵. Sejo's identity is not shown in the source at all."
+    }
+  ],
+  "reasoning": "The original Chinese texts do show 太上王薨 in citations 1, 3 and 4, and 老上王薨 in citation 2, so the wording is supported. The claim's years and royal identities are not stated in the cited passages. Citation 1's Korean translation renders 薨 as 승하. The 'practice' framing is an inference. Because of these gaps, the claim is only partly supported.",
+  "usage": {
+    "input": 6390,
+    "output": 672
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim that 실록 does not call this day '완공' (completion) is a negative statement about the whole 실록. The cited article only shows that this entry does not use the word 완공; it cannot establish how the 실록 treats the day elsewhere."
+    },
+    {
+      "type": "scope_overreach",
+      "detail": "The claim says 상 was given to '채제공 등' without detail. The source lists specific awards: 채제공 got a large tiger skin, 조심태 a promotion to 정헌대부, 이유경 a suit of armor, and artisans got graded rewards. Of these, only 채제공 is named in the claim, and the claim does not say what he received. The claim is not wrong, but it is vague about who was rewarded."
+    }
+  ],
+  "reasoning": "The source entry (정조 20년 9월 10일, day 壬子) says '施華城城役賞典' and names 摠理大臣 蔡濟恭 as the first recipient, together with 趙心泰, 李儒敬 and the artisans. So the date, the 상전 event and 채제공 as recipient are supported. The Gregorian conversion 1796-10-10 matches the given KASI conversion. The second sentence, that the 실록 does not call this day '완공', is a negative claim. The cited text contains no 완공 wording, but it cannot show what the 실록 says about this day as a whole. That part is only partly supported.",
+  "usage": {
+    "input": 1677,
+    "output": 479
+  }
+}

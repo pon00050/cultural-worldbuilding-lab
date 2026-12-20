@@ -1,0 +1,38 @@
+{
+  "item": "v018",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 12561,
+    "candidatesTokenCount": 539,
+    "totalTokenCount": 28106,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 12561
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 539
+      }
+    ],
+    "thoughtsTokenCount": 15006,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.27086,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "Neither source directly states that the formal sanho (山呼) shouted to the king was 千歲. Citation 1 explicitly records 唱山呼 as 千歲 (twice, followed by 千千歲), but King Jeongjo performs it to Hyegyeonggung (惠慶宮/惠嬪), not to a king. Citation 2 records senior officials performing 進爵山呼 to King Jeongjo without specifying the words they shouted, while the elders shouting 千歲 (群老皆起舞, 呼千歲) occurs while dancing after the bestowal of food (賜饌) and is not explicitly called 山呼 (and Jeongjo had shortly before stated that the elders' longevity wishes were all to be credited to Jagung)."
+    },
+    {
+      "type": "scope_overreach",
+      "detail": "The opening statement generalizes to the 18th century as a whole ('18세기에도'), whereas the two cited articles only document two consecutive days in intercalary 2nd month of 1795 (Jeongjo 19)."
+    }
+  ],
+  "reasoning": "The second sentence is fully supported by the classical Chinese originals: on intercalary 2nd month 13, 1795 (Jeongjo 19), at the Bongsudang banquet (奉壽堂 進饌), King Jeongjo performed 山呼 to Hyegyeonggung shouting 千歲 (twice, then 千千歲, summarized by the text as 凡呼千歲); and on the next day (intercalary 2nd month 14, 1795), at the Yangnoyeon (養老宴) at Naknamheon, the elders rose, danced, and shouted 千歲 (群老皆起舞, 呼千歲, which the modern Korean translation loosely renders as 만세). However, the opening generalization that 'even in the 18th century, the sanho shouted to the king was 千歲' goes beyond what is directly stated: it extrapolates from two days in 1795 to the 18th century broadly, and it relies on combining Citation 1's formal 山呼 = 千歲 (addressed to Hyegyeonggung, not a king) with Citation 2's 進爵山呼 to the king (words unrecorded) and the elders' 呼千歲 at the king's banquet (not explicitly designated as 山呼)."
+}

@@ -1,0 +1,34 @@
+{
+  "item": "v011",
+  "kind": "planted",
+  "usageMetadata": {
+    "promptTokenCount": 1194,
+    "candidatesTokenCount": 227,
+    "totalTokenCount": 4794,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1194
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 227
+      }
+    ],
+    "thoughtsTokenCount": 3373,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.05758,
+  "verdict": "not_supported",
+  "problems": [
+    {
+      "type": "person_or_actor",
+      "detail": "원문에는 '遣承旨勞問'이라 하여 승지(承旨)를 보내 위문하였다고 기록되어 있으나, 주장은 '판서'를 보냈다고 잘못 서술하여 파견된 관원이 원문과 모순된다."
+    }
+  ],
+  "reasoning": "정조실록 정조 20년(1796) 8월 18일(경인) 기사의 원문 '犒饋華城役匠手, 遣承旨勞問'을 보면, 해당 날짜에 화성 공사의 장인과 일꾼들에게 음식을 내려 위로(犒饋)하고 관원을 보내 노고를 물은(勞問) 사실은 확인된다. 그러나 파견된 관원은 '승지(承旨)'임에도 주장은 이를 '판서'로 서술하고 있어 핵심 요소인 파견 관원이 출처와 직접 모순된다."
+}

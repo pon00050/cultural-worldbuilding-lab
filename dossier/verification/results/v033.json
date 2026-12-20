@@ -1,0 +1,14 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "person_or_actor",
+      "detail": "The claim says 좌의정 심환지 submitted the proposal, but the source says 領議政 沈煥之 (영의정). The 좌의정 in the same article is 李時秀, who only gave a brief concurrence."
+    }
+  ],
+  "reasoning": "The date header gives 순조 2년 1월 20일 (1802), and the first line of the text is 命罷壯勇營, so the abolition order and the date are supported. The 계 (proposal) was submitted by 沈煥之, but his office was 領議政, not 左議政. Because the claim gives the wrong office, one part of it is wrong, so it is only partly supported.",
+  "usage": {
+    "input": 6569,
+    "output": 237
+  }
+}

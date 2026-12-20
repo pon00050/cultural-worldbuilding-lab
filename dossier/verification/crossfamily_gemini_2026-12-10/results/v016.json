@@ -1,0 +1,34 @@
+{
+  "item": "v016",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 7678,
+    "candidatesTokenCount": 351,
+    "totalTokenCount": 11819,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7678
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 351
+      }
+    ],
+    "thoughtsTokenCount": 3790,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.08515,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "주장은 우리역사넷이 '1801년 재정 삭감 뒤' 혁파되었다고 쓴다고 서술했으나, 실제 우리역사넷 본문은 '1801년(순조 1) 공노비가 혁파되자, 발생하는 재정 결손분을 장용영에서 대신 지급하는 조치가 취해졌다'고 기술할 뿐 이를 '재정 삭감'이라고 쓰거나 장용영의 예산을 직접 삭감했다고 서술하지 않는다."
+    }
+  ],
+  "reasoning": "장용영이 정조 사후인 1802년(순조 2)에 혁파되었다는 사실은 한국민족문화대백과사전과 우리역사넷 모두에서 확인된다. 또한 우리역사넷 본문에는 영의정 심환지가 장용영 혁파를 제기·주장하고 의정들이 찬성하자 대왕대비 정순왕후 김씨가 혁파를 명령했다는 내용이 명시되어 있다. 다만 1801년의 조치에 대해 우리역사넷은 공노비 혁파로 발생한 재정 결손분을 장용영에서 대신 지급하게 했다고 서술할 뿐 '재정 삭감'이라고 표현하지 않으므로, 주장의 일부가 출처의 서술과 차이를 보여 partly_supported로 판정한다."
+}

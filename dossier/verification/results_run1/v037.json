@@ -1,0 +1,26 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "scope_overreach",
+      "detail": "The claim says every king's death entry was written as '昇遐' ('모든 왕'). The nine citations only show nine kings, and each cites a single entry. They do not show this was a general practice. They also say nothing about how deaths were recorded under other kings, or whether the term was a fixed convention."
+    },
+    {
+      "type": "date",
+      "detail": "The claim gives the period as 1659 to 1863 (효종 to 철종), but the citations carry no regnal or calendar dates. They do not confirm those years. 1659 is Hyojong's death year and 1863 is Cheoljong's, and neither year is visible in the quoted sources."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The citations never name the kings. The attribution of each article to 효종, 현종, 숙종, 경종, 영조, 정조, 순조, 헌종 or 철종 comes from outside knowledge, apart from a few hints. The hints are the 景宗 context (대행 대왕 noted as 경종), 영조 (53 years of reign) and the 顯宗 colophon. The identification of the others is not stated in the texts."
+    },
+    {
+      "type": "other",
+      "detail": "Citation 3 (wsa_14606008_001) is a 숙종 entry (Yeoning-gun, the future Yeongjo, is present) and is supported. Citation 4 is a 경종 entry. Citation 1 (대조전, with Wonduopyo and Song Siyeol) is likely 효종. All nine entries do contain '昇遐', so the nine-king list fits, but this rests on external identification."
+    }
+  ],
+  "reasoning": "All nine cited passages do use '昇遐' for a king's death. They are consistent with nine reigns from 효종 to 철종, so the basic observation holds. The claim, however, goes beyond that. It asserts that all kings' death entries used the term and gives a period, and the sources show only one entry per king, with no dates and mostly no royal names. The universal and conventional framing and the 1659–1863 span are therefore not established by the texts alone.",
+  "usage": {
+    "input": 17087,
+    "output": 691
+  }
+}

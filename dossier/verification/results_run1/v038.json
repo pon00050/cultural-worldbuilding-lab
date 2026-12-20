@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source is an 예조 계 titled 迎詔儀, the ritual for receiving the imperial edict. Its 司贊 command reads 山呼萬歲, 山呼萬歲, 再山呼萬萬歲. It then records the performed act as 萬歲萬歲萬萬歲, which the Korean translation renders 만세, 만세, 만만세. This matches the claim's cheer and its attribution to 예조's 영조서 의주. The year 1428 is not in the passage text. It is consistent with the article's position (volume 39 of the Sejong 실록, which corresponds to Sejong's 10th year), so I do not count it as a problem. The phrase '같은 산호가' is awkward, but it does not change the content.",
+  "usage": {
+    "input": 7870,
+    "output": 915
+  }
+}

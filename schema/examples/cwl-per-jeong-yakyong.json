@@ -1,0 +1,668 @@
+{
+  "schema_version": "2.0.0",
+  "record_id": "cwl-per-jeong-yakyong",
+  "kind": "person",
+  "labels": {
+    "ko": "정약용",
+    "hanja": [
+      "丁若鏞"
+    ],
+    "rr": "jeong-yagyong",
+    "en": "Jeong Yak-yong (Dasan)",
+    "alt": [
+      "다산(茶山)",
+      "여유당"
+    ]
+  },
+  "domains": [
+    "architecture",
+    "technology",
+    "government"
+  ],
+  "scope": {
+    "when": "1789/1796",
+    "where": "한양, 수원 화성",
+    "note": "Curated for his role in Hwaseong (1792-1796); his exile-period writings (after 1801) are out of scope.",
+    "polity_status": "joseon_kingdom"
+  },
+  "same_as": {
+    "encykorea": {
+      "id": "E0050549",
+      "url": "https://encykorea.aks.ac.kr/Article/E0050549",
+      "match": "exact",
+      "read_method": "model_summary"
+    }
+  },
+  "summary": {
+    "lang": "en",
+    "text": "Silhak scholar and Jeongjo's official (b. 1762, d. 1836). Sources agree he designed the Han River boat bridge (1789) and took part in the Hwaseong design: his 「성설」 dates to late 1792, and 1793 is when 규장각 officials supplemented it. How much his 거중기 mattered is disputed.",
+    "based_on_claims": [
+      "c001",
+      "c003",
+      "c005",
+      "c011"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "c001",
+      "field": "definition",
+      "statement": "조선 후기에 『경세유표』, 『흠흠신서』, 『목민심서』 등을 저술했으며 실학 사상의 집대성자이자 개혁사상가로 평가되는 학자.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-jeong-yakyong",
+          "locator": "정의",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-per",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_jeong_yakyong.json#c001"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "v1 confidence 'high' lowered to 'medium' at the v2 port (v2 forbids high with grade C/D)."
+      }
+    },
+    {
+      "claim_id": "c002",
+      "field": "life_dates",
+      "statement": "정약용은 영조 38년(1762) 6월 16일에 태어나 헌종 2년(1836) 2월 22일에 죽었다 (날짜는 음력 표기로 보임).",
+      "statement_lang": "ko",
+      "value": {
+        "type": "date",
+        "date": "1762/1836"
+      },
+      "qualifiers": {
+        "when": "1762/1836",
+        "when_original": {
+          "start": {
+            "text": "영조 38년(1762) 6월 16일",
+            "calendar": "unknown",
+            "precision": "day",
+            "reign": "영조 38",
+            "year": 1762,
+            "month": 6,
+            "day": 16,
+            "note": "The source does not say which calendar; the fill-test agent judged it lunar. Not converted."
+          },
+          "end": {
+            "text": "헌종 2년(1836) 2월 22일",
+            "calendar": "unknown",
+            "precision": "day",
+            "reign": "헌종 2",
+            "year": 1836,
+            "month": 2,
+            "day": 22,
+            "note": "As for start."
+          }
+        }
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-jeong-yakyong",
+          "locator": "생몰",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-per",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_jeong_yakyong.json#c002"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c003",
+      "field": "career_event",
+      "statement": "1789년(정조 13) 식년문과 갑과에 급제해 희릉직장으로 관직을 시작했고, 같은 해 한강의 배다리 설치를 맡았다.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1789"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-jeong-yakyong",
+          "locator": "생애 1789",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        },
+        {
+          "source_id": "src-urihistory-jeong-yakyong",
+          "locator": "1789 배다리 (현륭원 이장)",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-per",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_jeong_yakyong.json#c003"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c004",
+      "field": "contribution",
+      "statement": "1793년에 수원성(화성)을 설계했다고 대백과사전은 적는다.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1793",
+        "where": "수원 화성"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "deprecated",
+      "citations": [
+        {
+          "source_id": "src-encykorea-jeong-yakyong",
+          "locator": "생애, 수원성",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        },
+        {
+          "source_id": "src-encykorea-jeong-yakyong",
+          "locator": "E0050549",
+          "locator_type": "encykorea_section",
+          "quote_original": "1793년에는 수원성을 설계하는 등",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 19
+          },
+          "read_method": "relayed",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B7",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-per",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_jeong_yakyong.json#c004"
+      },
+      "review": {
+        "status": "superseded"
+      },
+      "rank_reason": "As a date for his design work, 1793 is superseded by c011: encykorea's own 성제도설 entry and 우리역사넷 date the 「성설」 to late 1792; 1793 is the 규장각 supplementation."
+    },
+    {
+      "claim_id": "c005",
+      "field": "contribution",
+      "statement": "1792년(정조 16), 아버지 상중임에도 왕명으로 화성 설계를 맡았다고 우리역사넷은 적는다.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1792",
+        "where": "수원 화성"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-urihistory-jeong-yakyong",
+          "locator": "1792",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-per",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_jeong_yakyong.json#c005"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c006",
+      "field": "work_authored",
+      "statement": "정약용의 『기중도설』은 도르래를 이용해 물체를 드는 거중기를 그림과 함께 설명하며, 거중기는 『기기도설』의 영향을 받아 만들어졌을 것으로 본다.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1792/1796"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-geojunggi",
+          "locator": "정의, 설명, 참고문헌",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-per",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_jeong_yakyong.json#c006"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c007",
+      "field": "contribution",
+      "statement": "화성 축조 공사에는 왕실이 제작한 거중기 1대가 쓰였다고 우리역사넷의 사료 해설은 설명한다.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1794/1796",
+        "where": "수원 화성"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-urihistory-geojunggi",
+          "locator": "해설",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-per",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_jeong_yakyong.json#c007"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c008",
+      "field": "work_authored",
+      "statement": "정약용이 화성 축조에 필요한 사항을 정리한 「성설(城說)」을 정조에게 올렸다.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1792"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "low",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-daum-songseongsu-column",
+          "locator": "column snippet in search result; not read in full",
+          "read_method": "snippet",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "reasoning": "Only a newspaper column snippet; the 성설 text in 여유당전서 was not read.",
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-per",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_jeong_yakyong.json#c008"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c009",
+      "field": "historiography",
+      "statement": "정조가 성역을 마친 뒤 거중기를 써서 돈 4만 냥을 줄였다고 말했다는 이야기가 있다.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1796"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "low",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-itwiki-geojunggi",
+          "locator": "search-result snippet only",
+          "read_method": "snippet",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-per",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_jeong_yakyong.json#c009"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c010",
+      "field": "office_or_role",
+      "statement": "정약용은 정조 재위기에 약 10년간 임금의 특별한 총애 아래 관료로 지냈다.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1789/1800"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-encykorea-jeong-yakyong",
+          "locator": "생애",
+          "locator_type": "encykorea_section",
+          "read_method": "model_summary",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "run_id": "20261204-filltest-per",
+        "created_at": "2026-12-04T18:50:00+09:00",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "ported_from": "research/data_model/fill_test/record_jeong_yakyong.json#c010"
+      },
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "claim_id": "c011",
+      "field": "work_authored",
+      "statement": "정약용은 1792년(정조 16) 말 정조의 명으로 성 쌓는 법을 정리한 「성설(城說)」을 지어 올렸다. 이듬해(1793) 정조는 규장각 각신 서영보 등에게 이를 바탕으로 보완하게 했고, 1794년 『성제도설』이 편찬되었다.",
+      "statement_lang": "ko",
+      "qualifiers": {
+        "when": "1792/1794",
+        "where": "수원 화성",
+        "polity_status": "joseon_kingdom"
+      },
+      "status": "fact",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "rank": "preferred",
+      "rank_reason": "Two independent-looking AKS/NIKH texts (encykorea 성제도설, 우리역사넷) agree on late 1792; the 1793 in the encykorea 정약용 entry is a loose summary.",
+      "citations": [
+        {
+          "source_id": "src-encykorea-seongjedoseol",
+          "locator": "E0076317",
+          "locator_type": "encykorea_section",
+          "quote_original": "1792년(정조 16) 말에 수원 화성(華城)을 축조하기 직전, 정조는 정약용(丁若鏞)에게 성을 쌓는 법을 조목별로 올리도록 명하였다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 75
+          },
+          "read_method": "relayed",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B7",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        },
+        {
+          "source_id": "src-encykorea-seongjedoseol",
+          "locator": "E0076317",
+          "locator_type": "encykorea_section",
+          "quote_original": "이를 바탕으로 이듬해 정조는 규장각(奎章閣) 각신(閣臣)인 서영보(徐榮輔) 등에게 명하여 … 보완하도록 하였다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 62
+          },
+          "read_method": "relayed",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B7",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        },
+        {
+          "source_id": "src-urihistory-jeong-yakyong",
+          "locator": "kc_n310700",
+          "locator_type": "section",
+          "quote_original": "1792년(정조 16, 31세) 부친상 중임에도 왕명으로 화성 설계를 담당했고",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 43
+          },
+          "read_method": "relayed",
+          "relayed_from": "research/reviews/reconciliation_history_2026-12-04.md B7",
+          "supports": "supports",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "verifier_type": "none"
+      },
+      "supersedes": {
+        "claim_ref": "c004",
+        "reason": "Reconciliation B7: 1792 (late) is the date of the 「성설」; 1793 is when 규장각 officials expanded the plan from it.",
+        "actor": "20261204-schema_v2-port",
+        "date": "2026-12-04"
+      },
+      "provenance": {
+        "agent_role": "schema_port",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-schema_v2-port",
+        "created_at": "2026-12-04T23:00:00+09:00"
+      },
+      "review": {
+        "status": "draft",
+        "notes": "Added at the v2 port. Quotes relayed from reconciliation B7 (pages fetched with curl and read as stripped text there); not re-read in this run, so grade C. 정약용's own 自撰墓誌銘 / 연보 dating is still unread."
+      }
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_id": "x001",
+      "claim_ids": [
+        "c004",
+        "c005",
+        "c011"
+      ],
+      "nature": "date",
+      "description": "1793 vs 1792 for his Hwaseong design work. May describe different stages (royal order vs. completed plan).",
+      "resolution": "preferred",
+      "independent_sources": false,
+      "resolution_note": "c011 preferred (late 1792 for the 「성설」, encykorea 성제도설 + 우리역사넷); c004's 1793 is the 규장각 supplementation stage, so c004 is deprecated and superseded (reconciliation B7)."
+    },
+    {
+      "conflict_id": "x002",
+      "claim_ids": [
+        "c007",
+        "c009"
+      ],
+      "nature": "value",
+      "description": "One 거중기 in use vs. a large saving of 4만 냥 attributed to it; the second rests on a tertiary snippet.",
+      "resolution": "open",
+      "independent_sources": false
+    }
+  ],
+  "gaps": [
+    {
+      "gap_id": "g001",
+      "question": "What does 성설 in 여유당전서 and the 화성성역의궤 actually say, and did 정약용 author the Hwaseong plan or only submit proposals?",
+      "why_it_matters": "Creators repeat 'Jeong Yak-yong designed Hwaseong' without a verified text.",
+      "candidate_sources": [
+        "itkc.or.kr 한국고전종합DB 여유당전서",
+        "국가유산청 화성성역의궤"
+      ],
+      "status": "open",
+      "note": "Dating settled (c011). The 「성설」 text itself (여유당전서) and 정약용's 自撰墓誌銘 / 사암선생연보 are still unread."
+    },
+    {
+      "gap_id": "g002",
+      "question": "Where does the 4만 냥 saving come from (의궤 text or later retelling)?",
+      "candidate_sources": [
+        "화성성역의궤 권수 또는 부편"
+      ],
+      "status": "open"
+    }
+  ],
+  "common_misconceptions": [
+    {
+      "misconception_id": "m001",
+      "popular_claim": "정약용은 1793년에 수원 화성을 설계했다.",
+      "where_seen": [
+        "encykorea 정약용 entry E0050549, accessed 2026-12-04 ('1793년에는 수원성을 설계하는 등'), as relayed in research/reviews/reconciliation_history_2026-12-04.md B7"
+      ],
+      "verdict": "oversimplified",
+      "why": "His 「성설」 was written in late 1792; 1793 is when 규장각 officials expanded the plan from it, and the 의궤-era design was a team product.",
+      "corrected_by_claims": [
+        "c011"
+      ]
+    }
+  ],
+  "release": {
+    "release_doi": null
+  },
+  "review": {
+    "status": "draft",
+    "notes": "Pages read through a summarising fetch tool: every citation S, grade C. Ported to schema v2 by run 20261204-schema_v2-port (2026-12-04): sources moved to schema/sources/, read_method recorded per citation, reconciliation corrections applied as new or superseding claims."
+  },
+  "record_provenance": {
+    "agent_role": "extraction",
+    "agent_type": "software",
+    "run_id": "20261204-filltest-per",
+    "created_at": "2026-12-04T18:50:00+09:00",
+    "generated_by": {
+      "model": "claude-sonnet-5-5",
+      "provider": "Anthropic",
+      "date": "2026-12-04"
+    },
+    "ported_from": "research/data_model/fill_test/record_jeong_yakyong.json"
+  }
+}

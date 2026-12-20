@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The claim text gives 1438 for the Yejo's 영조서 의주, but its own qualifier says 1428. The source is 세종실록 권39 (12책 39권), which falls in Sejong 10 (1428), not 1438. The article text carries no explicit date, but 1438 contradicts the qualifier and the volume."
+    },
+    {
+      "type": "other",
+      "detail": "The phrase '같은 산호가' is garbled and unclear. The source gives the chant as 山呼萬歲, 山呼萬歲, 再山呼萬萬歲, and the participants' actual response as 萬歲萬歲萬萬歲. The claim blurs the cue and the response and does not say what it is being compared with."
+    }
+  ],
+  "reasoning": "The source is the Yejo's proposal for the ceremony of receiving the imperial edict (迎詔儀). It says the 사찬 called out 山呼萬歲, 山呼萬歲, 再山呼萬萬歲, and that the king and officials responded 萬歲萬歲萬萬歲. So the core content of the claim, that the ritual ended with 萬歲, 萬歲, 萬萬歲, is supported. The attribution to the Yejo's 영조서 의주 is also supported. However, the claim dates the proposal to 1438, which conflicts with the qualifier (1428) and with the source's volume number (권39, Sejong 10 = 1428). The wording about the 산호 is also muddled. The claim is therefore only partly supported.",
+  "usage": {
+    "input": 7870,
+    "output": 1197
+  }
+}

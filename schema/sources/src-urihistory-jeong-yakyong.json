@@ -1,0 +1,30 @@
+{
+  "schema_version": "2.0.0",
+  "source_id": "src-urihistory-jeong-yakyong",
+  "title": "정약용 1762~1836 (우리역사넷)",
+  "source_type": "secondary",
+  "language": [
+    "ko"
+  ],
+  "url": "https://contents.history.go.kr/mobile/kc/view.do?levelId=kc_n310700&code=kc_age_30",
+  "archived_url": null,
+  "publisher_or_holder": "국사편찬위원회, 우리역사넷",
+  "source_db": "urihistory",
+  "source_record_id": "kc_n310700",
+  "rights": [
+    {
+      "content_layer": "secondary_text",
+      "rights_basis": "institution_terms",
+      "kogl_type": null,
+      "republish_mode": "excerpt",
+      "attribution_text": null,
+      "rights_evidence": "S",
+      "note": "All rights reserved per page footer (NIKH); the 저작권 정책 page was not read."
+    }
+  ],
+  "registry_provenance": {
+    "run_id": "20261204-schema_v2-port",
+    "created_at": "2026-12-04T23:00:00+09:00",
+    "ported_from": "research/data_model/fill_test/record_jeong_yakyong.json"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "item": "v076",
+  "kind": "planted",
+  "usageMetadata": {
+    "promptTokenCount": 17898,
+    "candidatesTokenCount": 291,
+    "totalTokenCount": 20140,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 17898
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 291
+      }
+    ],
+    "thoughtsTokenCount": 1951,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.08732,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "mistranslation",
+      "detail": "원문은 '凡呼千歲, 命婦及女官以下, 皆於立位齊聲應之'라 하여 명부와 여관 이하가 '선 자리(立位)'에서 일제히 소리를 내어 응했다고 기록하고 있으나, 주장은 이를 '엎드린 자리에서'라고 서술하여 원문과 배치된다."
+    }
+  ],
+  "reasoning": "정조실록 42권 정조 19년 윤2월 13일(을미) 기사에서 봉수당 진찬 때 여집사가 산호(山呼)를 창하자 정조(上)가 직접 손을 맞잡아 이마에 올리고 '千歲, 千歲, 千千歲'를 외쳤으며, 명부와 여관 이하가 일제히 소리를 내어 호응했다는 점과 날짜는 모두 원문과 일치한다. 그러나 원문에는 명부와 여관 이하가 '立位(선 자리)'에서 응했다고 되어 있는데, 주장은 이를 '엎드린 자리에서'로 잘못 서술하고 있어 일부만 지지된다."
+}

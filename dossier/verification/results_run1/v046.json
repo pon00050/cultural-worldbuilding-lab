@@ -1,0 +1,14 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "number",
+      "detail": "The claim says 50 more men were added in 1785 (乙巳). The source reads 仍增二十人, which is 20 men, and the Korean translation says 20명 as well."
+    }
+  ],
+  "reasoning": "Most of the claim matches the source. The 壬寅 (1782) selection of 30 men (武藝出身 and 武藝別監 who had served as officers) is stated. The rotating duty at 明政殿 南廊 is stated; the claim writes the palace name as 명정전, which is only a reading difference. The 乙巳 (1785) naming as 壯勇衛 and the statement that this was the 壯勇營 start (權輿) are also stated. The problem is the number added in 1785. The source says 增二十人 (20), not 50. The claim's '50명' is wrong. Aside from that, the details are accurate, and the entry is the 1793 (癸丑) 연혁 account in the source, which fits the claim's framing.",
+  "usage": {
+    "input": 13053,
+    "output": 334
+  }
+}

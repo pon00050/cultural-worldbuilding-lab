@@ -1,0 +1,18 @@
+{
+  "verdict": "cannot_verify",
+  "problems": [
+    {
+      "type": "other",
+      "detail": "No source texts (classical Chinese originals or Korean translations) were provided, so the zero hits for '十二旒' and the 15 articles for '九旒' cannot be checked."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The statement that 12류 is a matter of the Korean Empire period onward is a historical interpretation that cannot be checked without a source passage."
+    }
+  ],
+  "reasoning": "The claim makes a corpus-wide search assertion: '十二旒' appears nowhere in the Taejo–Cheoljong sillok, '九旒' appears in 15 articles, and 12-ryu dates from the Korean Empire. Verifying it would require the search results or the cited passages, and none were supplied. Judging only from the given sources, there is nothing to confirm or contradict the claim, so I cannot verify it.",
+  "usage": {
+    "input": 844,
+    "output": 298
+  }
+}

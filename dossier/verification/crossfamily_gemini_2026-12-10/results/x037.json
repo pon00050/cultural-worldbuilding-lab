@@ -1,0 +1,29 @@
+{
+  "item": "x037",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 8499,
+    "candidatesTokenCount": 213,
+    "totalTokenCount": 9620,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 8499
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 213
+      }
+    ],
+    "thoughtsTokenCount": 908,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.04231,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "정조실록 37권 정조 17년(1793) 1월 12일(丙午) 기사(wva_11701012_002) 원문에 '改號水原府爲華城', '陞府使爲留守, 兼壯勇外使、行宮整理使, 置判官一員佐之', '改壯勇營兵房爲壯勇使, 置都提擧'라고 명시되어 있다. 날짜(1793년 음력 1월 12일, 양력 환산 1793-02-22)와 지명·관직명·인원수(판관 1명) 및 조치 내용 모두 원문과 정확히 일치한다."
+}

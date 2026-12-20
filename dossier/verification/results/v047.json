@@ -1,0 +1,22 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The claim says the announcement was made on the day Yejong died. The article is dated 예종 1년 11월 28일 (1469). It reports Yejong (the new king) announcing his own accession and the death of the former king (대행 대왕, i.e. Sejo's successor-era predecessor). Nothing in it says Yejong died that day."
+    },
+    {
+      "type": "person_or_actor",
+      "detail": "The announcement of 즉위 and 昇遐 concerns the accession of the then-new king and the death of the 대행대왕 (Yejong). The source does not say '예종이 죽은 날'. The 1469 date header reads as Yejong's reign, and the 昇遐 is of the preceding king, while the claim treats the 昇遐 as Yejong's own. Since the entry is under 예종실록, 예종 1년 11월 28일, the 대행 대왕 is Yejong himself and the accession is that of Seongjong. The claim's 'Yejong died the same day' is therefore unsupported by the text, which gives only the date of the announcement."
+    },
+    {
+      "type": "scope_overreach",
+      "detail": "A single 1469 example shows that 昇遐 was used in 1469. It does not show that the term was used 'throughout all periods' (1392–1863), and nothing in the source supports the further assertion that only the 사관's narrative formula changed and not the vocabulary."
+    }
+  ],
+  "reasoning": "The quoted span is accurate: 告卽位及昇遐于宗廟、永寧殿、永昌殿、社稷 appears in 예종실록 1년 11월 28일 and does use the word 昇遐. But the claim misdescribes the event. The entry records an announcement of the accession and the death of the 대행 대왕 made on 11월 28일, with no statement that this was the day of death. 예종 is described as having died in that year, but the source text itself gives no date of death. The broader claim that the term was used in all periods and that only the formula changed cannot be derived from a single example, and the source says nothing about changes in the historians' formulas. Only the narrow point that the word 昇遐 appeared in 1469 is supported.",
+  "usage": {
+    "input": 1482,
+    "output": 715
+  }
+}

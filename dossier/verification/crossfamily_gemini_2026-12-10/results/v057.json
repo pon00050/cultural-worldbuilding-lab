@@ -1,0 +1,29 @@
+{
+  "item": "v057",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 4751,
+    "candidatesTokenCount": 189,
+    "totalTokenCount": 6092,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4751
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 189
+      }
+    ],
+    "thoughtsTokenCount": 1152,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.03437,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The cited Encyclopedia of Korean Culture entry on Jangyongyeong states that in 1793 Jangyongyeong was established and divided into the Inner Camp (내영) and Outer Camp (외영), with the Outer Camp centered on Suwon Hwaseong. It further states that Suwon-bu was renamed Hwaseong and elevated from a senior third-rank Busa to a senior second-rank Yusu (also described as elevating Suwon to Yusu), and that the Outer Camp's organization consisted of 20 cho of Ipbanggun (입방군) and 22 cho of Hyeopsugun (협수군). All parts of the claim and its qualifiers (1793, 수원 화성) are directly supported by the source."
+}

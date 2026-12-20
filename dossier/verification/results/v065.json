@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The 태종 3년 10월 27일 (1403) article records the 예부 자문 listing '國王冠服一副、香皂皺紗九旒平天冠一頂', so the date, the issuing body (명 예부), and the item (구류평천관 1정 as part of the king's 관복) all match the source. The claim's framing that the 9류 면복 'came from the Ming bestowal system' follows directly, since the Ming sent it as a gift (欽依給賜). The source says 一頂 and the claim says 한 정, which matches. The only slight stretch is the general statement about origin, but the bestowal is explicit in the text.",
+  "usage": {
+    "input": 5967,
+    "output": 230
+  }
+}

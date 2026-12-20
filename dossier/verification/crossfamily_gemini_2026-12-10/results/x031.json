@@ -1,0 +1,29 @@
+{
+  "item": "x031",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 1139,
+    "candidatesTokenCount": 133,
+    "totalTokenCount": 2416,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1139
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 133
+      }
+    ],
+    "thoughtsTokenCount": 1144,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.02257,
+  "verdict": "cannot_verify",
+  "problems": [],
+  "reasoning": "All four citations refer to a PDF source (src-kim-2009-hwaseong-materials) whose text was not parsed by the tool ('(PDF; not parsed by this tool)'). Because the underlying source text is completely missing, it is impossible to verify the accuracy of the quoted spans, the attribution to 김균태(2009), the reference to 화성성역의궤, the cited figures, or the 1796 qualifier against the actual source."
+}

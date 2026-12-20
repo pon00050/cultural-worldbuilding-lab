@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The source places the 百官羅拜, 擊皷呼萬歲 scene on 乙未 (the 16th), not on the 17th accession day. The passage 'rishi 是日 ... 至晩, 克廉等排門直入內庭 ... 百官羅拜' belongs to the 乙未 entry and happens at Taejo's residence in the evening. The accession at 壽昌宮 comes afterward ('至是日', the 17th). So 'on the day of Taejo's accession' is off by one day."
+    },
+    {
+      "type": "other",
+      "detail": "The claim omits the setting. The acclamation took place at Taejo's private residence, before he agreed to the throne, and not at the enthronement ceremony. Taejo was terrified and refused. The claim's 'exception' framing is not found in the source."
+    }
+  ],
+  "reasoning": "The core event matches: the officials lined up and bowed, beat drums and shouted 萬歲, and Taejo was greatly afraid. The date is wrong, though. The entry dated 丙申/17th begins with the accession, then flashes back through 12th, 13th and 16th. The acclamation falls on the 16th (乙未), after the officials delivered the seal to his residence, and Taejo only went to 壽昌宮 on the 17th. The claim therefore moves the event to the accession day, which the source does not support.",
+  "usage": {
+    "input": 8490,
+    "output": 933
+  }
+}

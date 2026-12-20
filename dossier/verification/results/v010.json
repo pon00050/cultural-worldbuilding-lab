@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "scope_overreach",
+      "detail": "The claim says Joseon kings' crown was 9 ryu (18 in total) with qualifier 1392/1897, i.e. the whole dynasty to 1897. The source says Joseon kings wore the 면복 from 1403 (태종 3), not 1392. Under 1897 Gojong's enthronement as emperor, the crown changed to the 12-ryu form, so 9 ryu holds only until then. The source gives no 1392 start."
+    },
+    {
+      "type": "other",
+      "detail": "The claim says the 백과 cites 『국조오례의서례』. The source cites 『국조오례의』 서례 길례 제복도설, which is acceptable. The claim omits the description of 9류 as the king's crown, but the quoted passage itself does not say 'king' explicitly, though the context (세자 8류 contrasted with 9류) implies it."
+    }
+  ],
+  "reasoning": "The core fact is supported: the quoted text from 국조오례의 서례 states '면류는 9류로서 앞뒤 18류', and the contrast with the 세자's 8류 crown shows this is the king's crown. The 백과 also says that in 1897 Gojong, upon becoming emperor, changed to a 12-ryu crown. So the 9-ryu form ended in 1897, which matches the claim's end date. However, the source dates Joseon use of the king's 면복 from 1403 (태종 3), after the Ming sent it, and says nothing about 1392. The start date of the claim's qualifier therefore goes beyond the source, which makes it partly supported.",
+  "usage": {
+    "input": 6633,
+    "output": 536
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "item": "x008",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 3028,
+    "candidatesTokenCount": 156,
+    "totalTokenCount": 4540,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3028
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 156
+      }
+    ],
+    "thoughtsTokenCount": 1356,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.03176,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The EncyKorea entry for 거중기 explicitly defines it as '역학적인 원리를 이용하여 무거운 물체를 들어올리는 데 사용하던 기구' (present both in HTML-encoded text under 정의 and in plain text in the media caption), which matches the claim accurately. The 'when' qualifier '1776/1800' corresponds to the reign of King Jeongjo, directly reflecting the source's statement that it was used during the reign of Jeongjo ('조선시대 정조 때에 수원성곽을 쌓는 데 사용되었으며')."
+}

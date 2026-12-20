@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The article is dated 정조 17년 1월 25일 (1793). It records 壯勇營進內外營新定節目, and under 外營節目 states: 參操軍兵, 則別驍士二哨, 馬兵四哨, 束伍二十六哨, 各色標下五百四十七名, 輜重軍二百名. This matches the claim's numbers: 별효사 2초, 마병 4초, 속오 26초, 표하 547명, 치중군 200명. The claim says 1월 25일 is the date of submission, which the header confirms. The claim says 'was set (정했다)'. The source says these were already modeled on 훈련도감 and kept as before (依前仍置), which is compatible with the claim's wording. The 1793 date is also correct. The Gregorian conversion is not stated in the claim, so there is nothing to check there.",
+  "usage": {
+    "input": 8776,
+    "output": 302
+  }
+}

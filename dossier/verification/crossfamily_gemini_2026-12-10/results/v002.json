@@ -1,0 +1,29 @@
+{
+  "item": "v002",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 4388,
+    "candidatesTokenCount": 163,
+    "totalTokenCount": 5084,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4388
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 163
+      }
+    ],
+    "thoughtsTokenCount": 533,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.0236,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "정조실록42권 정조 19년(1795년) 윤2월 14일(병신) 두 번째 기사(wva_11902114_002) 원문에 '賜饌, 群老皆起舞, 呼千歲。'라고 명시되어 있다. 음식을 내리자 노인들이 모두 일어나 춤을 추며 '千歲'를 외쳤다는 주장과 날짜(정조 19년 윤2월 14일 병신) 모두 원문과 정확히 일치한다."
+}

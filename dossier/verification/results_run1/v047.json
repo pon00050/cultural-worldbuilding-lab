@@ -1,0 +1,22 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "scope_overreach",
+      "detail": "The source is a single Sillok entry in which 昇遐 appears. It does not show that the term was used throughout the whole period, nor that what changed was the historians' narrative formula rather than the vocabulary. Those conclusions are not in the source."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The entry text gives neither the year 1469 nor the name 예종; it says only '대행 대왕'. The date and the king can only be inferred from the article ID (wha_10111028, 예종 1년 11월 28일) and outside knowledge. The claim that this was the day 예종 died is therefore not stated in the quoted text."
+    },
+    {
+      "type": "other",
+      "detail": "The claim says the accession and death were announced at the 종묘. The source lists 종묘, 영녕전, 영창전 and 사직. Mentioning only 종묘 is a harmless simplification, not an error."
+    }
+  ],
+  "reasoning": "The original reads '告卽位及昇遐于宗廟、永寧殿、永昌殿、社稷', so the example itself holds: the accession and the 昇遐 were reported to the 종묘 and other shrines. The Korean gloss says the same. The claim also draws a terminological generalization, that the word was in use across the period and that only the narrative formula changed. This goes beyond one attestation, which cannot support it. The identification with 예종 in 1469 rests on the article ID, not on the text.",
+  "usage": {
+    "input": 1204,
+    "output": 1797
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source text says: \"외영의 편제는 다시 1798년에 크게 개혁되어 오위법(五衛法)으로 변했다.\" This states that the 외영 organization was reformed in 1798 into the 오위법 system. The claim, \"1798년 외영은 오위법에 따라 개편되었다,\" matches it in date, actor, and content. The source then describes the 장악위 and five 위 structure, which fits the claim.",
+  "usage": {
+    "input": 6861,
+    "output": 171
+  }
+}

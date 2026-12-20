@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-con-hung-seungha#c012",
+  "statement": "1608–1649년의 두 사례에서, 같은 왕의 죽음이 어느 실록에 실렸느냐에 따라 '昇遐(升遐)'와 '薨'이 갈렸다. 선조(1608)는 『선조실록』에서 동궁이 인용한 내전 하교에 '昇遐'가 쓰이고, 『광해군일기』[중초본]의 서술 기사는 '上薨'이다. 인조(1649)는 『인조실록』에서 '上升遐', 『효종실록』에서 '仁祖大王薨'이다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "All four citations match the claim. Citation 1 is 『선조실록』 선조 41년 2월 1일 (1608). In it the 東宮 relays the 內殿 하교 '卽刻, 上在正寢昇遐', so '昇遐' appears inside quoted speech, as the claim says. Citation 2 is 『광해군일기』[중초본] 광해 즉위년 2월 1일 (1608). It is a narrative entry reading '俄而 哭聲自內達外。 上薨。', and in the reign of 광해 즉위년 '上' here refers to 선조. Citation 3 is 『인조실록』 인조 27년 5월 8일 (1649), which reads '上升遐于昌德宮之大造殿東寢'. Citation 4 is 『효종실록』 즉위년 5월 8일 (1649), which reads '仁祖大王薨于昌德宮之正殿'. The years, the texts, and the term used in each source all match. The claim's framing (the term differs depending on which 실록 records the death) is a fair description of what the sources show, and it accurately notes that the 선조실록 instance is a quoted 하교 rather than narrative.",
+  "usage": {
+    "input": 11061,
+    "output": 728
+  },
+  "served_by": "claude-opus-5-5"
+}

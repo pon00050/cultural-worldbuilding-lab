@@ -1,0 +1,38 @@
+{
+  "item": "v073",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 1170,
+    "candidatesTokenCount": 422,
+    "totalTokenCount": 5758,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1170
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 422
+      }
+    ],
+    "thoughtsTokenCount": 4166,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.07233,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "person_or_actor",
+      "detail": "The claim specifies that the ceremony was the Crown Prince's capping ceremony ('왕세자 관례'), but the cited source only says '冠禮時' (at the time of the capping ceremony) and does not name the Crown Prince or state whose capping ceremony it was."
+    },
+    {
+      "type": "date",
+      "detail": "The phrasing '1800년 1월 왕세자 관례의' reads as dating the capping ceremony itself to January 1800, whereas the source's date header (정조 24년 1월 13일, 1800년) only gives the date when the order was issued and does not state when the capping ceremony took place."
+    }
+  ],
+  "reasoning": "The cited Jeongjo Sillok entry dated Jeongjo 24 (1800), 1st lunar month, 13th day directly states that it was ordered ('命') to use the drinking vessel 兕觥 from the Eulmyo Bongsudang Jinchan ('乙卯奉壽堂進饌時兕觥') as the ceremonial sweet-wine cup ('醴爵') at the capping ceremony ('冠禮時'). Thus the core claim about reusing the Bongsudang Jinchan 兕觥 as the 醴爵 is supported. However, the claim goes beyond the source text in two ways: it identifies the ceremony specifically as the Crown Prince's ('왕세자') even though no recipient is named in the entry or its header, and its wording attaches '1800년 1월' to the capping ceremony itself rather than clearly to the issuing of the order, while the source does not give the date of the ceremony."
+}

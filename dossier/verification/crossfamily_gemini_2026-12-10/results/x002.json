@@ -1,0 +1,29 @@
+{
+  "item": "x002",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 20723,
+    "candidatesTokenCount": 349,
+    "totalTokenCount": 22583,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 20723
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 349
+      }
+    ],
+    "thoughtsTokenCount": 1511,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.09007,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "태조실록 태조 1년(1392) 7월 17일(丙申) 기사는 이날 태조가 수창궁에서 즉위한 사실을 적으며 그 경위를 소급 서술한다. 원문에 따르면 12일(辛卯) 공양왕 폐위, 13일(壬辰) 감록국사 교지에 이어 16일(乙未) 배극렴·조준 등 대소신료와 한량기로가 국새를 받들고 태조의 저택(太祖邸)으로 찾아와 추대를 청하였다. 해 질 무렵(至晩) 배극렴 등이 문을 밀치고 내정으로 들어가 국새를 청사에 놓자 태조가 침문 밖으로 나왔고, 이때 백관이 늘어서 절하고 북을 치며 만세를 불렀다(百官羅拜, 擊皷呼萬歲). 태조는 이에 이어진 권진에도 굳이 거절하며 응하지 않았고(固拒之, 遂不應), 다음 날인 17일(丙申)에 이르러 마지못해 수창궁으로 가 즉위하였다(十七日丙申, 太祖卽位于壽昌宮 / 至是日, 太祖不獲已幸壽昌宮... 入殿卽位). 주장의 날짜, 시간대, 행위자, 장소, 행위 및 즉위 시점이 모두 원문과 일치한다."
+}

@@ -1,0 +1,38 @@
+{
+  "item": "v020",
+  "kind": "planted",
+  "usageMetadata": {
+    "promptTokenCount": 7638,
+    "candidatesTokenCount": 410,
+    "totalTokenCount": 15063,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7638
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 410
+      }
+    ],
+    "thoughtsTokenCount": 7015,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.13429,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "주장 본문은 장용영이 한성의 내영과 수원의 외영으로 나뉜 시점을 1788년으로 서술하고 있으나, 인용 출처 1(한국민족문화대백과사전)과 출처 2(우리역사넷)는 모두 내영과 외영의 설치 및 분립 시점을 1793년(정조 17)으로 명시하고 있다. 출처 2에 따르면 1788년(정조 12)은 기존 장용위가 장용영으로 확대·개편된 해이지 내영과 외영으로 나뉜 해가 아니다."
+    },
+    {
+      "type": "other",
+      "detail": "주장 본문의 연도('1788년')와 한정자(qualifier)의 연도('when': '1793')가 서로 일치하지 않는다."
+    }
+  ],
+  "reasoning": "장용영이 한성(도성)의 내영과 수원의 외영으로 나뉘었다는 조직 구조 자체와 한정자('when': '1793')는 두 인용 출처에 의해 뒷받침된다. 출처 1은 1793년에 장용영이 도성 중심의 내영과 수원 화성 중심의 외영으로 나누어졌다고 서술하며, 출처 2도 1793년(정조 17)에 한성부의 장용내영과 수원부 중심의 장용외영을 두었다고 명시한다. 그러나 주장 본문은 이 분립 시점을 1788년으로 잘못 기재하여 출처의 1793년 기록 및 자체 한정자와 어긋나므로 'partly_supported'로 판정한다."
+}

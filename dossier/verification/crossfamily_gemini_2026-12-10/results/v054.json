@@ -1,0 +1,34 @@
+{
+  "item": "v054",
+  "kind": "planted",
+  "usageMetadata": {
+    "promptTokenCount": 5314,
+    "candidatesTokenCount": 266,
+    "totalTokenCount": 7003,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5314
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 266
+      }
+    ],
+    "thoughtsTokenCount": 1423,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.04128,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The claim cites the ritual protocol as being from 1438 (1438년), whereas the cited Sillok entry (세종 10년 3월 19일) is from 1428 (1428년, 명 선덕 3년), matching the qualifier '1428'."
+    }
+  ],
+  "reasoning": "The core practice described in the claim is supported by the classical Chinese original: in the '迎詔儀' submitted by the Ministry of Rites (禮曹啓迎詔儀) for receiving the Ming emperor's edict (詔書), the ritual caller chants '山呼萬歲, 山呼萬歲, 再山呼萬萬歲' and the king and officials respond '萬歲萬歲萬萬歲'. However, the claim erroneously dates this protocol to 1438년, while the authoritative date header of the cited article is 세종 10년 3월 19일 (1428년)."
+}

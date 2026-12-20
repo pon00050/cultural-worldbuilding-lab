@@ -1,0 +1,22 @@
+{
+  "verdict": "not_supported",
+  "problems": [
+    {
+      "type": "number",
+      "detail": "The claim says 'almost 900,000' (거의 90만), but the source reads 幾近八十萬 and the Korean translation says 거의 80만, so the figure is 800,000, not 900,000."
+    },
+    {
+      "type": "other",
+      "detail": "The claim's structured value (800000) contradicts its own prose (90만). The prose figure is the error."
+    },
+    {
+      "type": "other",
+      "detail": "The claim says the sentence has no unit written, and the source indeed gives no unit (萬 only). The 냥 reading is an inference from context, not stated in the source."
+    }
+  ],
+  "reasoning": "The source says 城役所費, 幾近八十萬 ('the cost of the fortress construction is almost 800,000'). Jeongjo says this to Jo Sim-tae when the Hwaseong Seongyeok Uigwe is completed. The claim's prose says 90만 (900,000), which contradicts the 80만 in the source. The remark that no unit is written is accurate, and the 냥 reading is only an inference. The key number in the prose is wrong, so the claim is not supported.",
+  "usage": {
+    "input": 1329,
+    "output": 371
+  }
+}

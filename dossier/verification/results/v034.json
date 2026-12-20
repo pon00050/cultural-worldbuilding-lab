@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The article is dated 정조 22년 10월 19일 (1798) and records the 비변사's 절목 on 壯勇外營 五邑 軍兵. It opens with '華城之設外營, 爲拱護仙寢也', so the stated purpose matches. 仙寢 is glossed as 현륭원; the text later says 喬山松栢, 奉我珠邱, and the 주구 note says 능원, so the identification is a standard one and the 1798 date header makes it unambiguous. The claim's wording '받들어 지키기 위함' for 拱護 is a fair rendering. The actor 비변사, the 1798 date, the subject (외영 5읍 군병 절목) and the purpose all agree with the source.",
+  "usage": {
+    "input": 46421,
+    "output": 263
+  }
+}

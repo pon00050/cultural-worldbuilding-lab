@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The encyclopedia entry states that the 외영 was built around 수원 화성 and was set up in 1793. It says 수원부 was renamed 화성 and the 부사 (정3품) was raised to 유수 (정2품). It also says the 외영 was organized as 입방군 20초 and 협수군 22초. Every element of the claim appears there. The only looseness is that the claim says 수원 was 'promoted to 화성', while the source says 'renamed' (개칭) and separately says 수원 was promoted to 유수. The same passage describes both changes, so this is not a real discrepancy.",
+  "usage": {
+    "input": 6921,
+    "output": 560
+  }
+}

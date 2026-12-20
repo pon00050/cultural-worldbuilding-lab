@@ -1,0 +1,42 @@
+{
+  "item": "x003",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 50615,
+    "candidatesTokenCount": 720,
+    "totalTokenCount": 58789,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 50615
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 720
+      }
+    ],
+    "thoughtsTokenCount": 7454,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.27446,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "number",
+      "detail": "The claim states exact corpus-wide counts across the Taejo-Cheoljong Annals—21 dated articles (25 occurrences), excluding 1 chongseo and 2 Orye entries—and exact category counts (6-7 emperor/Ming-Qing ceremonies and events, 2-4 Chinese historical allusions/precedents, 8-11 songs/poems presented to the king, and 2 coup accession days), none of which can be verified from the 5 cited articles alone."
+    },
+    {
+      "type": "scope_overreach",
+      "detail": "The claim covers the entire 1392-1863 Taejo-Cheoljong Annals and asserts that only the three articles from 1429, 1475, and 1476 create the classification ranges, but the provided citations cover only 5 articles from 1429 to 1476 and include none of the remaining 16 dated articles, the excluded chongseo/Orye entries, or any examples of coup accession days (반정 즉위일)."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "None of the cited sources establish the rule that '萬歲 is only for the emperor' or show that it generally holds for ritual sanho (의례의 산호). Additionally, the cited examples of 萬歲 addressed to Joseon kings (1460 and 1476) are both gayo (歌謠), not sibu (詩賦), and the 1429 akjang 'Gaseongdeok' (歌聖德) praises the Ming emperor and Ming envoy reception throughout rather than being a general royal banquet song whose emperor reference is confined to one sadae passage."
+    }
+  ],
+  "reasoning": "The five cited Sillok articles directly support specific portions of the claim: Citation 1 (Sejo 6.11.4, 1460) and Citation 2 (Seongjong 7.1.10, 1476) show that gayo presented to Joseon kings used 呼萬歲 (爭呼萬歲, 山呼萬歲) for the Joseon king; Citation 3 (Sejong 11.6.8, 1429) confirms that the akjang 歌聖德 was adopted for banquet use (用於宴享) and contains 三呼萬歲 in a sadae (事大惟謹) passage directed toward the Ming emperor; and Citations 4 (Seongjong 6.11.27, 1475) and 5 (Seongjong 7.10.21, 1476) confirm that screen poems and narratives composed for the king contain 呼萬歲 (傳呼萬歲, 軍士皆呼萬歲) within anecdotes about Chinese rulers (King Kang of Song and Emperor Xuanzong of Tang). However, the claim goes far beyond these five texts by asserting exhaustive statistics and a complete four-part classification across the entire Taejo-Cheoljong Annals (1392-1863), claiming that only these three articles cause overlap, and generalizing about a ritual sanho rule restricting 萬歲 to emperors—none of which are substantiated by the cited sources."
+}

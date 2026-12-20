@@ -1,0 +1,38 @@
+{
+  "item": "v069",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 1528,
+    "candidatesTokenCount": 425,
+    "totalTokenCount": 4597,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1528
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 425
+      }
+    ],
+    "thoughtsTokenCount": 2644,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.05062,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "원문에는 대신들이 '예전에도 전상에서 모두 만세를 부른 일이 있었다(古有殿上, 皆呼萬歲)'고 대답했다고만 되어 있을 뿐, 그것이 '중국 고사'라거나 신하들이 '萬歲'를 중국 고사로 인식하고 있었다는 내용은 명시되어 있지 않다. 한나라 무제의 숭산 고사는 원문이 아니라 현대 국역의 각주([註 001])에서 '호숭(呼嵩)'을 풀이하며 덧붙인 설명에 불과하다."
+    },
+    {
+      "type": "scope_overreach",
+      "detail": "1774년 1월 2일 집경당 소견 자리에 참석한 대신들의 짧은 답변 하나만을 근거로 '18세기 신하들도'라는 식으로 18세기 신하 전반의 인식으로 일반화한 것은 출처의 범위를 넘어선다."
+    }
+  ],
+  "reasoning": "영조실록 122권 영조 50년(1774년) 1월 2일 기사에 따르면, 신하들이 전상에서 천세를 부르자 영조가 '전상에서 어찌 호숭하는 일이 있는가(殿上豈有呼嵩之事)'라고 물었고, 대신들이 예전에도 전상에서 모두 만세를 부른 일이 있었다(古有殿上, 皆呼萬歲)고 답한 사실은 출처와 부합한다. 그러나 두 번째 문장인 '18세기 신하들도 萬歲를 중국 고사로 인식하고 있었다'는 부분은 원문에 '중국'이나 '중국 고사'에 대한 언급이 없고(한 무제의 고사는 '호숭'에 대한 현대 역주의 설명임), 단일 일화를 18세기 신하 전반으로 확대 해석한 것이므로 출처만으로는 뒷받침되지 않는다."
+}

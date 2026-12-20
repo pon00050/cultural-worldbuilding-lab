@@ -1,0 +1,26 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "number",
+      "detail": "The claim reports an exact classification of 21 articles into 6 / 4 / 9 / 2. Only two articles are given, and both are song or verse offerings to the king. The counts for the other categories cannot be checked, and the sources do not mention 21 articles."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim says the rule '萬歲 only for the emperor' mostly holds in ritual. Neither source discusses such a rule or any ritual usage, so this part cannot be drawn from them."
+    },
+    {
+      "type": "scope_overreach",
+      "detail": "The two sources support only the narrower point that 萬歲 appears in verse and songs presented to the Joseon king. In wga_10611004, 爭呼萬歲 and 萬歲千秋 appear in songs given to King Sejo. In wia_10701010, the elders' 共呼嵩 and 山呼萬歲獻瑤觴 appear in a song at the祔廟 return procession. That is not enough to establish the claim's classification or its broader conclusion about the rule."
+    },
+    {
+      "type": "other",
+      "detail": "The claim's categories 'accession-day by coup (반정 즉위일)' and 'Chinese precedent citations' have no support in the two cited articles. The qualifier 1392/1863 also cannot be checked from them."
+    }
+  ],
+  "reasoning": "Both citations show 萬歲 used in songs and verse offered to the Joseon king, so the claim's point that it appears in literary expression for the king is supported. This holds for the 1460 西幸 return songs and the 祔廟 return songs. The rest of the claim is not in the sources: the 21-article total, the split of 6/4/9/2, the ritual and emperor categories, the accession-day cases, and the statement that the emperor-only rule mostly holds in ritual. These need the wider corpus, so the claim is only partly supported.",
+  "usage": {
+    "input": 23932,
+    "output": 634
+  }
+}

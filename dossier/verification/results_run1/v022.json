@@ -1,0 +1,26 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The claim gives the transition period as 1608–1659 and dates the Injo death to 1649. The Injo death is in 1649 (Injo 27), but the Hyojong Sillok source (wqa_10005008_001) is a Hyeonjong-era opening for Hyojong's death and the claim puts 1659 for the period end; the 1649 date for Injo's death does not appear in the cited texts and is only the claimant's own addition, while the 1659 date is not stated in any cited source. The cited texts contain no year at all for either death."
+    },
+    {
+      "type": "person_or_actor",
+      "detail": "The claim says Seonjo's 1608 death is covered by citations 1 and 2, but the source ids (wna_14102001_019 and woa_10002001_015) identify the king only as '上' with no name. The first is a Donggung order, and the second is the opening of a later reign's record; nothing in the texts names Seonjo or the year 1608."
+    },
+    {
+      "type": "other",
+      "detail": "Citation 4 is the Hyeonjong Sillok-style opening of the Hyojong reign, not a record of Hyojong's own death. The claim labels it as the 『효종실록』 and uses it for '仁祖大王薨'. In the source this wording describes Injo's death, which fits the claim, but the claim's phrasing ('효종실록에서') cannot be confirmed from the text itself, which shows no title. The 1659 end date for the transition period is therefore unsupported."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim implies a transition in terminology between 1608 and 1659 (from '昇遐/薨' to '升遐/薨'). The sources show only isolated usages and do not establish a period or trend."
+    }
+  ],
+  "reasoning": "The wording itself is confirmed. Citation 1 has '昇遐' inside the quoted 내전 하교, with a narrative frame by the Donggung. Citation 2 has '上薨' in narrative. Citation 3 (Injo Sillok) has '上升遐'. Citation 4 has '仁祖大王薨' at the opening of the Hyojong record. However, the claim also asserts years (1608, 1649, 1659) and a period boundary '1608–1659' that the cited texts never state: no year for Seonjo's death, none for Injo's, and Hyojong's death year does not appear. The sources do not even name Seonjo in citations 1 and 2. The claim's dates and its characterisation of a 'transition' therefore go beyond the sources, so only the term-usage part is supported.",
+  "usage": {
+    "input": 10107,
+    "output": 854
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "2.0.0",
+  "source_id": "src-encykorea-wonhaeng-uigwe",
+  "title": "원행을묘정리의궤(園幸乙卯整理儀軌)",
+  "source_type": "secondary",
+  "language": [
+    "ko"
+  ],
+  "url": "https://encykorea.aks.ac.kr/Article/E0040890",
+  "archived_url": null,
+  "author": "장계수",
+  "date": "2024",
+  "publisher_or_holder": "한국학중앙연구원, 한국민족문화대백과사전",
+  "source_db": "encykorea",
+  "source_record_id": "E0040890",
+  "rights": [
+    {
+      "content_layer": "secondary_text",
+      "rights_basis": "institution_terms",
+      "kogl_type": null,
+      "republish_mode": "excerpt",
+      "attribution_text": "[출처 : 원행을묘정리의궤 - 한국민족문화대백과사전]",
+      "rights_evidence": "V",
+      "note": "No KOGL type is attached to entry text. AKS grants free use under 저작권법 §24-2 only for entries in which it holds all economic rights; commercial use and derivatives are not addressed (research/reviews/reconciliation_sources_2026-12-04.md B12).",
+      "terms_url": "https://encykorea.aks.ac.kr/Guide/ContentUse",
+      "terms_checked_on": "2026-12-04",
+      "commercial_ok": "ask"
+    }
+  ],
+  "registry_provenance": {
+    "run_id": "20261204-schema_v2-port",
+    "created_at": "2026-12-04T23:00:00+09:00",
+    "ported_from": "research/data_model/fill_test/record_eulmyo_wonhaeng.json"
+  }
+}

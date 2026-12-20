@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The article, dated 정조 19년 윤2월 14일 (낙남헌 양로연), records 上 (정조) saying: \"壽考之化, 由於慈德。群老醉飽, 亦我慈宮之賜也。今日群老之稱觴上壽, 皆歸之慈宮也。\" This matches the quoted line (the claim's '취하고 배부른' follows the Korean gloss order; the original reads 醉飽). 정조 attributes the banquet's blessings to 慈宮, who is 혜경궁 given the date and context (the 회갑 and 화일곡 mention 慈宮 turning sixty). The claim's date, actor and attribution all match; the quote is a faithful paraphrase of the source, and the claim does not add details beyond it.",
+  "usage": {
+    "input": 6791,
+    "output": 281
+  }
+}

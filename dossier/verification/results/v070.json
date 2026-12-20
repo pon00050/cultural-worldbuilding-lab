@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source (정조 20년 11월 9일) has 上 (정조) telling 조심태: '城役所費, 幾近八十萬', i.e., the cost of the wall construction was nearly 800,000. The claim says the same, and the structured amount of 800000 matches '八十萬'. The claim notes the unit is not written, and the source indeed gives no unit. '같은 날' is consistent with the date header and the 1796 qualifier. '거의 80만에 가깝다' matches 幾近. Nothing in the claim goes beyond the source; the 냥 unit is flagged as contextual rather than asserted.",
+  "usage": {
+    "input": 1584,
+    "output": 226
+  }
+}

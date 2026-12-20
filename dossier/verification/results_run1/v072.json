@@ -1,0 +1,14 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The source article gives only the ganzhi day 辛未 and says nothing about the year. The claim's 1397 cannot be confirmed from the given text. The article ID and the 태조 12권 volume reference suggest a date in 1397, but the year is not stated."
+    }
+  ],
+  "reasoning": "The core content matches the source. On the 聖節 day (the emperor's birthday), the officials called 千歲 as the Crown Prince offered a cup. 태조 said that today is for wishing the emperor long life, asked whether it was proper to call 千歲 for himself, said he felt uneasy, and ordered it stopped from now on. The claim's 'emperor' and 'Ming' are consistent with 聖節 and 皇帝, though the source does not name Ming explicitly. The only element not shown in the source text is the year 1397, which is not stated in the passage. The omission of the Crown Prince offering the cup is harmless.",
+  "usage": {
+    "input": 1465,
+    "output": 327
+  }
+}

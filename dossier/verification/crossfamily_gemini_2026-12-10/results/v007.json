@@ -1,0 +1,34 @@
+{
+  "item": "v007",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 1529,
+    "candidatesTokenCount": 363,
+    "totalTokenCount": 5091,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1529
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 363
+      }
+    ],
+    "thoughtsTokenCount": 3199,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.05802,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "scope_overreach",
+      "detail": "The claim states broadly that 'the Sillok does not call this day completion' ('실록은 이 날을 \"완공\"이라 부르지 않는다'), which goes beyond what the single cited article can substantiate. The cited source is only article 3 of 5 from 정조 20년 9월 10일 (wva_12009010_003); while this entry itself mentions only the awarding of honors (施華城城役賞典) and does not describe the day as completion, it cannot prove what the other four entries of that day or other entries elsewhere in the Sillok say about this date."
+    }
+  ],
+  "reasoning": "The first sentence is fully supported by the cited Jeongjo Sillok entry (정조 20년 9월 10일 壬子, 3/5 기사, 1796): the original classical Chinese text states '施華城城役賞典' and records awards granted to 총리대신 우의정 채제공 (大虎皮一令) and others (조심태, 이유경, down to 工匠等, '竝頒賞有差'). However, the second sentence asserts universally that the Sillok as a whole does not call this day '완공'. Although this specific entry indeed only records the賞典 and uses no completion term, citing a single article out of five from that day—and without checking the rest of the Sillok—cannot support a negative generalization about the entire Sillok, making this a scope overreach."
+}

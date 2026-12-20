@@ -1,0 +1,34 @@
+{
+  "item": "v005",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 7204,
+    "candidatesTokenCount": 310,
+    "totalTokenCount": 9482,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7204
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 310
+      }
+    ],
+    "thoughtsTokenCount": 1968,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.05578,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim that the Sillok has no article on the commencement of construction (착공) or groundbreaking (개기, 開基) is not stated in or supported by either cited source. Although sillokwiki lists several linked Sillok articles, it does not assert that no 착공 or 개기 entry exists in the Sillok, and encykorea does not discuss Sillok coverage."
+    }
+  ],
+  "reasoning": "The first two sentences and the qualifier (1794) are directly supported by the two citations: Citation 1 (sillokwiki, 화성) states that construction began on 1794년(정조 18) 2월 28일, and Citation 2 (한국민족문화대백과사전, 화성성역의궤) describes the construction as spanning from 정조 18년(1794) 1월 to 정조 20년(1796) 8월, confirming that the start date differs across sources. However, the final sentence claiming that the Sillok contains no 착공 or 개기(開基) article goes beyond the provided sources, neither of which states or substantiates that negative claim."
+}

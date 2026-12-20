@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The original reads \"賜饌, 群老皆起舞, 呼千歲\", which matches the claim: food was bestowed, all the elders rose, danced, and shouted 千歲. The claim keeps 千歲 as written. The Korean translation renders it as 만세, but the classical text is the authority, so the claim is the more faithful reading. The article is the 낙남헌 양로연 entry for 윤2월 14일 (wva_11902114_002), which fits the stated date. The Gregorian conversion to 1795-04-03 is not obviously inconsistent, so I accept it.",
+  "usage": {
+    "input": 6498,
+    "output": 474
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "person_or_actor",
+      "detail": "The source says the photograph showing the 12-ryu myeollyugwan in imperial robes is of 순종 (「순종의 황제용 면복을 입은 사진」). The claim attributes it to 고종."
+    }
+  ],
+  "reasoning": "The source says no myeollyugwan relics survive today. It also says a photograph of a person in imperial myeonbok shows a 12-ryu crown. That matches the claim's first sentence and the 12류면 detail. But the source names 순종 as the wearer, not 고종, so the claim has the wrong person. The qualifier '1907/1910' (순종's accession in 1907 and the 1910 annexation) is not stated in the source, though it does not contradict it. Because the key actor is wrong, the claim is only partly supported.",
+  "usage": {
+    "input": 5700,
+    "output": 283
+  }
+}

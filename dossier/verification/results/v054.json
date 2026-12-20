@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The claim says the 영조서 의주 dates to 1438, but the date header places the article in 세종 10년 3월 19일, which is 1428 (선덕 3년). The qualifier 'when: 1428' contradicts the 1438 in the claim text."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim calls it '같은 산호' (the same shout), but the source gives no comparison. Nothing in the cited text indicates which other ritual's shout this matches."
+    }
+  ],
+  "reasoning": "The source (세종 10년 3월 19일, 1428) records the 예조's 영조서(迎詔書) 의주. The 산호 sequence it prescribes is 山呼萬歲, 山呼萬歲, 再山呼萬萬歲. The 司贊 cue is written 再山呼萬萬歲, and the performance is glossed 萬歲萬歲萬萬歲. So the content of the shout is supported, and the ritual is the one for receiving an imperial edict. The claim's year of 1438 conflicts with the source's 1428, so the date is wrong. The word '같은' (same) presupposes a comparison that this source does not make.",
+  "usage": {
+    "input": 8135,
+    "output": 408
+  }
+}

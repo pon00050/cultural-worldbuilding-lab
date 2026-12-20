@@ -1,0 +1,18 @@
+{
+  "verdict": "not_supported",
+  "problems": [
+    {
+      "type": "number",
+      "detail": "The claim says 'nearly 90만' (거의 90만), but the source reads 幾近八十萬 ('nearly 800,000', 80만). The stated figure is wrong."
+    },
+    {
+      "type": "number",
+      "detail": "The structured value gives 800000, which matches the source's 80만 but contradicts the claim's own 90만 wording. The claim is internally inconsistent."
+    }
+  ],
+  "reasoning": "Source (정조 20년 11월 9일): 上謂趙心泰曰 '城役所費, 幾近八十萬'. The speaker is 정조 and the date is the day the 의궤 was completed, so 'same day' and the actor are fine. The source also writes no unit, which matches the claim's note about 냥. But the claim's quoted amount, 90만, contradicts the source's 80만. The key number is wrong, so the claim is not supported.",
+  "usage": {
+    "input": 1584,
+    "output": 305
+  }
+}

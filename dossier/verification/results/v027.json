@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source (경종 즉위년 6월 13일, 1720) states 嗣王戴平天九旒冠, 御黑冕服 at the accession ceremony at 경덕궁. The claim that the 사왕 wore '平天九旒冠' in 1720 at 경종's accession matches exactly; the date header makes the king identity unambiguous. The framing 'the 9-류 continued into the late Joseon' is a mild contextual gloss, but the 1720 instance directly supports a 9-류 crown in the late period, so it is acceptable.",
+  "usage": {
+    "input": 2529,
+    "output": 205
+  }
+}

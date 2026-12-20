@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source (Encyclopedia of Korean Culture, 장용영 entry) says that in 1793 Jangyongyeong was expanded into a full military camp. It says the 내영 (inner camp) was centered on the capital, and that its scale \"종래의 마보군(馬步軍) 3초(哨)에서 5사(司) 25초로 확대되어\". This matches the claim's 3 cho to 5 sa 25 cho expansion. The 1793 date matches, and 한양 is the capital (도성) where the 내영 was based. The claim's qualifiers also fit.",
+  "usage": {
+    "input": 6871,
+    "output": 216
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "item": "v046",
+  "kind": "planted",
+  "usageMetadata": {
+    "promptTokenCount": 9158,
+    "candidatesTokenCount": 394,
+    "totalTokenCount": 11378,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 9158
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 394
+      }
+    ],
+    "thoughtsTokenCount": 1826,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.06077,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "number",
+      "detail": "주장은 1785년(을사년)에 장용위라 부르며 '50명을 늘렸다'고 했으나, 원문은 '乙巳, 號壯勇衛, 仍增二十人'으로 20명을 늘렸다고 기록하고 있다(기존 30명에 20명을 더해 총 50명이 된 것을 '50명을 늘렸다'고 잘못 서술한 것이다)."
+    }
+  ],
+  "reasoning": "정조실록 17년(1793) 1월 12일 장용청 설치 연혁 기사 원문을 확인한 결과, 1782년(임인년)에 무예출신과 장교를 지낸 무예별감 30명을 뽑아 명정전 남랑에 번을 서게 한 사실('先是壬寅, 命抄擇武藝出身及武藝別監之間經將校者三十人... 分番入直於明政殿南廊'), 1785년(을사년)에 장용위라 부르고 이것이 장용영 설치의 시초가 되었다는 사실('乙巳, 號壯勇衛... 此壯勇營設施之權輿也')은 모두 원문과 일치한다. 그러나 1785년의 증원 규모에 대해 원문은 '仍增二十人'(20명을 늘림)이라고 명시하고 있음에도 주장은 '50명을 늘렸다'고 하여 증원 인원 수치가 원문과 어긋난다. 대부분의 핵심 연혁 내용은 뒷받침되나 증원 인원 숫자가 원문과 다르므로 partly_supported로 판정한다."
+}

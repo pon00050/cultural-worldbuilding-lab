@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source (정조 19년 윤2월 14일, 낙남헌 양로연) states 樂作《與民樂令》 when the king takes his seat, and 樂作《洛陽春曲》 during the elders' bows at the opening and again at the close. The claim, that 《여민락령》 and 《낙양춘곡》 were played as ceremonial music, follows directly. The date matches the article ID and the day header. The claim does not say these were the only pieces played, so the other pieces (與民樂慢, 樂賓樂, etc.) do not contradict it.",
+  "usage": {
+    "input": 11853,
+    "output": 208
+  }
+}

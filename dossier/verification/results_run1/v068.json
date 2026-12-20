@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source (wva_11701012_003, the 1793 Jangyongyeong history article) says: 先是壬寅, 命抄擇武藝出身及武藝別監之間經將校者三十人, 分番入直於明政殿南廊; 乙巳, 號壯勇衛, 仍增二十人, 此壯勇營設施之權輿也. Notes confirm 壬寅 = 1782 and 乙巳 = 1785. The claim says 무예출신 등 30명 (\"등\" covers the 무예별감 who had served as officers), 명정전 남랑 번 근무, 1785 호칭 장용위 + 20 added, and that this was the beginning of the Jangyongyeong. All of this is stated. The \"1793\" dating of the article is supported by the article's coverage through 癸丑 (1793) events and its status as a history summary; this is a minor framing detail that does not contradict the source.",
+  "usage": {
+    "input": 13053,
+    "output": 327
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "item": "x010",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 7593,
+    "candidatesTokenCount": 256,
+    "totalTokenCount": 10383,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7593
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 256
+      }
+    ],
+    "thoughtsTokenCount": 2534,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.06463,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "세 건의 인용 실록 기사 모두 주장의 인물, 연도(1457, 1506, 1641 및 범위 1457/1641), 그리고 사망 표기(卒·死)와 인용 문구를 정확히 뒷받침한다. 세조 3년(1457) 10월 21일 기사에 노산군(단종)의 죽음이 '魯山聞之, 亦自縊而卒'로, 중종 1년(1506) 11월 8일 기사에 폐위된 왕(見廢之王) 연산군의 죽음이 교동 수직장 등의 보고를 통해 '初六日燕山君, 因疫疾而死'로, 인조 19년(1641) 7월 10일 기사에 폐출된(放廢) 광해군의 죽음이 '光海君以是月初一日乙亥, 卒于濟州圍內'로 기록되어 있다."
+}

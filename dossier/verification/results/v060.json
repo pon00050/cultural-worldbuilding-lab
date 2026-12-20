@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source (정조 19년 윤2월 14일) reads 分頒黃紬巾, 使群老繫杖頭, 各賜帛一段. The claim matches it: yellow silk cloths were distributed, the elders tied them to the heads of their staffs, and each received one length (段) of silk. The claim's 노란 명주 수건 renders 黃紬巾 accurately. 지팡이 머리 is a literal rendering of 杖頭 (the Korean translation says 손잡이). 한 단 for 一段 is faithful (the translation's 1필 is a looser rendering). The date matches the article header, 윤2월 14일 = 1795-04-03.",
+  "usage": {
+    "input": 6805,
+    "output": 245
+  }
+}

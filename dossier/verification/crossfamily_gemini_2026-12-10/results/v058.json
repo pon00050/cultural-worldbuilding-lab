@@ -1,0 +1,42 @@
+{
+  "item": "v058",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 2039,
+    "candidatesTokenCount": 447,
+    "totalTokenCount": 4960,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2039
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 447
+      }
+    ],
+    "thoughtsTokenCount": 2474,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.04993,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "place",
+      "detail": "The claim states that Hwaseong was built in Suwon ('수원에'), but the cited source only mentions '華城' and does not mention Suwon (水原)."
+    },
+    {
+      "type": "scope_overreach",
+      "detail": "The claim characterizes the project as building a fortress city ('성곽 도시 화성'), whereas the cited source only refers to '華城 城役' (fortress construction at Hwaseong) without describing it as a walled city."
+    },
+    {
+      "type": "date",
+      "detail": "The qualifier gives the date range '1794/1796', but the cited source (dated 1796-10-22 lunar) only states that the construction had already been completed in three years ('以已然之效言之, 華城 城役, 三年告成') and does not specify the start year (1794) or completion year (1796)."
+    }
+  ],
+  "reasoning": "The cited Jeongjo Sillok entry dated Jeongjo 20 (1796), 10th lunar month, 22nd day directly supports the second sentence: King Jeongjo ('上') stated to Yi Si-su that the Hwaseong fortress construction had been completed in three years ('華城 城役, 三年告成'), and the context (use of inner treasury savings and military funds) supports that it was a construction project carried out under Jeongjo. However, the first sentence and qualifier add external historical details not present in the source: the location 'Suwon' is not mentioned, '성곽 도시' goes beyond '華城 城役', and the exact span '1794/1796' is not stated in the text."
+}

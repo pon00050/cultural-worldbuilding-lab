@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "person_or_actor",
+      "detail": "The claim says 어영군 (御營軍), but the source says 禁衛軍 (금위군) for the troops whose 10+ 초 were taken off duty. 어영군 is wrong."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim says the cost was not covered by regular expenses but omits the qualification that this was thanks to 내탕 (the king's private treasury) savings, with the 40만 being part of that. The claim's wording 'their cost, 40만 of it, was raised by 정번' is a mild simplification, but it does not alter the main point."
+    }
+  ],
+  "reasoning": "The date 정조 20년 10월 22일 (1796) is correct, and the speaker is 정조 (上). The source states that the 화성 construction neither burdened the people nor used regular expenses, and that 40만 came from a 10-year 停番 of 10+ 哨. However, the source names the troops as 禁衛軍 (금위군), not 어영군 as the claim says. This is a wrong-actor error, so the claim is only partly supported.",
+  "usage": {
+    "input": 3115,
+    "output": 374
+  }
+}

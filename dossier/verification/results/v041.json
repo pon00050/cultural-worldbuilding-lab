@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim that the town's name changed 'one year before the wall was built' is not in the cited article. The article says nothing about when wall construction began or how it relates to the renaming, so the 1-year gap is an unsupported addition."
+    },
+    {
+      "type": "other",
+      "detail": "The claim's 장용외사 matches the 壯勇外使 in the source. The source also says a 判官 was appointed to assist, but this is only an omission and not an error."
+    }
+  ],
+  "reasoning": "The cited article, dated 정조 17년 1월 12일 丙午, supports the first sentence: 水原府 was renamed 華城, the 府使 was promoted to 留守, and he concurrently held 壯勇外使 and 行宮整理使. The date and the Gregorian conversion are consistent with the header. The second sentence, that the renaming came a year before the wall was built, is not in the source. The article contains no mention of wall construction or any timeline for it, so that part is an outside inference.",
+  "usage": {
+    "input": 5285,
+    "output": 342
+  }
+}

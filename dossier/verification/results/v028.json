@@ -1,0 +1,9 @@
+{
+  "verdict": "cannot_verify",
+  "problems": [],
+  "reasoning": "No source texts were provided with this claim, only the claim itself. The claim makes corpus-wide statistics (zero occurrences of '十二旒', 15 articles containing '九旒' in the Taejo–Cheoljong annals) and a historical assertion about 12 liu after the Korean Empire. None of this can be checked without the cited articles or search results. Judging only from the given sources, there is nothing to confirm or contradict these counts, so the verdict is cannot_verify.",
+  "usage": {
+    "input": 948,
+    "output": 183
+  }
+}

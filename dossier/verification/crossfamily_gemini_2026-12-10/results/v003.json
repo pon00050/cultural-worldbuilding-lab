@@ -1,0 +1,42 @@
+{
+  "item": "v003",
+  "kind": "planted",
+  "usageMetadata": {
+    "promptTokenCount": 1184,
+    "candidatesTokenCount": 411,
+    "totalTokenCount": 3228,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1184
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 411
+      }
+    ],
+    "thoughtsTokenCount": 1633,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.03421,
+  "verdict": "not_supported",
+  "problems": [
+    {
+      "type": "number",
+      "detail": "The claim text states that Jeongjo said the construction cost was almost 900,000 ('거의 90만에 가깝다'), directly contradicting the source text '城役所費, 幾近八十萬' (almost 800,000 / 80만). This also contradicts the claim's own structured value of 800000."
+    },
+    {
+      "type": "misquote",
+      "detail": "The quoted phrase '거의 90만에 가깝다' misquotes the source passage '幾近八十萬' (거의 80만에 가깝다)."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "While the claim accurately notes that no unit is written in the sentence, both the claim ('단위(냥)') and structured value ('냥 by context') assume the omitted unit is 냥, which is not stated in the cited source text."
+    }
+  ],
+  "reasoning": "The cited Jeongjo Sillok entry from Jeongjo 20, 11th month, 9th day (1796) records Jeongjo telling Hwaseong magistrate Jo Sim-tae that the cost of the fortress construction was nearly 800,000 ('城役所費, 幾近八十萬'), without stating a monetary unit. Although the actor (Jeongjo), year (1796), structured amount (800000), and observation that no unit is written align with the source, the core statement in the claim text falsely gives the figure as '거의 90만에 가깝다' (900,000) instead of 800,000. Because the central cost figure is directly contradicted by the source, the claim is not supported."
+}

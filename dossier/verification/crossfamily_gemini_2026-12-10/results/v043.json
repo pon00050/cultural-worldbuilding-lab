@@ -1,0 +1,42 @@
+{
+  "item": "v043",
+  "kind": "planted",
+  "usageMetadata": {
+    "promptTokenCount": 16164,
+    "candidatesTokenCount": 443,
+    "totalTokenCount": 19618,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 16164
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 443
+      }
+    ],
+    "thoughtsTokenCount": 3011,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.1003,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "number",
+      "detail": "The claim states exact counts across the Sillok—21 articles with 呼萬歲, consisting of 6 emperor/Ming-Qing ceremonies and events, 4 Chinese anecdotes/precedents, 9 songs/poems presented to kings, and 2 coup enthronement days—but the two cited articles only establish 2 instances of songs (가요) presented to kings."
+    },
+    {
+      "type": "scope_overreach",
+      "detail": "The claim generalizes over the entire Sillok period (1392–1863) and asserts that the rule restricting 萬歲 to the emperor held always and without exception for ceremonial 산호, whereas the cited sources only cover two dates (1460 and 1476) and contain welcoming songs rather than any survey of state ritual protocols."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "Neither cited source discusses the rule that 萬歲 was restricted to the emperor in ceremonial 산호 or provides evidence to rule out exceptions (nor do they verify or explain the claimed 2 coup enthronement cases)."
+    }
+  ],
+  "reasoning": "The two cited Sillok articles (Sejo 6/11/4 [1460] and Seongjong 7/1/10 [1476]) directly support the claim that 萬歲 (specifically '爭呼萬歲' in 李携's song to Sejo and 崔允濟's song to the queen, and '山呼萬歲' in 李仁佑's song to Seongjong) was used for Joseon royalty in literary expressions such as songs (가요) presented to the throne. However, the two articles provide no support for the corpus-wide count of 21 articles, the breakdown into 6, 4, 9, and 2 cases across 1392–1863, or the universal claim that the rule restricting 萬歲 to the emperor held without exception in ceremonial 산호."
+}

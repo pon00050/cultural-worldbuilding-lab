@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source reads 隨駕老人領議政洪樂性等十五人、士庶老人三百七十四人以次入庭, which matches the claim: 15 elders who accompanied the king, led by Yeonguijeong Hong Nak-seong, plus 374 sa-seo elders. The structured total of 389 is simply 15+374. The date 윤2월 14일 appears as the article's day (丙申) and the 낙남헌 banquet matches. The claim does not overreach, though it implies the 389 are all attendees, which is how the source describes those entering the courtyard.",
+  "usage": {
+    "input": 6577,
+    "output": 212
+  }
+}

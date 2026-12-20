@@ -1,0 +1,29 @@
+{
+  "item": "v074",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 4741,
+    "candidatesTokenCount": 150,
+    "totalTokenCount": 5778,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4741
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 150
+      }
+    ],
+    "thoughtsTokenCount": 887,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.02978,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The cited Encyclopedia of Korean Culture (한국민족문화대백과사전) entry for 장용영 states verbatim in its definition section: '조선 후기 1793년(정조 17)에 왕권 강화를 위해 설치한 군영(軍營).' The body text likewise states that in 1793 it was expanded into a military camp (군영) and that its purpose was strengthening royal authority (왕권 강화). The date 1793 in the qualifier and structured value matches the source."
+}

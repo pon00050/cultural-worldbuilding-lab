@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-con-cheonse-manse#c014",
+  "statement": "1774년 1월 2일(영조 50), 집경당에서 備堂 대신들이 앞에 나와 千歲를 부르고 모든 신하가 따라 부르자, 영조는 '殿上에서 어찌 呼嵩의 일이 있는가'라고 물었다. 대신들은 '옛날에는 전상에서 모두 萬歲를 불렀다(古有殿上, 皆呼萬歲)'고 대답했다. 기사는 '옛날'이 중국인지 조선인지 밝히지 않는다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The date header gives 영조 50년 1월 2일 (1774). The 원문 says the king went to 集慶堂, and 備堂諸大臣 came forward and called 千歲, after which 諸臣皆呼千歲. The king asked 殿上豈有呼嵩之事, and 大臣 replied 古有殿上, 皆呼萬歲. All of this matches the claim. The article gives no indication whether 古 means Chinese or Korean precedent, so the claim's final remark is accurate. The date is the lunar date with the Western year attached, which is consistent with the header.",
+  "usage": {
+    "input": 3384,
+    "output": 632
+  },
+  "served_by": "claude-opus-5-5"
+}

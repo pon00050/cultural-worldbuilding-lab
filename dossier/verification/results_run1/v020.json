@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The claim says the split into 내영 and 외영 happened in 1788 (while the qualifier says 1793). Citation 1 puts the expansion into a full 군영 and the 내영/외영 division in 1793. Citation 2 is internally inconsistent: it says the 1788 reorganization was 'greatly reorganized, split into 내영 and 외영', but later states the 내영 and 외영 were established in 1793 (정조 17). The 1788 date for the split conflicts with the claim's own qualifier of 1793 and is contradicted by Citation 1 and by the detailed section of Citation 2."
+    },
+    {
+      "type": "place",
+      "detail": "The 내영 in 한성 and the 외영 in 수원 are supported (Citation 2: 내영 in 한성부; 외영 centered on 수원부/화성), though the 외영 was set up when 수원 was raised to 유수부 in 1793."
+    }
+  ],
+  "reasoning": "The structural division into 내영 in the capital and 외영 in 수원 is well supported by both sources. The date is the problem. Citation 2's overview says that 장용영 was established in 1788 and that it was 'divided into 내영 and 외영' at that time, which on its face supports the claim. However, its detailed section and Citation 1 both place the creation of the 내영 and 외영 in 1793, when 수원 became 유수부 and the 장용영 expanded. The claim's qualifier also says 1793, so the sentence's '1788' conflicts with its own qualifier. The date is thus only partly supported; the structure is supported but the year of the division is wrong or ambiguous.",
+  "usage": {
+    "input": 11478,
+    "output": 554
+  }
+}

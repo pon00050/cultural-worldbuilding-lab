@@ -1,0 +1,29 @@
+{
+  "item": "x034",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 7651,
+    "candidatesTokenCount": 152,
+    "totalTokenCount": 8594,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7651
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 152
+      }
+    ],
+    "thoughtsTokenCount": 791,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.0371,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Every element of the claim and its qualifier (1802) is directly supported by the cited 우리역사넷 article on Jangyongyeong: it states that Jangyongyeong was abolished after Jeongjo's death in 1802 (Sunjo 2), that following the abolition of public slaves in 1801 Jangyongyeong was made to cover the resulting fiscal shortfall, and that one year later Chief State Councilor Sim Hwan-ji proposed its abolition, the state councilors agreed, and Grand Queen Dowager Jeongsun ordered its abolition."
+}

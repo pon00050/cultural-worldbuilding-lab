@@ -1,0 +1,17 @@
+{
+  "ref": "cwl-grp-jangyongyeong#c019",
+  "statement": "1793년 1월 12일(양력 1793-02-22) 수원부의 이름을 화성으로 고치고, 부사를 유수로 올려 장용외사와 행궁정리사를 겸하게 하고 판관 1명을 두어 돕게 했다. 같은 날 장용영 병방을 장용사로 고치고 도제거를 두어 호위대장 합청에 속하게 했다.",
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "reversal",
+      "detail": "The source says 置都提擧, 以扈衛大將合廳屬之: the 호위대장's office is merged and attached under the new arrangement (국역: '호위 대장의 관청을 합해서 그를 소속시켰다'). The claim's '도제거를 두어 호위대장 합청에 속하게 했다' reads as the reverse, with the new office placed under a 호위대장 '합청'. It also treats 合廳 as a noun when it describes the act of merging. Citation 3's gloss repeats this misreading."
+    }
+  ],
+  "reasoning": "The date header (정조 17년 1월 12일 丙午) matches the claimed date, and the KASI conversion to 1793-02-22 is consistent. These parts are stated verbatim in the 원문: 改號水原府爲華城; 陞府使爲留守, 兼壯勇外使、行宮整理使, 置判官一員佐之; and 改壯勇營兵房爲壯勇使, 置都提擧. The only problem is the last clause. In the source, the 호위대장 office is the one merged and made subordinate. The claim's wording reverses that relationship, so the claim is only partly supported.",
+  "usage": {
+    "input": 13286,
+    "output": 929
+  },
+  "served_by": "claude-opus-5-5"
+}

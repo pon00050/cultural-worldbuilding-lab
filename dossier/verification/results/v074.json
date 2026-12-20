@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source's definition reads: \"조선 후기 1793년(정조 17)에 왕권 강화를 위해 설치한 군영(軍營)\". This matches the claim word for word, including the date 1793 (정조 17), the purpose of strengthening royal authority, and the type (군영). The body text also says the unit was expanded into a full 군영 in 1793 and that its purpose was 왕권 강화. The body notes a precursor, 장용위, set up in 1785, but that does not contradict the 1793 establishment of the 군영 itself.",
+  "usage": {
+    "input": 6894,
+    "output": 204
+  }
+}

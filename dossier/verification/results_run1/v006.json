@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source text says 犒饋華城役匠手, 遣承旨勞問 under the day 庚寅 of 정조 20년 8월 18일. 犒饋 means feasting or rewarding with food, which matches '음식을 내려 위로하고'. 匠手 means artisans or craftsmen; the claim's '일꾼들' is a slight broadening, but it is consistent with 役匠手 (those engaged in the construction work). 遣承旨勞問 matches '승지를 보내 노고를 물었다'. The date is 정조 20 (1796), 8th month, 18th day, matching the source article ID and the 庚寅 day ganji. The Gregorian conversion to 1796-08-18 is not obviously inconsistent, and lunar 8/18 of 1796 would fall around late September, so the claim's '8월 18일' reads as the lunar date as given in the qualifiers. All elements are supported.",
+  "usage": {
+    "input": 1258,
+    "output": 327
+  }
+}

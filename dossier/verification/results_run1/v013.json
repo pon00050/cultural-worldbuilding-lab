@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The original text of the 윤2월 13일 (乙未) entry gives the sequence: 女執事唱山呼, 上拱手加額曰千歲, 唱山呼, 曰千歲, 唱再山呼, 曰千千歲. So the king himself called 千歲, 千歲, 千千歲 on the female attendant's cues. The next line reads 凡呼千歲, 命婦及女官以下, 皆於立位齊聲應之. That matches the claim that the 명부 and 여관 and those below responded together from where they stood. The occasion is the 진찬 at 봉수당 for 혜경궁, and the date matches 윤2월 13일. One nuance: the 산호 cues were chanted by the 여집사, but the king made the cries, so the claim does not overstate this.",
+  "usage": {
+    "input": 28816,
+    "output": 633
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "item": "v004",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 7584,
+    "candidatesTokenCount": 236,
+    "totalTokenCount": 13322,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7584
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 236
+      }
+    ],
+    "thoughtsTokenCount": 5502,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.10882,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The authoritative date header establishes the date as Jungjong year 1 (1506), 9th lunar month, 2nd day (戊寅), which is also confirmed internally by the accession edict ('乃於今月初二日, 卽大位于景福宮'). The classical Chinese text recounts the Jungjong Restoration (중종반정), Jinseong Daegun's accession at Gyeongbokgung's Geunjeongjeon, and his promulgation of the accession amnesty edict ('卽位于景福宮勤政殿, 受百官賀, 頒赦 ... 故玆敎示, 想宜知悉'), immediately followed by '庭臣咸呼萬歲, 歡聲雷騰' (all court officials in the courtyard shouted '萬歲'). The leading '예외:' acts as a structural label for the 'variation' field relative to a parent rule outside this excerpt rather than a standalone historical assertion, and every factual element of the claim is directly supported by the source."
+}

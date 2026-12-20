@@ -1,0 +1,38 @@
+{
+  "item": "v022",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 7271,
+    "candidatesTokenCount": 478,
+    "totalTokenCount": 10219,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7271
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 478
+      }
+    ],
+    "thoughtsTokenCount": 2470,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.06603,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The claim and qualifier state the transitional period ends in 1659 ('1608–1659년', '1608/1659'), but 1659 is not mentioned in any of the cited sources, which only cover 1608 and 1649."
+    },
+    {
+      "type": "scope_overreach",
+      "detail": "Defining 1608–1659 as the '전환기' (transitional period) goes beyond the cited texts. The four articles show mixed usage of '昇遐' and '薨' for Seonjo (1608) and Injo (1649), but provide no evidence regarding prior usage before 1608 or subsequent usage in/after 1659 to establish those boundaries."
+    }
+  ],
+  "reasoning": "The specific textual examples in the claim are directly supported by the four cited Veritable Records entries: for Seonjo in 1608, Citation 1 (Seonjo Sillok, 1608-02-01) uses '昇遐' inside the quoted Inner Palace edict ('內殿下敎曰: 卽刻, 上在正寢昇遐。') and Citation 2 (Gwanghaegun Ilgi, 1608-02-01) uses '上薨' in a narrative entry; for Injo in 1649, Citation 3 (Injo Sillok, 1649-05-08) records '上升遐' and Citation 4 (Hyojong Sillok, 1649-05-08) records '仁祖大王薨'. However, the broader periodization '전환기는 1608–1659년이다' (and qualifier '1608/1659') goes beyond the provided sources, as there is no citation for 1659 and no evidence establishing 1608 and 1659 as the start and end boundaries of a transitional period."
+}

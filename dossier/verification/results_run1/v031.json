@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source says: 前一日, 尙寢帥其屬, 設慈宮座於行宮內殿北壁南向. This matches the claim that on the previous day the 상침 set up the 자궁's seat on the north wall of the 행궁 inner hall, facing south. 慈宮 is the term for 惠慶宮 here, since the article opens with the banquet for 惠慶宮 and later 慈宮 is addressed as 惠嬪邸下. The dating is also consistent: the article is dated 윤2월 13일 (乙未), and the claim's 'previous day' is relative to that. The Gregorian date 1795-04-02 is accepted. The claim leaves out that the 상침 led his subordinates, but that omission does not make it wrong.",
+  "usage": {
+    "input": 14933,
+    "output": 272
+  }
+}

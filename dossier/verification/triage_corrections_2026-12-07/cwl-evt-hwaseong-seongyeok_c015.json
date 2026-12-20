@@ -1,0 +1,13 @@
+{
+  "ref": "cwl-evt-hwaseong-seongyeok#c015",
+  "statement": "김균태(2009)는 화성성역의궤에 근거해 처음 세운 예산이 831,705냥, 추가된 예산이 41,812냥으로 도합 873,517냥이라고 쓰고, 실제 지출인 '실입'의 총계는 약 '804.963냥'(원문 표기)이라 하며, 부편3에 따로 기록된 비용이 약 55,734냥이고 이를 합하면 약 860,679냥이라고 쓴다.",
+  "checked_against": "page image (p.184)",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "§2.2 on the page prints every figure as the claim gives it: initial budget 831,705냥, added budget 41,812냥, total 873,517냥. The page defines 실입 as the actual expenditure recorded in the 의궤. Its total is printed as '약 804.963냥', with a period, and the claim reproduces that as the original's notation. 부편3 records a separate amount of about 55,734냥, and the combined figure is about 860,679냥. The claim's attribution to 김균태(2009) rests on the citation metadata, and the page header (논문집 제9권 6호, 2009.12) is consistent with it. One aside on the source itself: 804,963 + 55,734 is 860,697, not 860,679, so the source's own sum appears to contain a digit transposition. The claim only reports what the source states, so this does not count against it.",
+  "usage": {
+    "input": 3878,
+    "output": 637
+  },
+  "served_by": "claude-opus-5-5"
+}

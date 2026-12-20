@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-con-hung-seungha#c014",
+  "statement": "고종(1919년 1월 21일)과 순종(1926년 4월 25일)의 죽음은 순종실록부록의 날짜 기사에서 '薨'으로 적혔고, 고종의 애책문에는 '昇遐'가 쓰였다. 한국민족문화대백과사전은 고종실록과 순종실록이 1927년 4월부터 1935년 3월까지 이왕직의 주관으로 편찬되었다고 적고, 순종실록은 일제강점기에 일본인이 간여해 '사실이 왜곡되었을 위험이 있다'고 하며, 그 부록은 조선왕조 멸망 후의 기사이므로 '엄밀한 의미에서는 실록이라 할 수 없다'고 한다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Citation 1, a 순종실록부록 article dated 순종 12년 1월 21일 (1919), reads 太王殿下薨于德壽宮之咸寧殿. Citation 2, dated 순종 19년 4월 25일 (1926), reads 薨于昌德宮之大造殿. Both deaths are therefore recorded with '薨' on dates matching the claim. Citation 3 is the 고종 애책문, which contains '昇遐于慶運宮之咸寧殿'. The 한국민족문화대백과사전 entry says 순종실록 was compiled together with 고종실록 from 1927년 4월 1일 to 1935년 3월 31일 under 이왕직. It warns of a risk of distortion because Japanese were involved during the colonial period, and says the 부록 cannot strictly be called 실록 because it covers events after the dynasty's fall. Every part of the claim is stated in the sources.",
+  "usage": {
+    "input": 19888,
+    "output": 761
+  },
+  "served_by": "claude-opus-5-5"
+}

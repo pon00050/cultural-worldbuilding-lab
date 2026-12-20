@@ -1,0 +1,29 @@
+{
+  "item": "x035",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 9450,
+    "candidatesTokenCount": 194,
+    "totalTokenCount": 11257,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 9450
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 194
+      }
+    ],
+    "thoughtsTokenCount": 1613,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.05545,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Every element of the claim is directly supported by the cited 우리역사넷 article on 장용영. Section 2 states verbatim that 장용위 underwent continuous troop reinforcement and became 장용영 in 1788 (정조 12). Section 3 states that the troops of 장용영 established in 1788 were filled by reducing and adjusting troops from 오군영 and other military units, specifically noting that 용호영 transferred 100 reduced troops to 장용영 in 1791 (정조 15) and 호위청 was transferred to 장용영 in 1793 (정조 17). The qualifier range 1788/1793 accurately reflects these dates."
+}

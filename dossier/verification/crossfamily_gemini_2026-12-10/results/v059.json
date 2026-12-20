@@ -1,0 +1,29 @@
+{
+  "item": "v059",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 7651,
+    "candidatesTokenCount": 183,
+    "totalTokenCount": 8619,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7651
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 183
+      }
+    ],
+    "thoughtsTokenCount": 785,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.03747,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Citation 1 (한국민족문화대백과사전) explicitly states that Jeongjo created Jangyongwi in 1785 as a dedicated royal guard unit ('정조는 ... 1785년에 장용위(壯勇衛)라는 국왕 호위의 전담부대를 창설하였다') and placed elite royal guards from the military examination under it ('그 아래에 무과 출신의 정예 금군을 두어'). Citation 2 (우리역사넷) corroborates the 1785 founding of Jangyongwi as Jeongjo's royal guard unit. All elements of the claim and the 1785 qualifier are directly supported by the provided sources."
+}

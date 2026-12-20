@@ -1,0 +1,29 @@
+{
+  "item": "v021",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 1945,
+    "candidatesTokenCount": 199,
+    "totalTokenCount": 3436,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1945
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 199
+      }
+    ],
+    "thoughtsTokenCount": 1292,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.0282,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "정조실록 정조 20년(1796년) 11월 9일(경술) 기사 원문에 '《華城城役儀軌》 成'이라 되어 있고, 이어 정조(上)가 화성유수 조심태에게 '此書刊行, 使擧世人, 曉然知城役本末, 可也'라고 명한 내용이 그대로 확인된다. 책이 이루어졌으나 아직 간행 전 단계에서 간행을 명하고 있으므로 원고가 완성되었다는 서술은 원문의 맥락에서 직접 도출되며, 날짜(음력 1796년 11월 9일, 양력 1796-12-07)와 발언 주체 및 내용 모두 사료와 일치한다."
+}

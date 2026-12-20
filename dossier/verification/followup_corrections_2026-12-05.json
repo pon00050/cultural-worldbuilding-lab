@@ -1,0 +1,315 @@
+{
+  "cwl-con-cheonse-manse#c009": {
+    "verdict": "supported",
+    "problems": [],
+    "reasoning": "세 인용문이 주장의 세 사례를 각각 뒷받침한다. (1) 영조실록 42년 8월 27일(1766)의 숭정전 진연 의식에서는 찬의가 산호를 외치자 왕세손 이하 참연 제신이 공수가액하고 千歲, 千歲, 千千歲를 부른다. (2) 정조실록 18년 1월 1일(1794)에 편전에서 추은 가자된 321명이 모두 千歲를 불렀고, 上이 그 자리에 있었다. (3) 정조실록 19년 윤2월 13일(1795) 봉수당 진찬에서 上이 공수가액하고 千歲, 千歲, 千千歲를 불렀고, 대상은 혜경궁(慈宮)이다. 날짜, 인원수, 행위자, 장소가 모두 원문과 일치한다. 첫 문장의 일반화('18세기 조정의 산호는 千歲')도 이 세 사례에 비추어 과도하지 않다.",
+    "usage": {
+      "input": 25190,
+      "output": 1016
+    },
+    "served_by": "claude-sonnet-5-5"
+  },
+  "cwl-con-cheonse-manse#c010": {
+    "verdict": "supported",
+    "problems": [],
+    "reasoning": "원문에 乙未(16일)에 배극렴·조준 등이 태조 저택에 나아갔고, '至晩'에 극렴 등이 문을 밀치고 내정으로 들어왔다고 되어 있다. 이어 '百官羅拜, 擊皷呼萬歲'라 하여 백관이 늘어서 절하고 북을 치며 만세를 불렀다고 하였으니, 이는 사저에서 있었던 일로 읽힌다. 태조는 '固拒'하며 응하지 않았고, '至是日'(17일 丙申)에 이르러서야 마지못해 수창궁에 가서 즉위하였다. 날짜 대응(16일 乙未, 17일 丙申)도 원문과 일치한다. 청구문의 '저녁'은 '至晩'(국역은 '해 질 무렵')에 해당하며, '아직 왕위를 받아들이지 않은 때'도 원문에 직접 나온다. 과장이나 오류는 확인되지 않는다.",
+    "usage": {
+      "input": 32332,
+      "output": 375
+    },
+    "served_by": "claude-sonnet-5-5"
+  },
+  "cwl-evt-nangnamheon-yangnoyeon#c008": {
+    "verdict": "supported",
+    "problems": [],
+    "reasoning": "원문에 '上曰: 予當爲群老興。 設座榻於幄次之前, 以示尊年之意'라 되어 있어 정조의 말, 악차 앞 좌탑 설치, 노인을 높이는 뜻이 모두 확인된다. 이어서 '通禮跪, 啓請爲群老興, 上興立於榻上, 還陞座'라 하여 통례가 꿇어앉아 청하고, 임금이 탑 위에서 일어섰다가 자리로 돌아온 것도 일치한다. 날짜 헤더도 정조 19년 윤2월 14일 丙申이며, 1795-04-03 환산은 모순이 없다. 행위자와 순서에도 어긋나는 점이 없다.",
+    "usage": {
+      "input": 12550,
+      "output": 520
+    },
+    "served_by": "claude-sonnet-5-5"
+  },
+  "cwl-grp-jangyongyeong#c016": {
+    "verdict": "partly_supported",
+    "problems": [
+      {
+        "type": "date",
+        "detail": "The claim dates the abolition to 1802 (순조 2). The source gives no explicit year for the abolition. It only says the proposal came 'one year after' the 1801 abolition of public slaves, so 1802 is an inference for the proposal. The source also says Jangyongyeong was on course to be abolished with Jeongjo's death in 1800."
+      },
+      {
+        "type": "unsupported_inference",
+        "detail": "The claim says Jangyongyeong was abolished in 1802 with Sunjo 2 as the year. The source gives only a relative timing ('1년 뒤' for Sim Hwanji's proposal), not the date of the order itself, so the year of the actual abolition is not directly stated."
+      }
+    ],
+    "reasoning": "The source supports the main points: after the 1801 public-slave abolition, the resulting revenue shortfall was covered by Jangyongyeong. One year later Yeonguijeong Sim Hwanji raised abolition. The 의정 agreed, and Queen Dowager Jeongsun ordered it. The 1802 year is not stated; it is only derivable from '1년 뒤' for the proposal, and it is not explicitly tied to the abolition order. The claim therefore stretches slightly beyond the source, and I rate it partly supported.",
+    "usage": {
+      "input": 8145,
+      "output": 439
+    },
+    "served_by": "claude-sonnet-5-5"
+  },
+  "cwl-grp-jangyongyeong#c016 (after adding the 1802 citation)": {
+    "verdict": "supported",
+    "problems": [],
+    "reasoning": "The 우리역사넷 page says 장용영 was abolished in 1802 (순조 2) after Jeongjo's death, by the 심환지 faction. Section 5 says that when 공노비 was abolished in 1801 (순조 1), the resulting fiscal shortfall was covered by 장용영. It says that a year later 영의정 심환지 raised the abolition, that the 의정들 agreed, and that 대왕대비 정순왕후 김씨 ordered it. Every element of the claim matches the source, and the claim attributes these details to 우리역사넷, as the text itself does. The 1802 date comes from the page's overview, and \"1년 뒤\" after 1801 is consistent with it.",
+    "usage": {
+      "input": 11913,
+      "output": 257
+    },
+    "served_by": "claude-sonnet-5-5"
+  },
+  "cwl-con-cheonse-manse#c011": {
+    "verdict": "partly_supported",
+    "problems": [
+      {
+        "type": "number",
+        "detail": "The central count (21 dated articles, 25 occurrences, with 총서 1 and 오례 2 excluded) and the category tallies (6–7, 2–4, 8–11, 2) cannot be checked. The three cited articles are the only sources given, and none contains a corpus-wide tally. The 반정 즉위일 and 황제·명청 의례 categories are not backed by any cited article."
+      },
+      {
+        "type": "other",
+        "detail": "Citation 2 (성종 7년 1월 10일, 1476) is not a 병풍 시문. It is a 가요 that 기로, 유생 and 기녀 offered when the king returned from the 종묘 부묘 ceremony. The claim's '1475·1476년 병풍 시문' is not matched by this source, and no 1475 article is cited."
+      },
+      {
+        "type": "unsupported_inference",
+        "detail": "The claim says the 萬歲 in the 1476 text 'belongs to a Chinese ruler's anecdote' (중국 군주의 고사). In the source, 山呼萬歲獻瑤觴 and 共呼嵩而神祝 are performed by elders for the king's ceremony. The text never mentions a Chinese ruler's story, so the classification is not supported."
+      },
+      {
+        "type": "unsupported_inference",
+        "detail": "For the 1429 「가성덕」, the source places 三呼萬歲 right after 事大惟謹, and the surrounding lines are about the emperor and the tribute-bearing envoys. A reading toward the emperor is plausible. The text does not state the addressee, so the claim that the 萬歲 is 'directed at the emperor' is an interpretation. It is reasonable but not explicit."
+      },
+      {
+        "type": "scope_overreach",
+        "detail": "The general rule '萬歲는 황제에게만' and its being 'mostly true for ritual 산호' rest on the whole corpus and on 6–7 ritual cases that are not cited. Only the second part, that 萬歲 was also used for the Joseon king in 가요·시부, is shown, by the 1460 article (爭呼萬歲 for 세조) and by the 1476 article."
+      }
+    ],
+    "reasoning": "Citation 1, the 1460 세조 gayo, supports the statement that 萬歲 was used for the Joseon king in songs offered to him. Citation 3 matches the 1429 악장 as an 연향 song containing 三呼萬歲 in the 事大 passage, so that part is acceptable. The corpus-wide counts and the classification into categories cannot be verified from the supplied sources. Citation 2 is mischaracterized, since it is a 1476 가요 and not a 병풍 text, and nothing in it concerns a Chinese ruler's anecdote. The claim is therefore only partly supported.",
+    "usage": {
+      "input": 28726,
+      "output": 1624
+    },
+    "served_by": "claude-sonnet-5-5"
+  },
+  "cwl-con-cheonse-manse#c011 (after adding the screen citations)": {
+    "verdict": "cannot_verify",
+    "problems": [
+      {
+        "type": "number",
+        "detail": "The counts (21 articles / 25 occurrences, with 총서 1 and 오례 2 excluded) and the category sizes (6–7, 2–4, 8–11, 2) come from a search of the whole 태조–철종실록. Only five articles are cited, so none of these totals can be checked."
+      },
+      {
+        "type": "unsupported_inference",
+        "detail": "The category '반정 즉위일 2건' and the other ritual/event cases (황제·명청 관련 의식과 사건) have no cited article. The general rule that '萬歲는 황제에게만' fits 의례의 산호 '대체로' also rests on articles not provided."
+      },
+      {
+        "type": "other",
+        "detail": "The cited articles show only the borderline cases and the king-directed songs. They do not show that these are the only cases, or that the ranges arise from exactly three articles."
+      }
+    ],
+    "reasoning": "The cited articles back the examples. Citation 1 (세조 6년) has 爭呼萬歲 in songs offered to 세조. Citation 2 (성종 7년 1월 10일) has 山呼萬歲 in a 기로 가요 to 성종, so 萬歲 was used for the Joseon king in songs. Citation 3 (세종 11년 「歌聖德」) has 三呼萬歲 followed by 事大惟謹, in a song for 연향 whose 萬歲 passage is about 사대 toward the emperor. Citation 4 (성종 6년 11월 27일) has 傳呼萬歲 in a poem about 宋 康王, a Chinese ruler's anecdote on a 병풍 made for the king. Citation 5 (성종 7년 10월 21일) has 軍士皆呼萬歲 in the 唐 玄宗 anecdote. The ranges are internally consistent, since the three borderline articles can shift the totals by 1, 2 and 3. The central quantitative claims cover the whole corpus, however, and the needed articles are missing. Only the qualitative examples can be confirmed, so the claim cannot be verified as a whole.",
+    "usage": {
+      "input": 77506,
+      "output": 2352
+    },
+    "served_by": "claude-sonnet-5-5"
+  },
+  "cwl-con-cheonse-manse#c012": {
+    "verdict": "partly_supported",
+    "problems": [
+      {
+        "type": "unsupported_inference",
+        "detail": "The claim that the 산호 changed from 千歲 to 萬歲 with the proclamation of the Korean Empire is not stated in the cited source. The source gives only the 1897 chant and says nothing about an earlier 千歲 chant, so the 'change' is an unsupported comparison."
+      },
+      {
+        "type": "unsupported_inference",
+        "detail": "The claim that the 1927–1935 이왕직 compilation of the 고종실록 and 순종실록 may have shaped the wording is not in the cited source. It is speculation about the compilers' viewpoint with no basis in the article."
+      },
+      {
+        "type": "other",
+        "detail": "The source says the chant was led by 심순택 with the officials, and that the 12th day (10월 12일 in the lunar calendar, 陽曆 1/3 per the header) is the date. The 1897-10-12 date is the lunar date. The claim does not mark this as lunar, but the quotation and the event itself match."
+      }
+    ],
+    "reasoning": "The ceremony and the chant 山呼萬歲, 山呼萬歲, 再山呼萬萬歲 at Gojong's enthronement on 고종 34년 10월 12일 are directly supported by the source. The claim then adds two things the source does not contain: a shift from 千歲 to 萬歲 with the proclamation of the empire, and a comment on the 이왕직 compilers' perspective. Both are outside the cited text, so the claim is only partly supported.",
+    "usage": {
+      "input": 2201,
+      "output": 502
+    },
+    "served_by": "claude-sonnet-5-5"
+  },
+  "cwl-con-cheonse-manse#c013": {
+    "verdict": "supported",
+    "problems": [],
+    "reasoning": "The source is dated 고종 31년 2월 7일 (1894), a 외진연 at 康寧殿, and contains '王世子及在位者三叩頭山呼千歲, 再山呼千千歲', so the quoted span, date and event match. The 1894 date fits the header. The claim that 산호 was 千歲 for 고종 is directly shown by the passage (the participants shout 千歲 and 千千歲 at the king's banquet). The final sentence about the 이왕직 compilation in 1927–1935 and the possible influence of the compilers' perspective is background commentary, not a claim about the cited event. It is hedged with 'may have been reflected' and is not contradicted by the source. The core factual claim is supported.",
+    "usage": {
+      "input": 5865,
+      "output": 262
+    },
+    "served_by": "claude-sonnet-5-5"
+  },
+  "cwl-con-hung-seungha#c007": {
+    "verdict": "partly_supported",
+    "problems": [
+      {
+        "type": "unsupported_inference",
+        "detail": "The sources only give the three wordings. Nothing in them says that 卒·死 were used 'instead of' the royal term (崩 etc.), or that this was a convention for deposed kings. That general rule is the claim's own gloss."
+      },
+      {
+        "type": "other",
+        "detail": "The 魯山君 article does not say he is 단종. The date header and the title 魯山君 make this identification reasonable, but it comes from outside the cited text."
+      }
+    ],
+    "reasoning": "The three quoted wordings are confirmed. Sejo 3/10/21 (1457) has 魯山聞之, 亦自縊而卒. Jungjong 1/11/8 (1506) has 燕山君, 因疫疾而死. Injo 19/7/10 (1641) has 光海君...卒于濟州圍內, so '卒于濟州' is an accurate abbreviation. The dates and the persons match. The weak part is the general statement that deposed kings' deaths were written with 卒·死 in place of the official royal term. The sources show only these instances. They do not state the contrast with 崩 or 薨, so the generalization goes beyond them.",
+    "usage": {
+      "input": 11435,
+      "output": 964
+    },
+    "served_by": "claude-sonnet-5-5"
+  },
+  "cwl-con-hung-seungha#c008": {
+    "verdict": "partly_supported",
+    "problems": [
+      {
+        "type": "unsupported_inference",
+        "detail": "The claim says the same death was written as '卒' in a 1457 article, but the only source supplied is the 1900 Gojong article. No 1457 entry is given, so the '卒' half cannot be checked."
+      },
+      {
+        "type": "other",
+        "detail": "The phrase '丁丑十月, 端廟昇遐' is not the author's own wording. It sits inside the 상언 of the 幼學 嚴柱鎬 and others, which the 장례원경 reported. The claim attributes it to a 'Daehan Jeguk-era writing', which is roughly right, but the speaker is not stated."
+      }
+    ],
+    "reasoning": "The 1900 (고종 37, 광무 4) article does contain '丁丑十月, 端廟 昇遐' in the 엄주호 상언, and the Korean translation reads 'in 정축년(1457) 10월 단종께서 세상을 떠나자'. That part is supported, and the quoted span matches the original apart from spacing. Calling the king 端廟 matches the claim's framing of the restored 단종. The contrast with '卒' in a 1457 entry rests on a text that is absent from the sources. That part is unsupported by what was provided, so the claim as a whole is only partly supported.",
+    "usage": {
+      "input": 8885,
+      "output": 432
+    },
+    "served_by": "claude-sonnet-5-5"
+  },
+  "cwl-con-hung-seungha#c009": {
+    "verdict": "partly_supported",
+    "problems": [
+      {
+        "type": "other",
+        "detail": "The claim says the 고종실록 and 순종실록 (with appendices) were compiled in 1927–1935 by the 이왕직 under Japanese rule. None of the cited texts mention the compilers, the compilation years, or the 이왕직, so this part cannot be checked against the sources."
+      },
+      {
+        "type": "unsupported_inference",
+        "detail": "The suggestion that the compiler's viewpoint shaped the choice of terms is not in the sources. It is hedged ('could have'), but it rests on the unsourced compilation claim. The sources also say nothing about why '薨' was used in the date articles and '昇遐' in the 애책문."
+      },
+      {
+        "type": "scope_overreach",
+        "detail": "The claim says ritual texts such as 애책문 used '昇遐', but only one 애책문 is cited, the one for 고종. No ritual text for 순종 is shown, so the generalization to 'ritual texts' goes slightly beyond the sources."
+      }
+    ],
+    "reasoning": "Citation 1 is the 순종실록부록 article dated 1919-01-21 (순종 12년 1월 21일). Its original text reads 太王殿下薨于德壽宮之咸寧殿, which is the 고종 death entry using '薨'. Citation 2 is the article dated 1926-04-25 (순종 19년 4월 25일), reading 薨于昌德宮之大造殿, the 순종 death entry using '薨'. Citation 3 is the 고종 애책문, which has 昇遐于慶運宮之咸寧殿, so '昇遐' appears in the ritual text. The core terminology contrast is therefore supported. The compilation details and the compiler-perspective inference are not covered by any cited text, so the claim is only partly supported.",
+    "usage": {
+      "input": 6530,
+      "output": 1159
+    },
+    "served_by": "claude-sonnet-5-5"
+  },
+  "cwl-con-myeollyugwan#c009": {
+    "verdict": "partly_supported",
+    "problems": [
+      {
+        "type": "other",
+        "detail": "고종실록·순종실록이 1927–1935년 이왕직에 의해 편찬되었다는 내용은 제시된 출처에 없다. 출처는 기사 본문과 날짜 머리글뿐이다."
+      },
+      {
+        "type": "unsupported_inference",
+        "detail": "편찬 주체의 관점이 용어 선택에 반영되었을 수 있다는 추측은 출처로 뒷받침되지 않는다. 출처는 '十二章袞冕'을 올렸다고만 적는다."
+      },
+      {
+        "type": "other",
+        "detail": "十二章이 곤복에 수놓은 12가지 문양이라는 설명은 출처에 없는 배경지식이다. 출처에는 '十二章袞冕'(국역 '12장문의 곤면')이라고만 나온다."
+      }
+    ],
+    "reasoning": "고종 34년 10월 12일 기사(원문)에서 심순택이 '十二章袞冕'을 올려 성궁에 더했다고 하므로 핵심 내용은 출처로 확인된다. 이날은 황제 즉위일이며, 음력 10월 12일을 양력 1897-10-12로 본 환산도 받아들일 만하다. 면류관의 류 수가 기사에 적혀 있지 않다는 말도 본문과 맞는다. 다만 十二章의 정의, 이왕직의 편찬 시기, 편찬 관점에 관한 부분은 제시된 출처 밖의 내용이다.",
+    "usage": {
+      "input": 2195,
+      "output": 975
+    },
+    "served_by": "claude-sonnet-5-5"
+  },
+  "cwl-con-cheonse-manse#c012 (after tightening)": {
+    "verdict": "supported",
+    "problems": [],
+    "reasoning": "Both quotations match the source texts. The 1897 article, dated 고종 34년 10월 12일 (光武 1), reads 山呼萬歲, 山呼萬歲, 再山呼萬萬歲 at the 卽皇帝位 ceremony, led by 沈舜澤 with the officials. The 1894 article, dated 고종 31년 2월 7일, records 王世子及在位者三叩頭山呼千歲, 再山呼千千歲 at the 외진연 held in the king's presence. Comparing the two shows the formula changed from 千歲/千千歲 to 萬歲/萬萬歲, which follows directly from the texts. The claim's wording that the change happened 'in between' is a mild inference, since the sources give only two data points. The claim does not assert any further cause, so I treat it as acceptable.",
+    "usage": {
+      "input": 7003,
+      "output": 1097
+    },
+    "served_by": "claude-sonnet-5-5"
+  },
+  "cwl-con-hung-seungha#c007 (after tightening)": {
+    "verdict": "supported",
+    "problems": [],
+    "reasoning": "All three quoted phrases appear in the sources. Citation 1 (세조 3년 10월 21일, 1457) has '魯山聞之, 亦自縊而卒'. Citation 2 (중종 1년, 1506) has '燕山君, 因疫疾而死'. Citation 3 (인조 19년, 1641) has '光海君以是月初一日乙亥, 卒于濟州圍內'. The claim's '卒于濟州' is a fair abbreviation of '卒于濟州圍內'. The years 1457, 1506 and 1641 match the date headers. The claim says the deaths were recorded with 卒 or 死. 노산군 and 광해군 use 卒, and 연산군 uses 死. All three were deposed rulers. 노산군 is Danjong, and the 세조 3년 article identifies him as 魯山, the former king. This fits the claim's labels. The claim's wording 'variation' is an interpretive framing that the sources support.",
+    "usage": {
+      "input": 11404,
+      "output": 345
+    },
+    "served_by": "claude-sonnet-5-5"
+  },
+  "cwl-con-hung-seungha#c008 (after tightening)": {
+    "verdict": "supported",
+    "problems": [],
+    "reasoning": "The 1900 article (고종 37년 5월 11일) quotes the 상언 of 慶尙北道 幼學 嚴柱鎬 et al., which says '丁丑十月, 端廟 昇遐'. The 세조 3년 (1457) 10월 21일 article says '魯山聞之, 亦自縊而卒'. The claim treats both as describing the same death, which matches 丁丑 = 1457, 10th month. 端廟 is Danjong (restored posthumously; in the 1900 text titled 端宗大王). The 1900 상언 is quoted in the 1900 article. The phrasing '自縊而卒' is accurate. The claim's characterization of 복위된 단종 is a modern name for the same person. No problems found.",
+    "usage": {
+      "input": 12294,
+      "output": 273
+    },
+    "served_by": "claude-sonnet-5-5"
+  },
+  "cwl-con-hung-seungha#c009 (after tightening)": {
+    "verdict": "supported",
+    "problems": [],
+    "reasoning": "The three citations cover every part of the claim. Citation 1 (순종실록부록, 순종 12년 1월 21일) reads 太王殿下薨于德壽宮之咸寧殿, so Gojong's death is written with 薨 under the date 1919/1/21. Citation 2 (순종 19년 4월 25일) reads 薨于昌德宮之大造殿, so Sunjong's death is also written with 薨 under the date 1926/4/25. Citation 3 is Gojong's 애책문 in 순종실록부록 (순종 12년 3월 4일), which reads 休壽康大王, 昇遐于慶運宮之咸寧殿, so 昇遐 is used there. The stated dates match the date headers. The claim's contrast between 薨 in the dated entries and 昇遐 in the 애책문 is confirmed by the texts.",
+    "usage": {
+      "input": 6434,
+      "output": 1024
+    },
+    "served_by": "claude-sonnet-5-5"
+  },
+  "cwl-con-myeollyugwan#c009 (after tightening)": {
+    "verdict": "supported",
+    "problems": [],
+    "reasoning": "The article, dated 고종 34년 10월 12일 (1897-10-12), says 舜澤進十二章袞冕, 加于聖躬, so the record states that 十二章袞冕 was presented. The text contains no mention of 旒 or any count of them. The claim that the article does not give the number of 류 therefore holds. The claim's Korean phrasing matches the source on both points.",
+    "usage": {
+      "input": 2077,
+      "output": 150
+    },
+    "served_by": "claude-sonnet-5-5"
+  },
+  "cwl-con-cheonse-manse#c013 (after tightening)": {
+    "verdict": "partly_supported",
+    "problems": [
+      {
+        "type": "unsupported_inference",
+        "detail": "주장은 1894년 2월 7일 의식에서 '三叩頭山呼千歲,再山呼千千歲'를 했다고 하나, 원문에서 이를 한 주체는 '王世子及在位者'(왕세자와 자리에 있던 사람들)이다. 고종이 직접 산호를 받았다는 설명은 없고, 고종은 御座에 앉아 있는 상태로 기술된다. '고종에게도 산호는 千歲였다'는 말은 의식의 맥락에서 어느 정도 추론되지만, 원문에 명시된 것은 아니다."
+      },
+      {
+        "type": "unsupported_inference",
+        "detail": "고종실록·순종실록이 1927–1935년 이왕직에서 편찬되었다는 사실과, 그로 인해 용어 선택에 편찬 주체의 관점이 반영되었을 수 있다는 주장은 제시된 출처에 전혀 나오지 않는다. 출처만으로는 확인할 수 없다."
+      },
+      {
+        "type": "scope_overreach",
+        "detail": "'왕국시기의 고종에게도 산호는 千歲였다'는 일반화는 단 한 번의 의식 기록(고종 31년 2월 7일 외진연)에 근거한 것이다. 이 일반화는 해당 사례를 넘어선다."
+      }
+    ],
+    "reasoning": "인용구 '三叩頭山呼千歲, 再山呼千千歲'는 고종 31년(1894) 2월 7일 강녕전 외진연 기사에 그대로 나오며 날짜도 맞다. 다만 원문의 행위 주체는 왕세자와 在位者들이고, 고종에게 산호했다는 말은 명시되지 않아 맥락상의 추론이다. 실록 편찬 시기와 편찬 주체에 관한 주장은 제시된 출처 어디에도 없어 검증이 불가능하다. 따라서 일부만 뒷받침된다.",
+    "usage": {
+      "input": 5840,
+      "output": 698
+    },
+    "served_by": "claude-sonnet-5-5"
+  },
+  "cwl-con-cheonse-manse#c013 (after rewording)": {
+    "verdict": "supported",
+    "problems": [],
+    "reasoning": "The source header gives 고종 31년 2월 7일, and the text says 御康寧殿, 行外進宴 with 上 (Gojong) presiding. It records 王世子及在位者三叩頭山呼千歲, 再山呼千千歲, which matches the quoted span and the claim that the crown prince and those present chanted it. The closing remark, that 千歲 was chanted for Gojong before the Korean Empire was proclaimed, is an interpretive gloss. The source does not state the chant's recipient or mention the Empire, but the ritual takes place before the seated king in 1894, which is before 1897. That gloss follows directly from the date and context, so every part of the claim is supported.",
+    "usage": {
+      "input": 5819,
+      "output": 635
+    },
+    "served_by": "claude-sonnet-5-5"
+  }
+}

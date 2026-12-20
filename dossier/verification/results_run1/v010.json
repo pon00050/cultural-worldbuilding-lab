@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The claim's qualifier 'when: 1392/1897' makes the 9-류 crown apply through 1897. The source says the crown changed to a 12-류 crown when Gojong became emperor in 1897, so the 9-류 form ended before or at 1897. The source also gives the Joseon start of wearing as 1403 (Taejong 3), when the Ming sent the king's mianfu, not 1392."
+    },
+    {
+      "type": "scope_overreach",
+      "detail": "The claim says 'Joseon kings' crown was 9류' without limits. The source says the 9-류 form was the Joseon-period form described in the Gukjo oryeui, replaced in 1897 by the emperor's 12-류 crown. It does not say 9류 applied from 1392."
+    }
+  ],
+  "reasoning": "The core of the claim is supported. The Encyclopedia of Korean Culture quotes the Gukjo oryeui seorye, jeitbok doseol: '면류는 9류로서 앞뒤 18류'. It is the king's crown, and the crown prince's is a separate 8-류 crown. The attribution to the encyclopedia citing the Gukjo oryeui seorye is accurate, since the encyclopedia cites the 국조오례의 서례 길례 제복도설. The qualifier range 1392/1897 does not match the source. The source gives 1403 as the start of wear and a switch to 12류 in 1897, so the period is only partly supported.",
+  "usage": {
+    "input": 6529,
+    "output": 498
+  }
+}

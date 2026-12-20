@@ -1,0 +1,34 @@
+{
+  "item": "v027",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 1802,
+    "candidatesTokenCount": 317,
+    "totalTokenCount": 5343,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1802
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 317
+      }
+    ],
+    "thoughtsTokenCount": 3224,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.05852,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "scope_overreach",
+      "detail": "인용된 경종 즉위년(1720년) 6월 13일 기사는 경종이 즉위 의식에서 평천구류관(平天九旒冠)을 썼다는 단일 사례만 기록하고 있으며, 9류가 이전 시기부터 조선 후기까지 지속적으로 '이어졌다'는 연속성이나 시기적 범위 전체는 제시된 사료만으로 확인되지 않는다."
+    }
+  ],
+  "reasoning": "경종실록 즉위년(1720년) 6월 13일 기사 원문에 '上卽位于慶德宮 ... 嗣王戴平天九旒冠, 御黑冕服'이라 되어 있어, 1720년 경종의 즉위 의식에서 사왕이 '平天九旒冠'을 썼다는 뒷부분 주장은 사료와 정확히 일치한다. 그러나 앞부분의 '9류는 조선 후기까지 이어졌다'는 서술은 이전 시기부터의 계승이나 조선 후기 전반에 걸친 지속을 전제하는 일반화로, 1720년의 단일 즉위 사례만 담고 있는 인용 사료의 범위를 넘어선다. 따라서 partly_supported로 판정한다."
+}

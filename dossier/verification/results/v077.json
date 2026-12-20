@@ -1,0 +1,22 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "number",
+      "detail": "The quoted span supports only the budget figures: 831,705 initial + 41,812 additional = 873,517 냥 (the sum is arithmetically correct). The claim's 實入 of about 804,963 냥, the 부편3 cost of about 55,734 냥 and the total of about 860,679 냥 do not appear in the quoted span or the available source text."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The assertion that '87만 냥' is a budget and not an expenditure is an interpretive conclusion. The source text, which is only a PDF that was not parsed, does not state it. The claim also does not show that 860,679 냥 is the actual spending figure."
+    },
+    {
+      "type": "other",
+      "detail": "The source text provided is unparsed, so only the single quoted sentence can be checked, and it covers just the budget part of the claim."
+    }
+  ],
+  "reasoning": "The cited sentence confirms the budget breakdown (831,705 initial + 41,812 additional = 873,517 냥). The actual expenditure figures (804,963 / 55,734 / 860,679) and the conclusion that 87만 냥 is a budget rather than spending go beyond what the source text shows, so the claim is only partly supported.",
+  "usage": {
+    "input": 1132,
+    "output": 419
+  }
+}

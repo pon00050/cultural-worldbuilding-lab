@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "reversal",
+      "detail": "The claim says the 부사 was raised to 관찰사 (governor). The source says 陞府使爲留守 — raised to 유수 (Magistrate/Resident). 관찰사 is a different office."
+    },
+    {
+      "type": "unsupported_inference",
+      "detail": "The claim says the town name changed 1 year before the wall was built. This text mentions no wall construction or its timing, so the claim goes beyond the source."
+    }
+  ],
+  "reasoning": "The original text of 정조 17년 1월 12일 (wva_11701012_002) says: 改號水原府爲華城 (the name 수원부 was changed to 화성), and 陞府使爲留守, 兼壯勇外使、行宮整理使 (the 부사 was raised to 유수, concurrently 장용외사 and 행궁정리사). The name change, the concurrent posts and the date match. The claim's 관찰사 is wrong; it should be 유수. The remark that the name changed a year before the wall was built is not in this article.",
+  "usage": {
+    "input": 5001,
+    "output": 350
+  }
+}

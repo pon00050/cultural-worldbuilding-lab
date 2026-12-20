@@ -1,0 +1,28 @@
+{
+  "ref": "cwl-evt-hwaseong-seongyeok#c016",
+  "statement": "1796년 8월 18일 화성 성역의 장수(匠手), 곧 기술을 가진 장인들에게 음식을 내려 위로하고 승지를 보내 노고를 물었다.",
+  "model": "gemini-4-neon",
+  "usageMetadata": {
+    "promptTokenCount": 1205,
+    "candidatesTokenCount": 198,
+    "totalTokenCount": 2516,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1205
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 198
+      }
+    ],
+    "thoughtsTokenCount": 1113,
+    "serviceTier": "standard"
+  },
+  "cost_usd": 0.02328,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source article (Jeongjo Sillok, 20th year / 1796, 8th lunar month, 18th day, gyeongin) states '犒饋華城役匠手, 遣承旨勞問' (provided food and drink to console the artisans of the Hwaseong construction project, and dispatched a royal secretary to inquire after their toil). Every element of the claim—the date (matching the lunar date and year in the date header and qualifier), the Hwaseong construction project (華城役), the artisans (匠手, accurately glossed as skilled craftsmen), the provision of food to console them (犒饋), and sending a seungji to inquire after their hard work (遣承旨勞問)—is directly supported by the classical Chinese text."
+}

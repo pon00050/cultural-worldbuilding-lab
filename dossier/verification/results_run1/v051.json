@@ -1,0 +1,14 @@
+{
+  "verdict": "cannot_verify",
+  "problems": [
+    {
+      "type": "other",
+      "detail": "No source texts were supplied, so the claim cannot be checked against any passage of the Veritable Records."
+    }
+  ],
+  "reasoning": "The claim is a universal negative: the four terms never occur anywhere in the Joseon Veritable Records from Taejo to Gojong. Checking this would take a full-text search of the corpus, or at least the relevant passages. None were provided, so I cannot confirm or refute it. The claim also goes further than term absence. It says the records cannot confirm the device's name or its use, and that needs a check for other names or descriptions of the device. Without source text, I cannot verify any part of it.",
+  "usage": {
+    "input": 833,
+    "output": 226
+  }
+}

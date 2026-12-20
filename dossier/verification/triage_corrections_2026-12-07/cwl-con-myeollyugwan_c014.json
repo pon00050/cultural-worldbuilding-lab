@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-con-myeollyugwan#c014",
+  "statement": "실록위키는 1898년(광무 2) 편찬된 『대한예전』에서 대한제국의 황제는 12류 7채 12옥의 십이류면을, 황태자는 9류 5채 9옥의 구류면을 사용했다고 쓴다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The claim attributes a statement to 실록위키, and the cited sillokwiki article contains it almost word for word: in the 대한제국 period the 면류관 system appears in 『대한예전』, compiled in 1898 (광무 2). Under it the emperor used the 십이류면 of 12류 7채 12옥, and the crown prince used the 구류면 of 9류 5채 9옥. The date, the work's title, both ranks and all the numbers match the source, so every part of the claim is stated there.",
+  "usage": {
+    "input": 5889,
+    "output": 188
+  },
+  "served_by": "claude-opus-5-5"
+}

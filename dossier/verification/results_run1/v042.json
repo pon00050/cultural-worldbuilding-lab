@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Citation 1 (sillokwiki) states that the 『대한예전』, compiled in 1898, has the emperor using the 12-류 7-채 12-옥 myeonryu and the crown prince the 9-류 5-채 9-옥 myeonryu. It also says the wang-seja (crown prince of the kingdom) used the 8-류 myeon. Citation 2 (Encykorea) quotes the 세자's 8류관 description. Both parts of the claim, the 1898 emperor/crown prince grades and the earlier wang-seja at 8류, therefore follow from the sources. A minor point is that Citation 2's passage on the 세자's 8류관 is drawn from the 『국조오례의』, which fits the claim's \"왕국 시기\" framing. One discrepancy: the 『대한예전』 passage in Citation 2 gives 1897 as the year of Gojong's enthronement, which does not contradict the 1898 compilation date. The sources are consistent with each other.",
+  "usage": {
+    "input": 11108,
+    "output": 352
+  }
+}

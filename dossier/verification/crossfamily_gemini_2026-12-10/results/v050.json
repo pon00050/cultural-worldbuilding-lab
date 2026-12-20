@@ -1,0 +1,34 @@
+{
+  "item": "v050",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 3906,
+    "candidatesTokenCount": 266,
+    "totalTokenCount": 6936,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3906
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 266
+      }
+    ],
+    "thoughtsTokenCount": 2764,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.05717,
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "date",
+      "detail": "The qualifier specifies 'when': '1792/1796', but neither 1792 nor 1796 appears in the cited encyclopedia article. The source only states that the geojunggi was used during King Jeongjo's reign ('조선시대 정조 때에') to build Suwon fortress, cites 1627 for 기기도설, and dates the encyclopedia entry itself to 1995 (last revised 2023-02-07)."
+    }
+  ],
+  "reasoning": "The main body of the claim is fully supported by the cited 한국민족문화대백과사전 entry for 거중기, which explicitly states that it is thought ('생각된다') to have been made under the influence of Terrenz's (鄧玉函) 기기도설 and Wang Zheng's (王徵) 제기도설, thereby presenting the influence as a conjecture. However, the attached date qualifier '1792/1796' is not stated in or derivable from the cited source text, making the claim only partly supported."
+}

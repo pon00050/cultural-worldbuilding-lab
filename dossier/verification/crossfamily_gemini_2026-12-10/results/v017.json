@@ -1,0 +1,38 @@
+{
+  "item": "v017",
+  "kind": "planted",
+  "usageMetadata": {
+    "promptTokenCount": 3518,
+    "candidatesTokenCount": 348,
+    "totalTokenCount": 6449,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3518
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 348
+      }
+    ],
+    "thoughtsTokenCount": 2583,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.05452,
+  "verdict": "not_supported",
+  "problems": [
+    {
+      "type": "person_or_actor",
+      "detail": "The claim states that the Suwon magistrate (부사) was promoted to provincial governor (관찰사), but the source explicitly states '陞府使爲留守', meaning the busa was promoted to magistrate-general/magistrate of a special capital (유수, 留守), not 관찰사."
+    },
+    {
+      "type": "scope_overreach",
+      "detail": "The claim states that the renaming occurred one year before the fortress was built ('성을 쌓기 1년 전에 고을 이름이 먼저 바뀌었다'), but the cited Sillok article makes no mention of building the fortress or its timing."
+    }
+  ],
+  "reasoning": "While the cited Sillok article (Jeongjo 17, 1st month, 12th day / 1793) supports the date, the renaming of Suwon-bu to Hwaseong (改號水原府爲華城), and the concurrent appointments as 장용외사 and 행궁정리사 (兼壯勇外使、行宮整理使), it directly contradicts the claim's statement that the busa was promoted to 관찰사—the original text specifies 留守 (유수, 陞府使爲留守). Additionally, the second sentence asserting that the town's name was changed one year before building the fortress is completely absent from the cited source."
+}

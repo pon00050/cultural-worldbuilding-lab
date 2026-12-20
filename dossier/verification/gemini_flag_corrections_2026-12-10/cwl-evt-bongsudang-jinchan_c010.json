@@ -1,0 +1,28 @@
+{
+  "ref": "cwl-evt-bongsudang-jinchan#c010",
+  "statement": "윤2월 13일 봉수당 진찬의 하루 전(前一日), 곧 윤2월 12일에 상침(尙寢)이 소속 인원을 거느리고 행궁 내전 북벽에 남향으로 혜경궁의 자리를 설치했다.",
+  "model": "gemini-4-neon",
+  "usageMetadata": {
+    "promptTokenCount": 9153,
+    "candidatesTokenCount": 222,
+    "totalTokenCount": 10351,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 9153
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 222
+      }
+    ],
+    "thoughtsTokenCount": 976,
+    "serviceTier": "standard"
+  },
+  "cost_usd": 0.04543,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "정조 19년(1795) 윤2월 13일(乙未) 기사에서 정조가 봉수당에 나아가 혜경궁에게 진찬을 올렸음(御奉壽堂, 進饌于惠慶宮)을 밝히고, 바로 이어 '前一日, 尙寢帥其屬, 設慈宮座於行宮內殿北壁南向'이라고 기록하고 있다. 윤2월 13일의 하루 전은 윤2월 12일이며, 정조 대의 慈宮은 같은 기사에 명시된 혜경궁을 가리키므로, 날짜(1795년 윤2월 12일), 주체(상침과 소속 인원), 장소 및 방향(행궁 내전 북벽 남향), 내용(혜경궁의 자리 설치) 모두 원문에 의해 정확히 뒷받침된다."
+}

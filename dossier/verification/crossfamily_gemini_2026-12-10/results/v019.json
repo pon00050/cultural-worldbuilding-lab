@@ -1,0 +1,29 @@
+{
+  "item": "v019",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 9430,
+    "candidatesTokenCount": 252,
+    "totalTokenCount": 12766,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 9430
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 252
+      }
+    ],
+    "thoughtsTokenCount": 3084,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.07833,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The date header of 정조실록 42권 establishes the reign and date as 정조 19년(1795년, 건륭 60년) 윤2월 13일 乙未, which is also confirmed inside the text's 致詞 ('乾隆六十年閏二月十三日'), and the Gregorian conversion (1795-04-02) is consistent. The opening sentence of the classical Chinese original ('○乙未/御奉壽堂, 進饌于惠慶宮。') directly states that King Jeongjo went to Bongsudang and presented a jinchan banquet to Hyegyeonggung. The full text further identifies the venue as the royal temporary palace ('行宮內殿') with its gates 中陽門 and 左翊門, and refers to the location as 華 ('恭陪于華', '《觀華章》', '時觀于華') and 新邑 ('樂此新邑'), unambiguously corresponding to 화성행궁."
+}

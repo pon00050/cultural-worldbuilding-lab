@@ -1,0 +1,29 @@
+{
+  "item": "v060",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 4407,
+    "candidatesTokenCount": 166,
+    "totalTokenCount": 5382,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4407
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 166
+      }
+    ],
+    "thoughtsTokenCount": 809,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.02785,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The claim accurately translates the classical Chinese original '分頒黃紬巾, 使群老繫杖頭, 各賜帛一段。' in wva_11902114_002: distributing yellow silk kerchiefs (黃紬巾) for the assembled elders (群老) to tie to the heads of their staffs (繫杖頭), and bestowing one piece (一段) of silk (帛) upon each (各賜). The lunar date (정조 19년 윤2월 14일 丙申) matches the source date header, and the Gregorian conversion is consistent."
+}

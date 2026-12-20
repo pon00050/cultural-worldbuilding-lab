@@ -1,0 +1,592 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/cultural-worldbuilding-lab/record-schema/2.0.0",
+  "title": "Cultural Worldbuilding Lab knowledge record, schema v2.0.0 (2026-12-04)",
+  "description": "One record per subject. Every assertion lives in claims[] with its own citations, evidence grade, status, rank and provenance (factoid model). Sources are NOT inline: citations point at source_ids defined in the shared registry schema/sources/<source_id>.json (schema/source_schema_v2.json). Fiction is allowed ONLY in worldbuilding[]. Rules JSON Schema cannot express (referential integrity, grade/read-method/confidence cross-checks, excerpt caps, calendar checks, unique ids) are enforced by schema/validate.py. A record is valid only if BOTH pass.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "record_id", "kind", "labels", "domains", "scope", "claims", "review", "record_provenance"],
+  "properties": {
+    "schema_version": { "const": "2.0.0" },
+    "record_id": { "$ref": "#/$defs/recordId" },
+    "kind": {
+      "description": "concept = a type of thing or a practice (호패 as an object type and system). object = one specific held artefact. group = an institution, office, military unit, family or faction (장용영). event = something that happened at a time (을묘원행). person, place, text. Institutions are group, never concept.",
+      "enum": ["concept", "object", "person", "group", "place", "event", "text"]
+    },
+    "labels": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ko"],
+      "properties": {
+        "ko": { "type": "string", "minLength": 1 },
+        "hanja": { "type": "array", "items": { "type": "string" }, "description": "All attested forms, standard form first. Disagreements go to a terminology claim." },
+        "rr": { "type": "string" },
+        "en": { "type": "string" },
+        "alt": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "domains": {
+      "type": "array", "minItems": 1, "uniqueItems": true,
+      "items": { "enum": ["architecture", "geography", "clothing", "material_culture", "government", "economy", "social_structure", "language", "daily_life", "events", "technology", "customs", "military", "ritual", "scholarship"] }
+    },
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["when", "polity_status"],
+      "description": "The slice of time, space and polity this record is curated for. Claims outside it are kept but must say so through their own qualifiers.",
+      "properties": {
+        "when": { "$ref": "#/$defs/edtf" },
+        "where": { "type": "string" },
+        "polity_status": { "$ref": "#/$defs/polityStatus" },
+        "note": { "type": "string" }
+      }
+    },
+    "same_as": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "External identifiers. Match guide: exact = same subject; related = e.g. the EncyKorea headword is the BOOK about an event, not the event; broader/narrower as in SKOS.",
+      "properties": {
+        "wikidata": { "$ref": "#/$defs/externalId" },
+        "encykorea": { "allOf": [ { "$ref": "#/$defs/externalId" }, { "properties": { "id": { "pattern": "^E[0-9]{7}$" } } } ] },
+        "heritage_portal": { "$ref": "#/$defs/externalId" },
+        "aat": { "$ref": "#/$defs/externalId" },
+        "whg": { "$ref": "#/$defs/externalId" },
+        "other": { "type": "array", "items": { "$ref": "#/$defs/externalId" } }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "based_on_claims"],
+      "properties": {
+        "text": { "type": "string", "minLength": 1 },
+        "lang": { "enum": ["ko", "en"] },
+        "based_on_claims": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/claimId" } }
+      }
+    },
+    "claims": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/claim" } },
+    "conflicts": { "type": "array", "items": { "$ref": "#/$defs/conflict" } },
+    "gaps": { "type": "array", "items": { "$ref": "#/$defs/gap" } },
+    "common_misconceptions": { "type": "array", "items": { "$ref": "#/$defs/misconception" } },
+    "visual_references": { "type": "array", "items": { "$ref": "#/$defs/visualReference" } },
+    "worldbuilding": {
+      "type": "array",
+      "description": "Downstream application layer for creators. The ONLY place where status 'fiction' is permitted.",
+      "items": { "$ref": "#/$defs/worldbuildingItem" }
+    },
+    "release": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["release_doi"],
+      "description": "Set at deposit time. release_doi is null until the first Zenodo deposit.",
+      "properties": {
+        "version": { "type": "string" },
+        "release_doi": { "oneOf": [ { "type": "null" }, { "$ref": "#/$defs/doi" } ] },
+        "released_on": { "type": "string", "format": "date" }
+      }
+    },
+    "review": { "$ref": "#/$defs/review" },
+    "record_provenance": { "$ref": "#/$defs/provenance" }
+  },
+
+  "allOf": [
+    {
+      "if": { "properties": { "kind": { "enum": ["concept", "object"] } } },
+      "then": { "properties": { "claims": { "items": { "properties": { "field": { "$ref": "#/$defs/fieldsConceptObject" } } } } } }
+    },
+    {
+      "if": { "properties": { "kind": { "const": "event" } } },
+      "then": { "properties": { "claims": { "items": { "properties": { "field": { "$ref": "#/$defs/fieldsEvent" } } } } } }
+    },
+    {
+      "if": { "properties": { "kind": { "const": "person" } } },
+      "then": { "properties": { "claims": { "items": { "properties": { "field": { "$ref": "#/$defs/fieldsPerson" } } } } } }
+    },
+    {
+      "if": { "properties": { "kind": { "const": "group" } } },
+      "then": { "properties": { "claims": { "items": { "properties": { "field": { "$ref": "#/$defs/fieldsGroup" } } } } } }
+    },
+    {
+      "if": { "properties": { "kind": { "const": "place" } } },
+      "then": { "properties": { "claims": { "items": { "properties": { "field": { "$ref": "#/$defs/fieldsPlace" } } } } } }
+    },
+    {
+      "if": { "properties": { "kind": { "const": "text" } } },
+      "then": { "properties": { "claims": { "items": { "properties": { "field": { "$ref": "#/$defs/fieldsText" } } } } } }
+    }
+  ],
+
+  "$defs": {
+    "recordId": {
+      "type": "string",
+      "pattern": "^cwl-(con|obj|per|grp|plc|evt|txt)-[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "cwl-<kind code>-<RR slug>. The kind code must match kind (checked by validate.py). Immutable once published."
+    },
+    "claimId": { "type": "string", "pattern": "^c[0-9]{3,4}$" },
+    "claimRef": {
+      "type": "string",
+      "pattern": "^(c[0-9]{3,4}|cwl-(con|obj|per|grp|plc|evt|txt)-[a-z0-9]+(-[a-z0-9]+)*#c[0-9]{3,4})$",
+      "description": "A local claim id (c004) or a global one (cwl-per-jeong-yakyong#c004)."
+    },
+    "sourceId": { "type": "string", "pattern": "^src-[a-z0-9]+(-[a-z0-9]+)*$" },
+    "runId": { "type": "string", "pattern": "^[0-9]{8}-[a-z0-9_]+(-[a-z0-9_]+)*$", "description": "YYYYMMDD-<role>-<short>." },
+    "doi": { "type": "string", "pattern": "^10\\.[0-9]{4,9}/\\S+$" },
+    "orcid": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{4}-[0-9]{4}-[0-9]{3}[0-9X]$" },
+    "grade": {
+      "description": "A = primary source read in full text (or OCR of it) [V]. B = authoritative secondary read in full text [V]. C = model summary, snippet, relayed quote, tertiary or anonymous web [S]. D = no direct support: inference or hypothesis.",
+      "enum": ["A", "B", "C", "D"]
+    },
+    "polityStatus": {
+      "description": "Which polity's conventions a claim applies under. joseon_kingdom = 조선 왕국 (제후국 의례, e.g. 9류 면류관, 千歲, 薨). korean_empire = 대한제국 1897-10 to 1910 (황제국 의례, 12류, 萬歲, 崩). any = not polity-dependent.",
+      "enum": ["pre_joseon", "joseon_kingdom", "korean_empire", "colonial", "any"]
+    },
+
+    "edtf": {
+      "type": "string",
+      "description": "Library of Congress EDTF, ALWAYS Gregorian (proleptic before 1582). A month- or day-precision value before 1896 (when Korea adopted the Gregorian calendar) must come with a date_original whose conversion is recorded; validate.py rejects it otherwise. A lunar date written straight into EDTF is the trap this rule closes.",
+      "pattern": "^[0-9X\\-\\/\\.\\[\\]\\{\\},~?%]+$"
+    },
+    "dateOriginal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "calendar", "precision"],
+      "description": "The date as the source gives it. Lunar dates carry an explicit leap flag (실록 XML L0/L1) and the day 干支 as a check value. Conversion to Gregorian only through the KASI service.",
+      "properties": {
+        "text": { "type": "string", "minLength": 1, "description": "Verbatim, e.g. '정조 19년 윤2월 13일' or '1795년(정조 19) 6월 18일'." },
+        "calendar": { "enum": ["lunisolar_joseon", "gregorian", "julian", "reign_year_only", "unknown"] },
+        "precision": { "enum": ["year", "month", "day"] },
+        "reign": { "type": "string", "description": "e.g. '정조 19', '성종 즉위년'." },
+        "year": { "type": "integer", "description": "Gregorian-numbered year of the lunar year (1795 for 을묘)." },
+        "month": { "type": "integer", "minimum": 1, "maximum": 12 },
+        "day": { "type": "integer", "minimum": 1, "maximum": 30 },
+        "leap_month": { "type": "boolean", "description": "true = 윤달. Required for any lunisolar date with month or day precision." },
+        "day_ganji": { "type": "string", "pattern": "^[甲乙丙丁戊己庚辛壬癸][子丑寅卯辰巳午未申酉戌亥]$", "description": "The day's 干支 in hanja. Required for a lunisolar date with day precision." },
+        "day_ganji_from": { "enum": ["source_text", "kasi"], "description": "source_text = printed in the cited source (an independent check). kasi = only the converter's value (no independent check; validate.py warns)." },
+        "sillok_article_id": { "type": "string", "pattern": "^[wk][a-z]{2}_1[0-9]{2}[0-9]{2}[01][0-9]{2}_[0-9]{3}$", "description": "When the date comes from a 실록 article, its id. The id encodes reign year, month, leap flag and day; validate.py checks them against the fields above." },
+        "conversion": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["method", "converted_on", "ganji_returned"],
+          "properties": {
+            "method": { "const": "KASI", "description": "한국천문연구원 음양력 변환, astro.kasi.re.kr /life/lunc." },
+            "service_url": { "type": "string" },
+            "converted_on": { "type": "string", "format": "date" },
+            "gregorian": { "type": "string", "pattern": "^-?[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+            "julian": { "type": "string", "pattern": "^-?[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+            "ganji_returned": { "type": "string", "description": "LUNC_ILJIN as KASI returns it, e.g. '을미(乙未)'." },
+            "run_id": { "$ref": "#/$defs/runId" }
+          }
+        },
+        "note": { "type": "string" }
+      },
+      "allOf": [
+        { "if": { "properties": { "calendar": { "const": "lunisolar_joseon" }, "precision": { "enum": ["month", "day"] } }, "required": ["calendar", "precision"] },
+          "then": { "required": ["leap_month", "month"] } },
+        { "if": { "properties": { "calendar": { "const": "lunisolar_joseon" }, "precision": { "const": "day" } }, "required": ["calendar", "precision"] },
+          "then": { "required": ["leap_month", "day_ganji", "day_ganji_from", "day"] } }
+      ]
+    },
+    "dateRangeOriginal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["start"],
+      "properties": {
+        "start": { "$ref": "#/$defs/dateOriginal" },
+        "end": { "$ref": "#/$defs/dateOriginal" }
+      }
+    },
+
+    "externalId": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "match", "read_method"],
+      "properties": {
+        "id": { "type": "string" },
+        "url": { "type": "string" },
+        "match": { "enum": ["exact", "close", "broader", "narrower", "related"] },
+        "read_method": { "$ref": "#/$defs/readMethod" }
+      }
+    },
+    "readMethod": {
+      "description": "How the citing run actually saw the source. full_text = the run read the raw text itself (bulk XML, curl + local tag strip, pdftotext). ocr = a cloud OCR of page images, read in full. model_summary = through a summarising fetch tool (WebFetch); NOT a full-text read. snippet = a search-result snippet only. relayed = a verbatim quote copied from a project file in which ANOTHER run recorded a full-text read; this run did not re-read it. not_read = cited from a link only. Grade A/B requires full_text or ocr.",
+      "enum": ["full_text", "ocr", "model_summary", "snippet", "relayed", "not_read"]
+    },
+    "contentLayer": { "enum": ["original_text", "editorial", "translation", "secondary_text", "image", "3d", "fact", "project_prose", "metadata"], "description": "original_text = the period text itself (한문 원문). editorial = 표점·교감. translation = a modern translation. secondary_text = modern authored prose of a reference work, article or web page (project extension of the rights_licensing set). fact = bare facts (never copyrightable)." },
+
+    "citation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id", "read_method", "supports", "accessed"],
+      "properties": {
+        "source_id": { "$ref": "#/$defs/sourceId" },
+        "locator": { "type": "string", "description": "For the 실록: the article id (wva_11902113_001). Otherwise page, 卷/張, section, table cell." },
+        "locator_type": { "enum": ["sillok_article_id", "encykorea_section", "page", "volume_leaf", "section", "table_cell", "call_number", "url_fragment", "other"] },
+        "quote_original": { "type": "string", "minLength": 1, "description": "Verbatim span in the source's script. Required for a 실록 citation." },
+        "quote_rights": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["content_layer", "excerpt_chars"],
+          "description": "Rights of the quoted excerpt. content_layer must match a rights layer of the source; excerpt_chars must equal len(quote_original) and stay under the validator's cap when that layer is not republish_mode 'full'.",
+          "properties": {
+            "content_layer": { "$ref": "#/$defs/contentLayer" },
+            "excerpt_chars": { "type": "integer", "minimum": 1 }
+          }
+        },
+        "quote_translation": { "type": "string" },
+        "translation_by": { "enum": ["source", "agent", "human"] },
+        "read_method": { "$ref": "#/$defs/readMethod" },
+        "relayed_from": { "type": "string", "description": "Project file path (and section) holding the full-text read this quote was copied from. Required when read_method is relayed." },
+        "supports": {
+          "description": "silent = the source was checked and does not mention the point (never counts as support).",
+          "enum": ["supports", "contradicts", "qualifies", "silent"]
+        },
+        "accessed": { "type": "string", "format": "date" }
+      },
+      "allOf": [
+        { "if": { "properties": { "quote_original": { "type": "string" } }, "required": ["quote_original"] }, "then": { "required": ["quote_rights"] } },
+        { "if": { "properties": { "read_method": { "const": "relayed" } } }, "then": { "required": ["relayed_from", "quote_original"] } },
+        { "if": { "properties": { "locator_type": { "const": "sillok_article_id" } }, "required": ["locator_type"] },
+          "then": { "required": ["locator", "quote_original"], "properties": { "locator": { "pattern": "^[wk][a-z]{2}_(1[0-9]{2}[0-9]{2}[01][0-9]{2}|2[0-9]{7})_[0-9]{3}$" } } } }
+      ]
+    },
+
+    "attestation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status"],
+      "description": "Whether a term, form or practice is attested. A negative result is valid only with a search log whose known-answer control hit and whose nonsense control returned nothing (validate.py).",
+      "properties": {
+        "status": { "enum": ["attested", "not_attested_in_searched_corpus", "disputed"] },
+        "controlled": { "type": "boolean", "description": "True marks a measured absence whose every search ran with a passing known-answer control and a nonsense control that returned nothing. Allowed only on a grade D claim with status not_attested_in_searched_corpus (validate.py). The grade stays D: the flag tells a reviewer this absence was measured, not guessed." },
+        "search_log": { "type": "array", "items": { "$ref": "#/$defs/searchLogEntry" } }
+      },
+      "if": { "properties": { "status": { "const": "not_attested_in_searched_corpus" } } },
+      "then": { "required": ["search_log"], "properties": { "search_log": { "minItems": 1 } } }
+    },
+    "searchLogEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["corpus", "query", "hit_count", "run_on", "known_answer_control", "nonsense_control"],
+      "properties": {
+        "corpus": { "type": "string", "description": "e.g. '조선왕조실록 원문 bulk XML, 380,974 level5 articles'." },
+        "source_id": { "$ref": "#/$defs/sourceId" },
+        "query": { "type": "string" },
+        "match_rule": { "type": "string", "description": "e.g. 'substring in 한문 paragraph text, headlines excluded'." },
+        "hit_count": { "type": "integer", "minimum": 0 },
+        "run_on": { "type": "string", "format": "date" },
+        "run_id": { "$ref": "#/$defs/runId" },
+        "known_answer_control": { "$ref": "#/$defs/control" },
+        "nonsense_control": { "$ref": "#/$defs/control" },
+        "relayed_from": { "type": "string" }
+      }
+    },
+    "control": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["query", "hit_count"],
+      "properties": { "query": { "type": "string" }, "hit_count": { "type": "integer", "minimum": 0 } }
+    },
+    "counterExample": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id", "locator", "quote_original", "note"],
+      "description": "A dated primary-source instance that cuts against a popular rule (e.g. 呼萬歲 at 태조's accession). Feeds conflicts[].",
+      "properties": {
+        "source_id": { "$ref": "#/$defs/sourceId" },
+        "locator": { "type": "string" },
+        "when": { "$ref": "#/$defs/edtf" },
+        "quote_original": { "type": "string" },
+        "read_method": { "$ref": "#/$defs/readMethod" },
+        "note": { "type": "string", "minLength": 1 }
+      }
+    },
+    "corpusCount": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["term", "corpus", "count_articles", "run_on"],
+      "properties": {
+        "term": { "type": "string" },
+        "corpus": { "type": "string" },
+        "source_id": { "$ref": "#/$defs/sourceId" },
+        "count_articles": { "type": "integer", "minimum": 0 },
+        "count_occurrences": { "type": "integer", "minimum": 0 },
+        "by_reign": { "type": "object", "additionalProperties": { "type": "integer", "minimum": 0 } },
+        "match_rule": { "type": "string" },
+        "run_on": { "type": "string", "format": "date" },
+        "run_id": { "$ref": "#/$defs/runId" },
+        "relayed_from": { "type": "string" }
+      }
+    },
+
+    "fieldsCore": { "enum": ["definition", "terminology", "category", "relation", "change_event", "historiography", "other"] },
+    "fieldsConceptObject": {
+      "description": "Core + object/concept template (origin 호패 template). physical.* is allowed ONLY for concept and object.",
+      "enum": ["definition", "terminology", "category", "relation", "change_event", "historiography", "other",
+               "physical.material", "physical.dimensions", "physical.form", "physical.inscription", "physical.colour",
+               "applicability.period", "applicability.population", "applicability.region",
+               "legal_basis", "administration", "social_function", "variation", "practice", "existence_of_example",
+               "date_made", "custody_history", "current_holder"]
+    },
+    "fieldsEvent": {
+      "enum": ["definition", "terminology", "category", "relation", "change_event", "historiography", "other",
+               "date", "duration", "place", "route", "participants", "organiser", "cause", "purpose", "sub_event", "outcome", "cost", "documentation"]
+    },
+    "fieldsPerson": {
+      "enum": ["definition", "terminology", "category", "relation", "change_event", "historiography", "other",
+               "life_dates", "names_and_titles", "kinship", "office_or_role", "career_event", "work_authored", "contribution", "affiliation", "assessment"]
+    },
+    "fieldsGroup": {
+      "enum": ["definition", "terminology", "category", "relation", "change_event", "historiography", "other",
+               "founding", "renaming", "abolition", "structure", "strength", "commander", "purpose", "funding", "location", "legal_basis", "administration"]
+    },
+    "fieldsPlace": {
+      "enum": ["definition", "terminology", "category", "relation", "change_event", "historiography", "other",
+               "location", "coordinates", "extent", "built_form", "function", "date_built", "naming", "administration"]
+    },
+    "fieldsText": {
+      "enum": ["definition", "terminology", "category", "relation", "change_event", "historiography", "other",
+               "authorship", "date_composed", "date_printed", "edition", "structure_contents", "holding", "language_script", "digital_surrogate"]
+    },
+
+    "correctionLink": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["claim_ref", "reason", "actor", "date"],
+      "properties": {
+        "claim_ref": { "$ref": "#/$defs/claimRef" },
+        "reason": { "type": "string", "minLength": 20 },
+        "actor": { "type": "string", "description": "A person (owner, ORCID) or a run_id." },
+        "date": { "type": "string", "format": "date" }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["verifier_type"],
+      "description": "Agent agreement is not independent verification. 'none' is an honest value.",
+      "properties": {
+        "verifier_type": { "enum": ["none", "agent", "owner", "named_expert"] },
+        "verified_on": { "type": "string", "format": "date" },
+        "run_id": { "$ref": "#/$defs/runId" },
+        "independent_of": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["extraction_run_id", "used_different_source"],
+          "description": "What the verification was independent of: the extraction run it checked, and whether it read a source other than the one extraction used.",
+          "properties": {
+            "extraction_run_id": { "$ref": "#/$defs/runId" },
+            "used_different_source": { "type": "boolean" },
+            "note": { "type": "string" }
+          }
+        }
+      },
+      "if": { "properties": { "verifier_type": { "enum": ["agent", "owner", "named_expert"] } } },
+      "then": { "required": ["verified_on", "independent_of"] }
+    },
+    "reviewer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "role", "date"],
+      "properties": {
+        "name": { "type": "string" },
+        "orcid": { "$ref": "#/$defs/orcid" },
+        "role": { "enum": ["owner", "named_expert", "partner_reviewer"] },
+        "date": { "type": "string", "format": "date" }
+      }
+    },
+
+    "claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["claim_id", "field", "statement", "status", "evidence_grade", "confidence", "rank", "citations", "verification", "provenance", "review"],
+      "properties": {
+        "claim_id": { "$ref": "#/$defs/claimId" },
+        "field": { "type": "string", "description": "Allowed values depend on the record's kind (see the top-level allOf)." },
+        "statement": { "type": "string", "minLength": 1, "description": "One assertion. Do not write the 회갑연 in the singular when there were two." },
+        "statement_lang": { "enum": ["ko", "en"] },
+        "value": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type"],
+          "properties": {
+            "type": { "enum": ["text", "quantity", "date", "record_ref", "term"] },
+            "text": { "type": "string" },
+            "amount": { "type": "number" },
+            "unit": { "type": "string" },
+            "date": { "$ref": "#/$defs/edtf" },
+            "date_original": { "$ref": "#/$defs/dateRangeOriginal" },
+            "record_ref": { "$ref": "#/$defs/recordId" },
+            "term": { "type": "string" }
+          }
+        },
+        "qualifiers": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "when": { "$ref": "#/$defs/edtf" },
+            "when_original": { "$ref": "#/$defs/dateRangeOriginal" },
+            "where": { "oneOf": [ { "type": "string" }, { "type": "array", "minItems": 1, "items": { "type": "string" } } ] },
+            "applies_to": { "type": "string" },
+            "polity_status": { "$ref": "#/$defs/polityStatus" },
+            "place_certainty": { "enum": ["certain", "less-certain", "uncertain"] }
+          }
+        },
+        "status": { "description": "'fiction' is deliberately absent; it may appear only in worldbuilding[].", "enum": ["fact", "interpretation"] },
+        "evidence_grade": { "$ref": "#/$defs/grade" },
+        "confidence": { "description": "Ordinal on purpose. 'high' is forbidden with grade C or D (validate.py).", "enum": ["high", "medium", "low"] },
+        "rank": { "enum": ["preferred", "normal", "deprecated"] },
+        "rank_reason": { "type": "string", "description": "Required for preferred/deprecated; at least 20 characters (validate.py)." },
+        "citations": { "type": "array", "items": { "$ref": "#/$defs/citation" } },
+        "reasoning": { "type": "string", "description": "Required for interpretation and grade D; at least 20 characters (validate.py)." },
+        "attestation": { "$ref": "#/$defs/attestation" },
+        "counter_examples": { "type": "array", "items": { "$ref": "#/$defs/counterExample" } },
+        "corpus_counts": { "type": "array", "items": { "$ref": "#/$defs/corpusCount" } },
+        "verification": { "$ref": "#/$defs/verification" },
+        "reviewed_by": { "type": "array", "items": { "$ref": "#/$defs/reviewer" } },
+        "supersedes": { "$ref": "#/$defs/correctionLink" },
+        "retracts": { "$ref": "#/$defs/correctionLink" },
+        "release_doi": { "oneOf": [ { "type": "null" }, { "$ref": "#/$defs/doi" } ] },
+        "provenance": { "$ref": "#/$defs/provenance" },
+        "review": { "$ref": "#/$defs/review" }
+      },
+      "allOf": [
+        { "if": { "properties": { "evidence_grade": { "enum": ["A", "B", "C"] } } }, "then": { "properties": { "citations": { "minItems": 1 } } } },
+        { "if": { "anyOf": [ { "properties": { "status": { "const": "interpretation" } } }, { "properties": { "evidence_grade": { "const": "D" } } } ] }, "then": { "required": ["reasoning"] } },
+        { "if": { "properties": { "rank": { "enum": ["preferred", "deprecated"] } } }, "then": { "required": ["rank_reason"] } }
+      ]
+    },
+
+    "conflict": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["conflict_id", "claim_ids", "nature", "resolution"],
+      "properties": {
+        "conflict_id": { "type": "string", "pattern": "^x[0-9]{3}$" },
+        "claim_ids": { "type": "array", "minItems": 2, "uniqueItems": true, "items": { "$ref": "#/$defs/claimId" } },
+        "nature": { "enum": ["date", "value", "terminology", "scope", "attribution", "existence", "polity"] },
+        "description": { "type": "string" },
+        "resolution": { "enum": ["open", "reconciled", "preferred", "error"] },
+        "resolution_note": { "type": "string" },
+        "independent_sources": { "type": "boolean" }
+      },
+      "if": { "properties": { "resolution": { "enum": ["reconciled", "preferred", "error"] } } },
+      "then": { "required": ["resolution_note"] }
+    },
+    "gap": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["gap_id", "question", "status"],
+      "properties": {
+        "gap_id": { "type": "string", "pattern": "^g[0-9]{3}$" },
+        "question": { "type": "string" },
+        "why_it_matters": { "type": "string" },
+        "candidate_sources": { "type": "array", "items": { "type": "string" } },
+        "needs_physical_access": { "type": "boolean" },
+        "status": { "enum": ["open", "in_progress", "closed", "wont_fix"] },
+        "closed_by_claims": { "type": "array", "items": { "$ref": "#/$defs/claimId" } },
+        "note": { "type": "string" }
+      },
+      "if": { "properties": { "status": { "const": "closed" } } },
+      "then": { "required": ["closed_by_claims"], "properties": { "closed_by_claims": { "minItems": 1 } } }
+    },
+    "misconception": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["misconception_id", "popular_claim", "verdict", "why", "corrected_by_claims"],
+      "properties": {
+        "misconception_id": { "type": "string", "pattern": "^m[0-9]{3}$" },
+        "popular_claim": { "type": "string" },
+        "where_seen": { "type": "array", "items": { "type": "string" }, "description": "Where the claim was actually seen (URL + access date, or project file). Do not assert spread that was not observed." },
+        "verdict": { "enum": ["wrong", "oversimplified", "period_shifted", "polity_shifted", "unsupported"] },
+        "why": { "type": "string", "minLength": 20 },
+        "corrected_by_claims": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/claimId" } }
+      }
+    },
+    "visualReference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["label", "holder", "read_method", "rights"],
+      "properties": {
+        "label": { "type": "string" },
+        "holder": { "type": "string" },
+        "object_number": { "type": "string" },
+        "page_url": { "type": "string" },
+        "iiif_manifest": { "type": ["string", "null"] },
+        "date": { "$ref": "#/$defs/edtf" },
+        "depicts_claims": { "type": "array", "items": { "$ref": "#/$defs/claimId" } },
+        "read_method": { "$ref": "#/$defs/readMethod" },
+        "caution": { "type": "string" },
+        "rights": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kogl_type", "republish_mode", "attribution_text", "rights_evidence"],
+          "properties": {
+            "kogl_type": { "enum": [0, 1, 2, 3, 4, null] },
+            "republish_mode": { "enum": ["full", "excerpt", "link_only", "metadata_only"] },
+            "attribution_text": { "type": ["string", "null"] },
+            "rights_evidence": { "enum": ["V", "S", "I", "Q"] },
+            "note": { "type": "string" }
+          }
+        }
+      }
+    },
+    "worldbuildingItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["item_id", "type", "text", "status", "based_on_claims", "inherited_grade"],
+      "properties": {
+        "item_id": { "type": "string", "pattern": "^w[0-9]{3}$" },
+        "type": { "enum": ["visual_brief", "social_mechanic", "plot_hook", "game_mechanic", "anachronism_warning", "misconception", "open_question_for_creators", "setting_transfer_note"] },
+        "text": { "type": "string" },
+        "status": { "enum": ["fact", "interpretation", "fiction"] },
+        "based_on_claims": { "type": "array", "items": { "$ref": "#/$defs/claimId" } },
+        "inherited_grade": { "description": "Must equal the WORST evidence_grade among based_on_claims (D if none). Checked by validate.py; shown to creators next to the item.", "$ref": "#/$defs/grade" }
+      },
+      "allOf": [
+        { "if": { "properties": { "status": { "enum": ["fact", "interpretation"] } } }, "then": { "properties": { "based_on_claims": { "minItems": 1 } } } },
+        { "if": { "properties": { "type": { "const": "setting_transfer_note" } } }, "then": { "properties": { "status": { "const": "interpretation" } } } }
+      ]
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status"],
+      "properties": {
+        "status": {
+          "description": "draft -> agent_verified -> adversarial_reviewed -> human_reviewed -> published. superseded / retracted keep the item visible (tombstone); never delete.",
+          "enum": ["draft", "agent_verified", "adversarial_reviewed", "human_reviewed", "published", "superseded", "retracted"]
+        },
+        "date": { "type": "string", "format": "date" },
+        "notes": { "type": "string" }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["agent_role", "agent_type", "run_id", "created_at"],
+      "description": "PROV-O in fields: claim = Entity, run_id = Activity, generated_by = SoftwareAgent. AI is a tool, never an author; the owner is accountable.",
+      "properties": {
+        "agent_role": { "enum": ["orchestrator", "source_discovery", "extraction", "verification", "adversarial_review", "knowledge_engineering", "research_gap", "schema_port", "human_owner", "human_specialist"] },
+        "agent_type": { "enum": ["software", "person"] },
+        "agent_id": { "type": "string" },
+        "generated_by": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["model", "provider", "date"],
+          "properties": {
+            "model": { "type": "string", "description": "Exact model id, e.g. claude-opus-5-5." },
+            "provider": { "type": "string" },
+            "date": { "type": "string", "format": "date" }
+          }
+        },
+        "prompt_version": { "type": "string" },
+        "run_id": { "$ref": "#/$defs/runId" },
+        "created_at": { "type": "string", "format": "date-time" },
+        "derived_from_claims": { "type": "array", "items": { "$ref": "#/$defs/claimRef" } },
+        "ported_from": { "type": "string", "description": "Path#id of the v1 item this was ported from." }
+      },
+      "if": { "properties": { "agent_type": { "const": "software" } } },
+      "then": { "required": ["generated_by"] }
+    }
+  }
+}

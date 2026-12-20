@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source (정조 20년 8월 18일 庚寅) reads 犒饋華城役匠手, 遣承旨勞問: food/provisions were given to the craftsmen and workers of the Hwaseong construction, and a seungji was sent to console them. The claim's \"음식을 내려 위로\" is a fair rendering of 犒饋, and \"노고를 물었다\" matches 勞問. The lunar date 8/18 matches the header. The Gregorian date 1796-08-18 is the same numeral as the lunar date, which is a minor concern. The claim says \"1796년 8월 18일\" and the qualifiers specify 정조 20년 8월 18일 in the lunisolar calendar, so it is evidently the lunar date. Lunar 8/18 of 1796 would fall around September 19 in Gregorian reckoning, but the claim does not clearly present it as a Gregorian conversion, so it is not flagged. The actors and scope are consistent; 匠手 is rendered as artisans and workers, which is acceptable.",
+  "usage": {
+    "input": 1523,
+    "output": 370
+  }
+}

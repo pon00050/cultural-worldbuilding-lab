@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-con-myeollyugwan#c012",
+  "statement": "한국민족문화대백과는 조선시대에 1403년(태종 3) 명나라에서 왕의 면복을 가져온 이후 한말까지 착용했다고 쓰고, 면류(冕旒)는 9류로서 앞뒤 18류이며 유마다 주·백·창·황·흑의 5채옥을 차례로 꿰었다고 설명한다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The encyclopedia entry says verbatim: '조선시대에는 1403년(태종 3)에 명나라에서 왕의 면복을 가져온 이후 한말까지 착용하였다.' It also gives the cap description: '면류(冕旒)는 9류로서 앞뒤 18류인데 유마다 주(朱)·백·창(蒼)·황·흑의 5채옥을 차례로 꿰었다.' That second sentence sits inside the entry's quotation of 국조오례의 서례 제복도설. The encyclopedia presents it as its explanation of the cap, so attributing the description to the encyclopedia is acceptable. Every element of the claim matches the source: the date (1403, 태종 3), the origin (Ming), worn until 한말, 9류 with 18 strands front and back, and the five jade colors in order.",
+  "usage": {
+    "input": 9158,
+    "output": 574
+  },
+  "served_by": "claude-opus-5-5"
+}

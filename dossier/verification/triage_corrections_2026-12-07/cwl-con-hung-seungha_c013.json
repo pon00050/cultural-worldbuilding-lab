@@ -1,0 +1,12 @@
+{
+  "ref": "cwl-con-hung-seungha#c013",
+  "statement": "1469년 11월 28일(예종 1년) 예종이 죽은 날, 『예종실록』의 서술 기사는 '上薨'이라 쓰고(진시에 자미당에서), 같은 날의 다른 기사는 즉위와 '昇遐'를 종묘·영녕전·영창전·사직에 고했다고 기록한다(告卽位及昇遐). 두 말이 같은 날 같은 실록에 함께 나온다.",
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "Citation 1 is article 4 of 예종 1년 11월 28일 (1469) in 예종실록 8권. Its original text reads 辰時, 上薨于紫薇堂, so the narrative article uses '上薨' and places the death at the 진시 in 자미당. Citation 2 is article 10 of the same day in the same 실록. It reads 告卽位及昇遐于宗廟、永寧殿、永昌殿、社稷, which matches the claim's wording and its list of 종묘·영녕전·영창전·사직. Both terms therefore appear on the same day in the same 실록, as claimed. The date '1469년 11월 28일' is the lunar date with its year, and it matches both headers.",
+  "usage": {
+    "input": 6497,
+    "output": 476
+  },
+  "served_by": "claude-opus-5-5"
+}

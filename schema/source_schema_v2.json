@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/cultural-worldbuilding-lab/source-schema/2.0.0",
+  "title": "Cultural Worldbuilding Lab source registry entry, schema v2.0.0 (2026-12-04)",
+  "description": "One file per source: schema/sources/<source_id>.json (file name must equal source_id). Records cite source_ids; they never copy source metadata. For a large corpus (조선왕조실록) the registry holds ONE entry for the corpus and citations carry the article id as locator. Rights are per content layer, not per source: the same 실록 page mixes a KOGL-1 original text and a reserved modern translation.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "source_id", "title", "source_type", "language", "url", "archived_url", "rights", "registry_provenance"],
+  "properties": {
+    "schema_version": { "const": "2.0.0" },
+    "source_id": { "type": "string", "pattern": "^src-[a-z0-9]+(-[a-z0-9]+)*$" },
+    "title": { "type": "string", "minLength": 1 },
+    "author": { "type": "string" },
+    "date": { "type": "string", "description": "EDTF or text for the source's own creation/publication date." },
+    "publisher_or_holder": { "type": "string" },
+    "source_db": {
+      "description": "The database or institution the stable id belongs to.",
+      "enum": ["sillok", "seungjeongwon_ilgi", "ilseongnok", "itkc", "kyujanggak", "encykorea", "sillokwiki", "urihistory", "heritage_portal", "museum", "journal", "newspaper", "wiki", "web", "print", "other"]
+    },
+    "source_record_id": { "type": "string", "description": "Stable id in source_db, e.g. E0063880, kc_n310700. For a corpus entry, leave out and put article ids in citation locators." },
+    "url": { "type": ["string", "null"] },
+    "archived_url": { "type": ["string", "null"], "description": "A web-archive copy (Wayback / archive.today). null until archived; the release script should fill it." },
+    "archived_on": { "type": "string", "format": "date" },
+    "source_type": {
+      "description": "primary = produced in or near the period (실록, 법전, 의궤, the object itself). secondary = scholarship or reference works. tertiary = general web, wikis, aggregators, columns.",
+      "enum": ["primary", "secondary", "tertiary"]
+    },
+    "language": { "type": "array", "minItems": 1, "items": { "enum": ["lzh", "ko", "ko-Hang-old", "en", "ja", "zh", "other"] } },
+    "derived_from": { "type": "array", "items": { "type": "string", "pattern": "^src-[a-z0-9]+(-[a-z0-9]+)*$" }, "description": "Upstream sources; used to test independence of corroboration." },
+    "rights": {
+      "type": "array",
+      "minItems": 1,
+      "description": "One entry per content layer (rights_licensing 'Proposed per-record rights field set').",
+      "items": { "$ref": "#/$defs/rightsLayer" }
+    },
+    "note": { "type": "string" },
+    "registry_provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["run_id", "created_at"],
+      "properties": {
+        "run_id": { "type": "string", "pattern": "^[0-9]{8}-[a-z0-9_]+(-[a-z0-9_]+)*$" },
+        "created_at": { "type": "string", "format": "date-time" },
+        "ported_from": { "type": "string" }
+      }
+    }
+  },
+  "$defs": {
+    "rightsLayer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["content_layer", "rights_basis", "kogl_type", "republish_mode", "attribution_text", "rights_evidence"],
+      "properties": {
+        "content_layer": { "enum": ["original_text", "editorial", "translation", "secondary_text", "image", "3d", "fact", "project_prose", "metadata"], "description": "original_text = the period text itself (한문 원문). editorial = 표점·교감. translation = a modern translation. secondary_text = modern authored prose of a reference work, article or web page (project extension of the rights_licensing set). fact = bare facts (never copyrightable)." },
+        "rights_basis": { "enum": ["public_domain", "kogl", "institution_terms", "quotation_s28", "fair_use_s35_5", "permission", "own_work", "unknown"] },
+        "kogl_type": { "enum": [0, 1, 2, 3, 4, null], "description": "null = no KOGL type shown (e.g. EncyKorea text)." },
+        "kogl_ai": { "type": ["boolean", "null"] },
+        "rightsholder": { "type": "string" },
+        "attribution_text": { "type": ["string", "null"], "description": "The verbatim credit line the source requires, or null if it states none." },
+        "commercial_ok": { "enum": ["yes", "no", "ask"] },
+        "derivatives_ok": { "enum": ["yes", "no", "ask"] },
+        "republish_mode": { "description": "full = may be republished whole (open layer). Anything else is non-open: quoted excerpts are capped by validate.py.", "enum": ["full", "excerpt", "link_only", "metadata_only"] },
+        "ai_training_ok": { "enum": ["yes", "no", "unknown"] },
+        "terms_url": { "type": "string" },
+        "terms_checked_on": { "type": "string", "format": "date" },
+        "capture_context": { "enum": ["web", "bulk_download", "api", "reading_room_photo", "museum_permit", "print"] },
+        "rights_evidence": { "enum": ["V", "S", "I", "Q"] },
+        "note": { "type": "string" }
+      },
+      "allOf": [
+        { "if": { "properties": { "rights_evidence": { "enum": ["Q", "S"] } } }, "then": { "required": ["note"] } },
+        { "if": { "properties": { "republish_mode": { "const": "full" } } }, "then": { "required": ["terms_checked_on"], "properties": { "rights_basis": { "enum": ["public_domain", "kogl", "permission", "own_work"] }, "rights_evidence": { "enum": ["V", "I"] } } } },
+        { "if": { "properties": { "rights_basis": { "const": "kogl" } } }, "then": { "properties": { "kogl_type": { "enum": [0, 1, 2, 3, 4] } } } }
+      ]
+    }
+  }
+}

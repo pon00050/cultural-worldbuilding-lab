@@ -1,0 +1,1948 @@
+{
+  "schema_version": "2.0.0",
+  "record_id": "cwl-con-hung-seungha",
+  "kind": "concept",
+  "labels": {
+    "ko": "훙과 승하 (왕의 죽음 기록)",
+    "hanja": [
+      "薨",
+      "昇遐",
+      "升遐"
+    ],
+    "rr": "hung-seungha",
+    "en": "Hung vs seungha: how the Sillok records a king's death, by period",
+    "alt": [
+      "훙서(薨逝)"
+    ]
+  },
+  "domains": [
+    "language",
+    "ritual",
+    "government"
+  ],
+  "scope": {
+    "when": "1392/1863",
+    "polity_status": "joseon_kingdom",
+    "note": "Controversy explainer. Answers kocca_gap failure test row 3 (21세기 대군부인, 2026: '훙서' complaint; type UNFINDABLE), with that row's stated answer corrected by adversarial review C8. Covers the 실록 태조–철종 only; deposed rulers (단종, 연산군, 광해군) and the empire (崩) are outside it."
+  },
+  "summary": {
+    "lang": "ko",
+    "text": "실록의 왕 사망 기사는 시기에 따라 말이 다르다. 세종부터 명종까지 확인한 일곱 왕은 '上薨'(c010), 상왕·태상왕도 薨(c002); 효종부터 철종까지 아홉 왕은 모두 '昇遐'(c011). 선조(1608)와 인조(1649)는 어느 실록이냐에 따라 薨과 昇遐가 갈리고(c012), 편찬본에 따라 다르기도 하다(c005). 昇遐라는 말은 1469년에도 쓰였다(c013).",
+    "based_on_claims": [
+      "c010",
+      "c002",
+      "c011",
+      "c012",
+      "c005",
+      "c013"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "c001",
+      "field": "practice",
+      "statement": "세종(1450)부터 선조(1608)까지 재위 중 죽은 왕의 사망 기사는 '上薨'으로 적혔다. 세종·문종·예종·성종·중종·인종·명종이 그렇다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wda_13202017_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○壬辰/上薨于永膺大君第東別宮。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 16
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "임금이 영응대군 집 동별궁에서 훙하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wea_10205014_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "上薨于康寧殿",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 6
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "임금이 강녕전에서 훙하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wha_10111028_004",
+          "locator_type": "sillok_article_id",
+          "quote_original": "辰時, 上薨于紫薇堂。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 11
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "진시에 임금이 자미당에서 훙하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wia_12512024_004",
+          "locator_type": "sillok_article_id",
+          "quote_original": "上薨于大造殿",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 6
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "임금이 대조전에서 훙하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wka_13911015_012",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○酉時, 上薨于歡慶殿小寢。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 14
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "유시에 임금이 환경전 소침에서 훙하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wla_10107001_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "上薨于淸讌樓下小寢。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 10
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "임금이 청연루 아래 소침에서 훙하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wma_12206028_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "上薨于景福宮 養心堂。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 11
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "임금이 경복궁 양심당에서 훙하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c010 on 2026-12-07. Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1450/1608",
+        "polity_status": "joseon_kingdom"
+      },
+      "corpus_counts": [
+        {
+          "term": "上薨",
+          "corpus": "조선왕조실록 원문 bulk XML (태조–철종), 380,974 level5 articles",
+          "source_id": "src-sillok-wonmun",
+          "count_articles": 12,
+          "count_occurrences": 13,
+          "by_reign": {
+            "wda": 1,
+            "wea": 1,
+            "wha": 1,
+            "wia": 1,
+            "wka": 1,
+            "wla": 1,
+            "wma": 2,
+            "woa": 2,
+            "wob": 2
+          },
+          "match_rule": "substring in the article's 한문 paragraph text (원주 included), headlines excluded; one article counted once. Reign codes: waa 태조, wba 정종, wca 태종, wda 세종, wea 문종, wfa 단종, wga 세조, wha 예종, wia 성종, wja 연산군, wka 중종, wla 인종, wma 명종, wna 선조, wnb 선조수정, woa 광해군(중초), wob 광해군(정초), wpa 인조, wqa 효종, wra 현종, wrb 현종개수, wsa 숙종, wsb 숙종보궐정오, wta 경종, wtb 경종수정, wua 영조, wva 정조, wwa 순조, wxa 헌종, wya 철종",
+          "run_on": "2026-12-04",
+          "run_id": "20261204-p2-dossier"
+        }
+      ]
+    },
+    {
+      "claim_id": "c002",
+      "field": "practice",
+      "statement": "물러난 왕(상왕·태상왕)의 죽음도 薨으로 적혔다: 태조(1408)·태종(1422)·세조(1468)는 '太上王薨', 정종(1419)은 '老上王薨'.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wca_10805024_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○太上王薨于別殿。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 9
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "태상왕이 별전에서 훙하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wda_10109026_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○戊辰/老上王薨於仁德宮之正寢",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 15
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "노상왕이 인덕궁 정침에서 훙하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wda_10405010_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○丙寅/太上王薨于新宮",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 11
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "태상왕이 신궁에서 훙하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wga_11409008_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○甲子/太上王薨于壽康宮之正寢。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 16
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "태상왕이 수강궁 정침에서 훙하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Per adversarial review C8, the 1408 太上王薨 confirms the 薨 convention; it is not a counter-example."
+      },
+      "qualifiers": {
+        "when": "1408/1468",
+        "polity_status": "joseon_kingdom"
+      },
+      "corpus_counts": [
+        {
+          "term": "太上王薨",
+          "corpus": "조선왕조실록 원문 bulk XML (태조–철종), 380,974 level5 articles",
+          "source_id": "src-sillok-wonmun",
+          "count_articles": 6,
+          "count_occurrences": 6,
+          "by_reign": {
+            "wca": 2,
+            "wda": 2,
+            "wga": 1,
+            "wha": 1
+          },
+          "match_rule": "substring in the article's 한문 paragraph text (원주 included), headlines excluded; one article counted once. Reign codes: waa 태조, wba 정종, wca 태종, wda 세종, wea 문종, wfa 단종, wga 세조, wha 예종, wia 성종, wja 연산군, wka 중종, wla 인종, wma 명종, wna 선조, wnb 선조수정, woa 광해군(중초), wob 광해군(정초), wpa 인조, wqa 효종, wra 현종, wrb 현종개수, wsa 숙종, wsb 숙종보궐정오, wta 경종, wtb 경종수정, wua 영조, wva 정조, wwa 순조, wxa 헌종, wya 철종",
+          "run_on": "2026-12-04",
+          "run_id": "20261204-p2-dossier"
+        }
+      ],
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c003",
+      "field": "practice",
+      "statement": "효종(1659)부터 철종(1863)까지 모든 왕의 사망 기사는 '昇遐'로 적혔다: 효종·현종·숙종·경종·영조·정조·순조·헌종·철종.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wqa_11005004_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○甲子/上昇遐于大造殿。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 12
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "임금이 대조전에서 승하하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wra_11508018_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "昇遐于昌德宮齋廬。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 9
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "창덕궁 재려에서 승하하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wsa_14606008_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○癸卯/上昇遐。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 8
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "임금이 승하하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wta_10408025_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "上昇遐于環翠亭",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 7
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "임금이 환취정에서 승하하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wua_15203005_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "上昇遐于慶熙宮 集慶堂。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 12
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "임금이 경희궁 집경당에서 승하하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_12406028_011",
+          "locator_type": "sillok_article_id",
+          "quote_original": "上, 昇遐于昌慶宮之迎春軒",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 13
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "임금이 창경궁 영춘헌에서 승하하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wwa_13411013_011",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○亥時上昇遐于慶熙宮之會祥殿。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 15
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "해시에 임금이 경희궁 회상전에서 승하하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wxa_11506006_009",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○午時, 上昇遐于昌德宮之重熙堂。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 17
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "오시에 임금이 창덕궁 중희당에서 승하하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wya_11412008_008",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○卯時, 上, 昇遐于昌德宮之大造殿。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 19
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "묘시에 임금이 창덕궁 대조전에서 승하하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c011 on 2026-12-07. The string count understates: 정조 and 철종 entries read '上, 昇遐' (editorial comma), and the 세종 (2) and 인종 (1) hits are '太上昇遐' / '自上昇遐之日' in other contexts. The death-by-death reading, not the count, is the evidence."
+      },
+      "qualifiers": {
+        "when": "1659/1863",
+        "polity_status": "joseon_kingdom"
+      },
+      "corpus_counts": [
+        {
+          "term": "上昇遐",
+          "corpus": "조선왕조실록 원문 bulk XML (태조–철종), 380,974 level5 articles",
+          "source_id": "src-sillok-wonmun",
+          "count_articles": 14,
+          "count_occurrences": 15,
+          "by_reign": {
+            "wda": 2,
+            "wla": 1,
+            "wqa": 1,
+            "wrb": 1,
+            "wsa": 2,
+            "wsb": 1,
+            "wta": 1,
+            "wtb": 2,
+            "wua": 1,
+            "wwa": 1,
+            "wxa": 1
+          },
+          "match_rule": "substring in the article's 한문 paragraph text (원주 included), headlines excluded; one article counted once. Reign codes: waa 태조, wba 정종, wca 태종, wda 세종, wea 문종, wfa 단종, wga 세조, wha 예종, wia 성종, wja 연산군, wka 중종, wla 인종, wma 명종, wna 선조, wnb 선조수정, woa 광해군(중초), wob 광해군(정초), wpa 인조, wqa 효종, wra 현종, wrb 현종개수, wsa 숙종, wsb 숙종보궐정오, wta 경종, wtb 경종수정, wua 영조, wva 정조, wwa 순조, wxa 헌종, wya 철종",
+          "run_on": "2026-12-04",
+          "run_id": "20261204-p2-dossier"
+        }
+      ]
+    },
+    {
+      "claim_id": "c004",
+      "field": "change_event",
+      "statement": "전환기는 1608–1659년이다. 선조(1608)의 경우 내전 하교의 인용문에는 '昇遐'가, 서술 기사에는 '上薨'이 쓰였고, 인조(1649)는 『인조실록』에서 '上升遐', 『효종실록』에서 '仁祖大王薨'으로 적혔다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wna_14102001_019",
+          "locator_type": "sillok_article_id",
+          "quote_original": "卽刻, 上在正寢昇遐。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 11
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "방금 상께서 정침에서 승하하셨다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "woa_10002001_015",
+          "locator_type": "sillok_article_id",
+          "quote_original": "上薨。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 3
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "임금이 훙하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wpa_12705008_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○丙寅/上升遐于昌德宮之大造殿東寢。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 18
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "임금이 창덕궁 대조전 동침에서 승하하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wqa_10005008_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○丙寅/仁祖大王薨于昌德宮之正殿",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 16
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "인조대왕이 창덕궁 정전에서 훙하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c012 on 2026-12-07. Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1608/1659",
+        "polity_status": "joseon_kingdom"
+      }
+    },
+    {
+      "claim_id": "c005",
+      "field": "variation",
+      "statement": "같은 죽음도 실록 편찬본마다 다르게 적혔다. 『현종실록』은 효종의 죽음을 '昇遐'로, 『현종개수실록』은 '孝宗大王薨'으로 적었다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wra_10005004_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "孝宗宣文章武神聖顯仁大王昇遐于昌德宮 大造殿。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 23
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "효종 … 대왕이 창덕궁 대조전에서 승하하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wrb_10005004_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "孝宗大王薨于昌德宮之大造殿。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 14
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "효종대왕이 창덕궁 대조전에서 훙하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1659",
+        "polity_status": "joseon_kingdom"
+      },
+      "counter_examples": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wrb_10005004_001",
+          "when": "1659",
+          "quote_original": "孝宗大王薨于昌德宮之大造殿。",
+          "read_method": "full_text",
+          "note": "After 1659 the 현종개수실록 still writes 薨 for 효종: the formula depends on the compilation, not only on the year."
+        }
+      ],
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c006",
+      "field": "terminology",
+      "statement": "'昇遐'라는 말 자체는 전 시기에 쓰였다. 예컨대 1469년 예종이 죽은 날 '즉위와 승하를 종묘에 고했다'. 바뀐 것은 사관의 서술 공식이지 어휘가 아니다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "high",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wha_10111028_010",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○告卽位及昇遐于宗廟、永寧殿、永昌殿、社稷。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 22
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-04",
+          "quote_translation": "즉위와 승하를 종묘·영녕전·영창전·사직에 고하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-04",
+        "run_id": "20261204-p2-quotecheck",
+        "independent_of": {
+          "extraction_run_id": "20261204-p2-dossier",
+          "used_different_source": false,
+          "note": "Mechanical check in a separate step: every 실록 quote_original was re-found verbatim in the cited article of the bulk XML (tools/quote_check). Same model and session, so this checks the quote, not the interpretation."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-04"
+        },
+        "run_id": "20261204-p2-dossier",
+        "created_at": "2026-12-04T20:10:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c013 on 2026-12-07. Drafted in P2; awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1392/1863",
+        "polity_status": "joseon_kingdom"
+      },
+      "corpus_counts": [
+        {
+          "term": "昇遐",
+          "corpus": "조선왕조실록 원문 bulk XML (태조–철종), 380,974 level5 articles",
+          "source_id": "src-sillok-wonmun",
+          "count_articles": 409,
+          "count_occurrences": 483,
+          "by_reign": {
+            "waa": 1,
+            "wda": 16,
+            "wea": 3,
+            "wfa": 5,
+            "wga": 1,
+            "wha": 2,
+            "wia": 15,
+            "wja": 23,
+            "wka": 31,
+            "wla": 7,
+            "wma": 42,
+            "wna": 27,
+            "wnb": 5,
+            "woa": 20,
+            "wob": 20,
+            "wpa": 11,
+            "wqa": 6,
+            "wra": 16,
+            "wrb": 18,
+            "wsa": 63,
+            "wsb": 1,
+            "wta": 8,
+            "wtb": 5,
+            "wua": 36,
+            "wva": 8,
+            "wwa": 12,
+            "wxa": 3,
+            "wya": 4
+          },
+          "match_rule": "substring in the article's 한문 paragraph text (원주 included), headlines excluded; one article counted once. Reign codes: waa 태조, wba 정종, wca 태종, wda 세종, wea 문종, wfa 단종, wga 세조, wha 예종, wia 성종, wja 연산군, wka 중종, wla 인종, wma 명종, wna 선조, wnb 선조수정, woa 광해군(중초), wob 광해군(정초), wpa 인조, wqa 효종, wra 현종, wrb 현종개수, wsa 숙종, wsb 숙종보궐정오, wta 경종, wtb 경종수정, wua 영조, wva 정조, wwa 순조, wxa 헌종, wya 철종",
+          "run_on": "2026-12-04",
+          "run_id": "20261204-p2-dossier"
+        },
+        {
+          "term": "升遐",
+          "corpus": "조선왕조실록 원문 bulk XML (태조–철종), 380,974 level5 articles",
+          "source_id": "src-sillok-wonmun",
+          "count_articles": 108,
+          "count_occurrences": 117,
+          "by_reign": {
+            "waa": 2,
+            "wca": 1,
+            "wda": 14,
+            "wea": 10,
+            "wfa": 4,
+            "wha": 1,
+            "wia": 18,
+            "wja": 21,
+            "wka": 17,
+            "wma": 6,
+            "wna": 1,
+            "wnb": 1,
+            "woa": 1,
+            "wpa": 3,
+            "wqa": 3,
+            "wra": 1,
+            "wsa": 1,
+            "wva": 2,
+            "wwa": 1
+          },
+          "match_rule": "substring in the article's 한문 paragraph text (원주 included), headlines excluded; one article counted once. Reign codes: waa 태조, wba 정종, wca 태종, wda 세종, wea 문종, wfa 단종, wga 세조, wha 예종, wia 성종, wja 연산군, wka 중종, wla 인종, wma 명종, wna 선조, wnb 선조수정, woa 광해군(중초), wob 광해군(정초), wpa 인조, wqa 효종, wra 현종, wrb 현종개수, wsa 숙종, wsb 숙종보궐정오, wta 경종, wtb 경종수정, wua 영조, wva 정조, wwa 순조, wxa 헌종, wya 철종",
+          "run_on": "2026-12-04",
+          "run_id": "20261204-p2-dossier"
+        },
+        {
+          "term": "王薨",
+          "corpus": "조선왕조실록 원문 bulk XML (태조–철종), 380,974 level5 articles",
+          "source_id": "src-sillok-wonmun",
+          "count_articles": 56,
+          "count_occurrences": 60,
+          "by_reign": {
+            "waa": 4,
+            "wca": 3,
+            "wda": 14,
+            "wea": 2,
+            "wfa": 2,
+            "wga": 2,
+            "wha": 3,
+            "wia": 4,
+            "wja": 2,
+            "wka": 4,
+            "wma": 6,
+            "woa": 2,
+            "wob": 3,
+            "wqa": 1,
+            "wrb": 1,
+            "wua": 1,
+            "wva": 1,
+            "wxa": 1
+          },
+          "match_rule": "substring in the article's 한문 paragraph text (원주 included), headlines excluded; one article counted once. Reign codes: waa 태조, wba 정종, wca 태종, wda 세종, wea 문종, wfa 단종, wga 세조, wha 예종, wia 성종, wja 연산군, wka 중종, wla 인종, wma 명종, wna 선조, wnb 선조수정, woa 광해군(중초), wob 광해군(정초), wpa 인조, wqa 효종, wra 현종, wrb 현종개수, wsa 숙종, wsb 숙종보궐정오, wta 경종, wtb 경종수정, wua 영조, wva 정조, wwa 순조, wxa 헌종, wya 철종",
+          "run_on": "2026-12-04",
+          "run_id": "20261204-p2-dossier"
+        }
+      ]
+    },
+    {
+      "claim_id": "c007",
+      "field": "variation",
+      "statement": "왕위에서 쫓겨난 임금의 죽음은 卒·死로 적혔다: 노산군(단종, 1457) '自縊而卒', 연산군(1506) '因疫疾而死', 광해군(1641) '卒于濟州'.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wga_10310021_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "魯山聞之, 亦自縊而卒",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 11
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "노산군이 이를 듣고 또한 스스로 목매어 죽다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wka_10111008_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "燕山君, 因疫疾而死",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 10
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "연산군이 역질로 죽다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wpa_11907010_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "光海君以是月初一日乙亥, 卒于濟州圍內",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 19
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "광해군이 이달 초하루 을해일에 제주 위리 안에서 죽다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-05",
+        "run_id": "20261205-quote-recheck",
+        "independent_of": {
+          "extraction_run_id": "20261205-review-prep",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_review_prep_2026-12-05.py, and the claim was also read against the source by claude-sonnet-5-5 in dossier/verification/. The drafting was done by the same model and session, so this checks the quote, not the reading."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-05"
+        },
+        "run_id": "20261205-review-prep",
+        "created_at": "2026-12-05T18:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Added 2026-12-05 to close an explainer gap; evidence in dossier/gap_search_empire_deposed_2026-12-05.md. Awaiting owner review. Wording and citations tightened the same day after the independent check."
+      },
+      "qualifiers": {
+        "when": "1457/1641",
+        "polity_status": "joseon_kingdom"
+      },
+      "reasoning": "Source caveat: 고종실록·순종실록 (with the 부록) were compiled 1927–1935 by the 이왕직 under Japanese rule; historians read their terminology with caution. Evidence: dossier/gap_search_empire_deposed_2026-12-05.md.",
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c008",
+      "field": "variation",
+      "statement": "복위된 단종의 죽음은 1900년 기사에 인용된 상언에서 '端廟昇遐'로 적혔다. 같은 죽음이 1457년 기사에서는 '自縊而卒'이었다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wza_13705011_003",
+          "locator_type": "sillok_article_id",
+          "quote_original": "丁丑十月, 端廟昇遐",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 10
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "정축년 10월에 단종께서 승하하시다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wga_10310021_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "魯山聞之, 亦自縊而卒",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 11
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "노산군이 이를 듣고 또한 스스로 목매어 죽다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-05",
+        "run_id": "20261205-quote-recheck",
+        "independent_of": {
+          "extraction_run_id": "20261205-review-prep",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_review_prep_2026-12-05.py, and the claim was also read against the source by claude-sonnet-5-5 in dossier/verification/. The drafting was done by the same model and session, so this checks the quote, not the reading."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-05"
+        },
+        "run_id": "20261205-review-prep",
+        "created_at": "2026-12-05T18:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Added 2026-12-05 to close an explainer gap; evidence in dossier/gap_search_empire_deposed_2026-12-05.md. Awaiting owner review. Wording and citations tightened the same day after the independent check."
+      },
+      "qualifiers": {
+        "when": "1900",
+        "polity_status": "korean_empire"
+      },
+      "reasoning": "Source caveat: 고종실록·순종실록 (with the 부록) were compiled 1927–1935 by the 이왕직 under Japanese rule; historians read their terminology with caution. Evidence: dossier/gap_search_empire_deposed_2026-12-05.md.",
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c009",
+      "field": "variation",
+      "statement": "고종(1919년 1월 21일)과 순종(1926년 4월 25일)의 죽음은 순종실록부록의 날짜 기사에서 '薨'으로 적혔다. 고종의 애책문에는 '昇遐'가 쓰였다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wzc_11201021_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "太王殿下薨于德壽宮之咸寧殿",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 13
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "태왕 전하가 덕수궁 함녕전에서 훙서하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wzc_11904025_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "薨于昌德宮之大造殿",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 9
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "창덕궁 대조전에서 훙서하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wzc_11203004_003",
+          "locator_type": "sillok_article_id",
+          "quote_original": "休壽康大王, 昇遐于",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 10
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-05",
+          "quote_translation": "고종 애책문 가운데 '昇遐'가 쓰인 대목",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-05",
+        "run_id": "20261205-quote-recheck",
+        "independent_of": {
+          "extraction_run_id": "20261205-review-prep",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_review_prep_2026-12-05.py, and the claim was also read against the source by claude-sonnet-5-5 in dossier/verification/. The drafting was done by the same model and session, so this checks the quote, not the reading."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-opus-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-05"
+        },
+        "run_id": "20261205-review-prep",
+        "created_at": "2026-12-05T18:00:00+09:00"
+      },
+      "review": {
+        "status": "superseded",
+        "notes": "Superseded by c014 on 2026-12-07. Added 2026-12-05 to close an explainer gap; evidence in dossier/gap_search_empire_deposed_2026-12-05.md. Awaiting owner review. Wording and citations tightened the same day after the independent check."
+      },
+      "qualifiers": {
+        "when": "1919/1926",
+        "polity_status": "colonial"
+      },
+      "reasoning": "Source caveat: 고종실록·순종실록 (with the 부록) were compiled 1927–1935 by the 이왕직 under Japanese rule; historians read their terminology with caution. Evidence: dossier/gap_search_empire_deposed_2026-12-05.md."
+    },
+    {
+      "claim_id": "c010",
+      "field": "practice",
+      "statement": "세종(1450)부터 명종(1567)까지, 재위 중 죽은 일곱 왕의 사망 기사는 서술에서 '上薨'으로 적혔다: 세종·문종·예종·성종·중종·인종·명종(왕마다 기사 1건씩 확인). 이 일곱 건 밖의 왕과 기사는 이 주장에서 확인하지 않았다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wda_13202017_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○壬辰/上薨于永膺大君第東別宮。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 16
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "임금이 영응대군 집 동별궁에서 훙하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wea_10205014_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "上薨于康寧殿",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 6
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "임금이 강녕전에서 훙하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wha_10111028_004",
+          "locator_type": "sillok_article_id",
+          "quote_original": "辰時, 上薨于紫薇堂。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 11
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "진시에 임금이 자미당에서 훙하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wia_12512024_004",
+          "locator_type": "sillok_article_id",
+          "quote_original": "上薨于大造殿",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 6
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "임금이 대조전에서 훙하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wka_13911015_012",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○酉時, 上薨于歡慶殿小寢。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 14
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "유시에 임금이 환경전 소침에서 훙하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wla_10107001_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "上薨于淸讌樓下小寢。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 10
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "임금이 청연루 아래 소침에서 훙하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wma_12206028_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "上薨于景福宮 養心堂。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 11
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "임금이 경복궁 양심당에서 훙하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-07",
+        "run_id": "20261207-opus-check",
+        "independent_of": {
+          "extraction_run_id": "20261207-triage-corrections",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_triage_corrections_2026-12-07.py, and the claim was checked against the source by claude-opus-5-5 (dossier/verification/triage_corrections_2026-12-07/). The drafter was claude-sonnet-5-5, a different model, but the same family: errors both would make the same way can pass. Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-07"
+        },
+        "run_id": "20261207-triage-corrections",
+        "created_at": "2026-12-07T12:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c001. c001 stated the range as 1450–1608 and said 'every king who died in office', but cites no 선조 article and shows one article for each of seven kings. The new claim states the seven kings and stops at 명종; 선조 is covered by c012 (independent check, dossier/verification/triage_2026-12-05.md). Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1450/1567",
+        "polity_status": "joseon_kingdom"
+      },
+      "supersedes": {
+        "claim_ref": "c001",
+        "reason": "c001 stated the range as 1450–1608 and said 'every king who died in office', but cites no 선조 article and shows one article for each of seven kings. The new claim states the seven kings and stops at 명종; 선조 is covered by c012 (independent check, dossier/verification/triage_2026-12-05.md).",
+        "actor": "20261207-triage-corrections",
+        "date": "2026-12-07"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c011",
+      "field": "practice",
+      "statement": "효종(1659)부터 철종(1863)까지 아홉 왕 전원의 사망 기사에 '昇遐'가 쓰였다: 효종·현종·숙종·경종·영조·정조·순조·헌종·철종(왕마다 사망을 기록한 기사 1건씩 확인). 같은 기사 안의 다른 표현이나 졸기·애책문 등 다른 기사는 이 주장에서 확인하지 않았다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wqa_11005004_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○甲子/上昇遐于大造殿。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 12
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "임금이 대조전에서 승하하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wra_11508018_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "昇遐于昌德宮齋廬。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 9
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "창덕궁 재려에서 승하하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wsa_14606008_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○癸卯/上昇遐。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 8
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "임금이 승하하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wta_10408025_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "上昇遐于環翠亭",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 7
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "임금이 환취정에서 승하하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wua_15203005_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "上昇遐于慶熙宮 集慶堂。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 12
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "임금이 경희궁 집경당에서 승하하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wva_12406028_011",
+          "locator_type": "sillok_article_id",
+          "quote_original": "上, 昇遐于昌慶宮之迎春軒",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 13
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "임금이 창경궁 영춘헌에서 승하하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wwa_13411013_011",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○亥時上昇遐于慶熙宮之會祥殿。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 15
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "해시에 임금이 경희궁 회상전에서 승하하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wxa_11506006_009",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○午時, 上昇遐于昌德宮之重熙堂。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 17
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "오시에 임금이 창덕궁 중희당에서 승하하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wya_11412008_008",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○卯時, 上, 昇遐于昌德宮之大造殿。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 19
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "묘시에 임금이 창덕궁 대조전에서 승하하다",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-07",
+        "run_id": "20261207-opus-check",
+        "independent_of": {
+          "extraction_run_id": "20261207-triage-corrections",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_triage_corrections_2026-12-07.py, and the claim was checked against the source by claude-opus-5-5 (dossier/verification/triage_corrections_2026-12-07/). The drafter was claude-sonnet-5-5, a different model, but the same family: errors both would make the same way can pass. Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-07"
+        },
+        "run_id": "20261207-triage-corrections",
+        "created_at": "2026-12-07T12:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c003. c003 said the death article of every king 효종–철종 was 'written' 昇遐, which reads as a general rule of the 사관. The nine articles show 昇遐 in one death article per king. The new claim says that and stops there (independent check). Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1659/1863",
+        "polity_status": "joseon_kingdom"
+      },
+      "supersedes": {
+        "claim_ref": "c003",
+        "reason": "c003 said the death article of every king 효종–철종 was 'written' 昇遐, which reads as a general rule of the 사관. The nine articles show 昇遐 in one death article per king. The new claim says that and stops there (independent check).",
+        "actor": "20261207-triage-corrections",
+        "date": "2026-12-07"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c012",
+      "field": "change_event",
+      "statement": "1608–1649년의 두 사례에서, 같은 왕의 죽음이 어느 실록에 실렸느냐에 따라 '昇遐(升遐)'와 '薨'이 갈렸다. 선조(1608)는 『선조실록』에서 동궁이 인용한 내전 하교에 '昇遐'가 쓰이고, 『광해군일기』[중초본]의 서술 기사는 '上薨'이다. 인조(1649)는 『인조실록』에서 '上升遐', 『효종실록』에서 '仁祖大王薨'이다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wna_14102001_019",
+          "locator_type": "sillok_article_id",
+          "quote_original": "卽刻, 上在正寢昇遐。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 11
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "동궁이 '내전의 하교'를 인용하여 '즉각 임금께서 정침에서 승하하셨다'고 대신에게 하령하다 (『선조실록』)",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "woa_10002001_015",
+          "locator_type": "sillok_article_id",
+          "quote_original": "上薨。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 3
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "곡소리가 안에서 밖으로 들리더니 '上薨' (『광해군일기』[중초본] 광해 즉위년 2월 1일, 선조의 죽음)",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wpa_12705008_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○丙寅/上升遐于昌德宮之大造殿東寢。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 18
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "'上升遐于昌德宮之大造殿東寢' (『인조실록』)",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wqa_10005008_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "○丙寅/仁祖大王薨于昌德宮之正殿",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 16
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "'仁祖大王薨于昌德宮之正殿' (『효종실록』 즉위년 5월 8일)",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-07",
+        "run_id": "20261207-opus-check",
+        "independent_of": {
+          "extraction_run_id": "20261207-triage-corrections",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_triage_corrections_2026-12-07.py, and the claim was checked against the source by claude-opus-5-5 (dossier/verification/triage_corrections_2026-12-07/). The drafter was claude-sonnet-5-5, a different model, but the same family: errors both would make the same way can pass. Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-07"
+        },
+        "run_id": "20261207-triage-corrections",
+        "created_at": "2026-12-07T12:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c004. c004 gave a transition period of 1608–1659 that its sources do not fix (nothing cited is dated 1659), and did not say that the 선조 上薨 is from the 광해군일기. The check also noted that the 'transition' framing is not in the sources (independent check). Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1608/1649",
+        "polity_status": "joseon_kingdom"
+      },
+      "reasoning": "c004 framed the pair as a '전환기 1608–1659' and attributed the 선조 上薨 to the 선조 entry. The 上薨 is in the 광해군일기[중초본] (id prefix woa), a different compilation from the 선조실록 (wna). The evidence is two deaths in which the term depends on the 실록 consulted. The 'transition period' is an interpretation and its end year is not fixed by this evidence (the 1659 date belongs to c011).",
+      "supersedes": {
+        "claim_ref": "c004",
+        "reason": "c004 gave a transition period of 1608–1659 that its sources do not fix (nothing cited is dated 1659), and did not say that the 선조 上薨 is from the 광해군일기. The check also noted that the 'transition' framing is not in the sources (independent check).",
+        "actor": "20261207-triage-corrections",
+        "date": "2026-12-07"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c013",
+      "field": "terminology",
+      "statement": "1469년 11월 28일(예종 1년) 예종이 죽은 날, 『예종실록』의 서술 기사는 '上薨'이라 쓰고(진시에 자미당에서), 같은 날의 다른 기사는 즉위와 '昇遐'를 종묘·영녕전·영창전·사직에 고했다고 기록한다(告卽位及昇遐). 두 말이 같은 날 같은 실록에 함께 나온다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "A",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wha_10111028_004",
+          "locator_type": "sillok_article_id",
+          "quote_original": "辰時, 上薨于紫薇堂。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 11
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "진시에 임금이 자미당에서 훙하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wha_10111028_010",
+          "locator_type": "sillok_article_id",
+          "quote_original": "告卽位及昇遐于宗廟、永寧殿、永昌殿、社稷。",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 21
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "즉위와 승하를 종묘·영녕전·영창전·사직에 고하다 (기사 제목: 임금이 즉위하고 대행 대왕이 승하한 것을 고하다)",
+          "translation_by": "agent"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-07",
+        "run_id": "20261207-opus-check",
+        "independent_of": {
+          "extraction_run_id": "20261207-triage-corrections",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_triage_corrections_2026-12-07.py, and the claim was checked against the source by claude-opus-5-5 (dossier/verification/triage_corrections_2026-12-07/). The drafter was claude-sonnet-5-5, a different model, but the same family: errors both would make the same way can pass. Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-07"
+        },
+        "run_id": "20261207-triage-corrections",
+        "created_at": "2026-12-07T12:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c006. c006 cited only the rite article, which does not say who died that day, and generalised to all periods from one example. The same date's death article (wha_10111028_004) shows 예종's 上薨, so the new claim cites both and keeps the scope to that day (independent check: the claim is true but the cited source alone did not show it). Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1469",
+        "polity_status": "joseon_kingdom"
+      },
+      "reasoning": "Interpretation, not in the sources: the 사관's narrative formula and the rite's vocabulary differed in 1469, so 昇遐 was not new in 1659. One day in one 실록 does not show whether the rite used 昇遐 in every period; the original c006 generalised to 1392–1863 from this one article.",
+      "supersedes": {
+        "claim_ref": "c006",
+        "reason": "c006 cited only the rite article, which does not say who died that day, and generalised to all periods from one example. The same date's death article (wha_10111028_004) shows 예종's 上薨, so the new claim cites both and keeps the scope to that day (independent check: the claim is true but the cited source alone did not show it).",
+        "actor": "20261207-triage-corrections",
+        "date": "2026-12-07"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "claim_id": "c014",
+      "field": "variation",
+      "statement": "고종(1919년 1월 21일)과 순종(1926년 4월 25일)의 죽음은 순종실록부록의 날짜 기사에서 '薨'으로 적혔고, 고종의 애책문에는 '昇遐'가 쓰였다. 한국민족문화대백과사전은 고종실록과 순종실록이 1927년 4월부터 1935년 3월까지 이왕직의 주관으로 편찬되었다고 적고, 순종실록은 일제강점기에 일본인이 간여해 '사실이 왜곡되었을 위험이 있다'고 하며, 그 부록은 조선왕조 멸망 후의 기사이므로 '엄밀한 의미에서는 실록이라 할 수 없다'고 한다.",
+      "statement_lang": "ko",
+      "status": "fact",
+      "evidence_grade": "B",
+      "confidence": "medium",
+      "rank": "normal",
+      "citations": [
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wzc_11201021_002",
+          "locator_type": "sillok_article_id",
+          "quote_original": "太王殿下薨于德壽宮之咸寧殿",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 13
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "태왕 전하가 덕수궁 함녕전에서 훙서하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wzc_11904025_001",
+          "locator_type": "sillok_article_id",
+          "quote_original": "薨于昌德宮之大造殿",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 9
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "창덕궁 대조전에서 훙서하다",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-sillok-wonmun",
+          "locator": "wzc_11203004_003",
+          "locator_type": "sillok_article_id",
+          "quote_original": "休壽康大王, 昇遐于",
+          "quote_rights": {
+            "content_layer": "original_text",
+            "excerpt_chars": 10
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07",
+          "quote_translation": "고종 애책문 가운데 '昇遐'가 쓰인 대목",
+          "translation_by": "agent"
+        },
+        {
+          "source_id": "src-encykorea-sunjong-sillok",
+          "locator": "편찬/발간 경위",
+          "locator_type": "encykorea_section",
+          "quote_original": "이 실록은 『고종실록』과 함께 1927년 4월 1일부터 1935년 3월 31일까지 만 8년에 걸쳐 이왕직(李王職)의 주관하에 편찬, 간행되었다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 80
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07"
+        },
+        {
+          "source_id": "src-encykorea-sunjong-sillok",
+          "locator": "의의와 평가",
+          "locator_type": "encykorea_section",
+          "quote_original": "이 실록은 일제강점기에 일본인들의 간여하에 이루어진 것이기 때문에 사실이 왜곡되었을 위험이 있다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 54
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07"
+        },
+        {
+          "source_id": "src-encykorea-sunjong-sillok",
+          "locator": "의의와 평가",
+          "locator_type": "encykorea_section",
+          "quote_original": "『순종실록』 부록은 일제에 의한 한반도 강점 이후인 일제강점기의 황실과 이왕직을 중심으로 조선왕조 멸망 후의 기사이기에 엄밀한 의미에서는 실록이라 할 수 없다.",
+          "quote_rights": {
+            "content_layer": "secondary_text",
+            "excerpt_chars": 89
+          },
+          "read_method": "full_text",
+          "supports": "supports",
+          "accessed": "2026-12-07"
+        }
+      ],
+      "verification": {
+        "verifier_type": "agent",
+        "verified_on": "2026-12-07",
+        "run_id": "20261207-opus-check",
+        "independent_of": {
+          "extraction_run_id": "20261207-triage-corrections",
+          "used_different_source": false,
+          "note": "Each quote was re-found (whitespace-insensitive) in the page text fetched from its source by dossier/tools/apply_triage_corrections_2026-12-07.py, and the claim was checked against the source by claude-opus-5-5 (dossier/verification/triage_corrections_2026-12-07/). The drafter was claude-sonnet-5-5, a different model, but the same family: errors both would make the same way can pass. Verdict: supported."
+        }
+      },
+      "provenance": {
+        "agent_role": "extraction",
+        "agent_type": "software",
+        "generated_by": {
+          "model": "claude-sonnet-5-5",
+          "provider": "Anthropic",
+          "date": "2026-12-07"
+        },
+        "run_id": "20261207-triage-corrections",
+        "created_at": "2026-12-07T12:00:00+09:00"
+      },
+      "review": {
+        "status": "human_reviewed",
+        "notes": "Supersedes c009. c009's compilation caveat was only in its reasoning and rested on a project note, not a source. The new claim cites EncyKorea's 순종실록 entry for it, states it in the claim, and is graded B because the caveat is secondary. Chosen by the owner during review. Awaiting owner review."
+      },
+      "qualifiers": {
+        "when": "1919/1926",
+        "polity_status": "colonial"
+      },
+      "reasoning": "Interpretation, not in the sources: the 薨 in these death entries should be read in the colonial-period compilation context, and the 昇遐 in the 애책문 is a ritual text, not the compilers' own narrative formula. The caveat comes from one EncyKorea entry (이원순, 1995), and the distortion warning is about the 순종실록 entry only, so the claim is graded B, not A.",
+      "supersedes": {
+        "claim_ref": "c009",
+        "reason": "c009's compilation caveat was only in its reasoning and rested on a project note, not a source. The new claim cites EncyKorea's 순종실록 entry for it, states it in the claim, and is graded B because the caveat is secondary. Chosen by the owner during review.",
+        "actor": "20261207-triage-corrections",
+        "date": "2026-12-07"
+      },
+      "reviewed_by": [
+        {
+          "name": "Yi, Jisoo",
+          "orcid": "0009-0008-1426-605X",
+          "role": "owner",
+          "date": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_id": "x001",
+      "claim_ids": [
+        "c011",
+        "c005"
+      ],
+      "nature": "terminology",
+      "description": "효종's death: 昇遐 in 현종실록, 薨 in 현종개수실록.",
+      "resolution": "open",
+      "resolution_note": "Kept open: why the 개수실록 compilers (1677–83) chose 薨 is a question for a specialist.",
+      "independent_sources": false
+    }
+  ],
+  "gaps": [
+    {
+      "gap_id": "g001",
+      "question": "How do the 실록 record the deaths of the deposed rulers 단종 (1457), 연산군 (1506) and 광해군 (1641)?",
+      "why_it_matters": "A writer depicting them needs the term; the death-day search in P2 found no matching article on the dates tried.",
+      "candidate_sources": [
+        "실록 bulk XML, a date-independent search"
+      ],
+      "needs_physical_access": false,
+      "status": "closed",
+      "note": "Not a library item; a re-query. Closed 2026-12-05 by the gap search (dossier/gap_search_empire_deposed_2026-12-05.md).",
+      "closed_by_claims": [
+        "c007",
+        "c008"
+      ]
+    },
+    {
+      "gap_id": "g002",
+      "question": "Did 고종 and 순종 deaths use 崩 under the empire?",
+      "why_it_matters": "The expected imperial form is not attested in the searched corpus.",
+      "candidate_sources": [
+        "고종·순종실록 (data.go.kr 15053646)"
+      ],
+      "needs_physical_access": false,
+      "status": "closed",
+      "note": "Not a library item. Closed 2026-12-05 by the gap search (dossier/gap_search_empire_deposed_2026-12-05.md).",
+      "closed_by_claims": [
+        "c009"
+      ]
+    }
+  ],
+  "common_misconceptions": [
+    {
+      "misconception_id": "m001",
+      "popular_claim": "조선 왕의 죽음에 '훙서'를 쓰는 것은 틀렸다; 왕의 죽음은 '승하'다.",
+      "where_seen": [
+        "21세기 대군부인 (2026) complaint, https://v.daum.net/v/20260516185538912 ('훙서'라는 표현을 굳이 사용한 점에도 의문이 일었다), via the failure test row 3"
+      ],
+      "verdict": "period_shifted",
+      "why": "The 실록 writes 上薨 in the death entries of the seven kings checked from 세종 to 명종 (c010) and in the 광해군일기 entry for 선조 (c012); 昇遐 is the word in the death entries of all nine kings from 효종 to 철종 (c011).",
+      "corrected_by_claims": [
+        "c010",
+        "c011"
+      ]
+    },
+    {
+      "misconception_id": "m002",
+      "popular_claim": "1408년 태조의 '太上王薨'은 '훙 = 제후' 규칙의 반례이다.",
+      "where_seen": [
+        "This project's own failure test (research/kocca_gap/kocca_gap_failure_test_2026-12-04.md summary 5), refuted by adversarial review C8"
+      ],
+      "verdict": "wrong",
+      "why": "A 제후-ranked king recorded with 薨 confirms the convention; the real finding is the period shift.",
+      "corrected_by_claims": [
+        "c002",
+        "c011"
+      ]
+    }
+  ],
+  "worldbuilding": [
+    {
+      "item_id": "w001",
+      "type": "setting_transfer_note",
+      "text": "In a setting drawn from early Joseon, a court record would say 薨 of a king; from the mid-17th century, 昇遐. Characters in speech may use 昇遐 in either period.",
+      "status": "interpretation",
+      "based_on_claims": [
+        "c010",
+        "c011",
+        "c013"
+      ],
+      "inherited_grade": "A"
+    }
+  ],
+  "release": {
+    "release_doi": "10.5281/zenodo.24916323"
+  },
+  "review": {
+    "status": "human_reviewed",
+    "date": "2026-12-07",
+    "notes": "P2 demo dossier v0.1 draft. Every claim was drafted by an AI model; none is human-reviewed. Owner review is next (dossier/review_checklist.md). Owner approved on 2026-12-07. Owner note: Reviewed 2026-12-07 (owner answered this record's questions in the chat walk-through: put the compilation caveat in the claim; m001, m002 and w001 verdicts fair; approve). c009 replaced by c014 carrying a cited compilation caveat (EncyKorea 순종실록, grade B); m001/m002/w001 verdicts kept; x001 stays open."
+  },
+  "record_provenance": {
+    "agent_role": "extraction",
+    "agent_type": "software",
+    "generated_by": {
+      "model": "claude-opus-5-5",
+      "provider": "Anthropic",
+      "date": "2026-12-04"
+    },
+    "run_id": "20261204-p2-dossier",
+    "created_at": "2026-12-04T20:10:00+09:00"
+  }
+}

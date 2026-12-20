@@ -1,0 +1,29 @@
+{
+  "item": "v038",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 5314,
+    "candidatesTokenCount": 184,
+    "totalTokenCount": 6728,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5314
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 184
+      }
+    ],
+    "thoughtsTokenCount": 1230,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.03715,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "세종실록 10년(1428년) 3월 19일 기사에서 예조가 아뢴 영조의(迎詔儀)는 명 황제의 조서를 맞이하는 의식 절차를 규정하고 있으며, 의식 중 사찬의 창에 따라 전하와 왕세자 이하 군신이 행하는 산호(山呼)로 원문에 '山呼萬歲, 山呼萬歲, 再山呼萬萬歲' 및 '萬歲萬歲萬萬歲'가 명시되어 있다. 연대(1428년), 주체(예조), 의식의 성격과 산호의 문구 모두 출처 원문과 일치한다."
+}

@@ -1,0 +1,29 @@
+{
+  "item": "v071",
+  "kind": "real",
+  "usageMetadata": {
+    "promptTokenCount": 4314,
+    "candidatesTokenCount": 262,
+    "totalTokenCount": 6208,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4314
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 262
+      }
+    ],
+    "thoughtsTokenCount": 1632,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-4-neon",
+  "finishReason": "STOP",
+  "cost_usd": 0.04135,
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "인용된 『신편 한국사』 32권 「장용영과 군주권 강화」(박광용 집필)는 정조가 군주권 강화를 위한 물리적 뒷받침과 군사권의 일원적 통제를 목표로 장용영을 설치·확대했다고 서술한다. 또한 장용영의 규모를 확대할 때 훈련도감·금위영·어영청·총융청·수어청 등 기존 5군영의 재정과 군사를 이동시켜 5군영의 규모가 실질적으로 축소되고 타격을 입었으며(훈련도감 2,200여 명 이동, 수어청의 군영 의미 상실 수준 타격, 어영청·금위영 400~500명 감소 등), 이를 통해 척신계에 장악되어 온 5군영의 경향을 불식하고 군주권 강화를 위한 친위군영을 구축했다고 평가하고 있다. 따라서 주장의 모든 내용이 출처에 의해 뒷받침된다."
+}

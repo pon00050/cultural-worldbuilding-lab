@@ -1,0 +1,18 @@
+{
+  "verdict": "partly_supported",
+  "problems": [
+    {
+      "type": "unsupported_inference",
+      "detail": "The qualifier \"1907/1910\" dates the claim to Sunjong's reign, but the source gives no year for the photograph. It only says Sunjong is shown in imperial myeonbok with a 12-ryu myeon. The dates are not in the source."
+    },
+    {
+      "type": "scope_overreach",
+      "detail": "The claim says no myeollyugwan relics survive at all. The source says \"현재 면류관 유물은 남아 있지 않으나\", and its context is Joseon and Korean Empire crowns. The wording is close, but the claim states it more absolutely and without that context."
+    }
+  ],
+  "reasoning": "The source sentence says that no myeollyugwan relic survives today and that a photograph of Sunjong in imperial myeonbok shows a 12-ryu myeon. Both main points of the claim match it. The only addition is the \"1907/1910\" qualifier, which the source never states. Sunjong's reign (1907-1910) is the likely basis for it, but the source itself does not date the photograph. The claim is therefore mostly supported, with the date range going beyond the source.",
+  "usage": {
+    "input": 5596,
+    "output": 385
+  }
+}

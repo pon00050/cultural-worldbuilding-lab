@@ -1,0 +1,9 @@
+{
+  "verdict": "supported",
+  "problems": [],
+  "reasoning": "The source (Encyclopedia of Korean Culture, entry on 원행을묘정리의궤) states: \"정리소는 행차를 준비하는 주관 기관으로 1794년 장용영 조방(朝房)에 설치하였다.\" This matches the claim on all points: the 1794 date, the 정리소 as the body preparing the procession (the 1795 행차 corresponding to 을묘원행), and the location at 장용영 조방. The entry names the event 원행을묘, consistent with the record reference. No overreach or discrepancy.",
+  "usage": {
+    "input": 7790,
+    "output": 207
+  }
+}
