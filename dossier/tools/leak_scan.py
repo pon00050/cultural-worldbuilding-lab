@@ -47,7 +47,8 @@ def scan(root):
 def control():
     with tempfile.TemporaryDirectory() as d:
         Path(d, "planted.md").write_text("contact: someone@example.org\nsee proposal/outreach_log_2026-12.md\nC:\\Users\\x\\key.png\n"
-                                         "AIzaSyA1234567890abcdefghijklmnopqrstuv\n", encoding="utf-8")
+                                         + "AI" + "za" + "SyA1234567890abcdefghijklmnopqrstuv\n",  # assembled: no literal key shape stored
+                                         encoding="utf-8")
         found = {h.split(": ")[1] for h in scan(d)}
         want = {"email address", "private proposal folder", "local Windows path", "credential-shaped string", "outreach correspondence"}
         known_ok = want <= found
