@@ -31,8 +31,8 @@ the v0.2 cross-family check will need a new one. The private history was not rew
 ## How to update the public site
 
 1. Change records or tools here, as usual (claims are never edited in place).
-2. `python -B -I dossier/tools/make_public_repo.py ../cultural-worldbuilding-lab` (refuses on any leak-scan hit).
-3. Commit and push in `../cultural-worldbuilding-lab`. The workflow checks, builds and deploys; a failed check deploys nothing.
+2. `python -B -I dossier/tools/make_public_repo.py public-repo` (refuses on any leak-scan hit).
+3. Commit and push in `public-repo/` (the local checkout of the public repository, gitignored here). The workflow checks, builds and deploys; a failed check deploys nothing.
 
 The model-check scripts now read `ANTHROPIC_API_KEY` from the environment or from the env file named by `CWL_ENV_FILE`
 (the earlier runs used a sibling project's `.env`; set `CWL_ENV_FILE` to it to re-run them).
